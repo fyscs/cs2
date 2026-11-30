@@ -32,8 +32,8 @@
       "display": "萨菲罗斯"
     },
     {
-      "target": "BahaHitbox",
-      "display": "Baha"
+      "target": "bosss_hp2",
+      "display": "苏格拉底"
     }
   ],
   "Counters": [
