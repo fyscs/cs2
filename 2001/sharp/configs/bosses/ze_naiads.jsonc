@@ -1,0 +1,86 @@
+// BossHP configuration file generator.
+// Boss Version v23
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // [Boss (Breakables/Counters)]
+  // display    (string)   -> 显示的名称
+  // hitbox     (string)   -> 打击框
+  // stages     (int)      -> 阶段数
+  // target     (string)   -> 目标名称 (Breakable only)
+  // count      (int)      -> 血条格数 (Breakable only)
+  // iterator   (string)   -> 计数器 (MathCounter only)
+  // backup     (string)   -> 后备计数器 (MathCounter only)
+  // mass       (int)      -> 后备算法参数 (MathCounter only)
+  // counter    (string)   -> 血条计数器 (MathCounter only)
+  // increase   (bool)     -> iterator是OnHitMax模式 (MathCounter only)
+  // reverse    (bool)     -> counter是OnHitMax模式 (MathCounter only)
+  // [Npc (Monsters)]
+  // display    (string)   -> 显示的名称
+  // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
+
+{
+  "Counters": [
+    {
+      "iterator": "boss2hpc",
+      "mass": 30,
+      "counter": "boss2hpc2",
+      "hitbox": "boss2hit",
+      "reverse": true,
+      "display": "boss"
+    },
+    {
+      "iterator": "bosshpc",
+      "mass": 80,
+      "counter": "bosshpc2",
+      "hitbox": "bosshit",
+      "reverse": true,
+      "display": "boss"
+    },
+    {
+      "iterator": "exhpc",
+      "hitbox": "exhit",
+      "display": "boss"
+    },
+    {
+      "iterator": "fnlhpc",
+      "hitbox": "finaltrackb",
+      "display": "boss"
+    },
+    {
+      "iterator": "hpc1",
+      "hitbox": "hit1",
+      "display": "boss"
+    },
+    {
+      "iterator": "hpc2",
+      "hitbox": "snaiadshp",
+      "display": "boss"
+    },
+    {
+      "iterator": "rtv1hpc2",
+      "mass": 110,
+      "counter": "rtv1hpc",
+      "hitbox": "rtv1trackb",
+      "reverse": true,
+      "display": "boss"
+    },
+    {
+      "iterator": "twin1hpc",
+      "mass": 30,
+      "counter": "twin1hpc2",
+      "hitbox": "twin1hit",
+      "reverse": true,
+      "display": "boss"
+    },
+    {
+      "iterator": "twin2hpc",
+      "mass": 30,
+      "counter": "twin2hpc2",
+      "hitbox": "twin2hit",
+      "reverse": true,
+      "display": "boss"
+    }
+  ]
+}

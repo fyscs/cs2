@@ -1,0 +1,76 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "music:Record one's Dream": {
+    "translation": "音乐:记录某人的梦"
+  },
+  "music:End of Dream": {
+    "translation": "音乐:梦的结束"
+  },
+  "***you find the ture end***": {
+    "translation": "***你找到了真正的结局***"
+  },
+  "***wait for 25 sec***": {
+    "translation": "***等待25秒***"
+  },
+  "***wait for 40 sec***": {
+    "translation": "***等待40秒***"
+  },
+  "***wait for 20 sec***": {
+    "translation": "***等待20秒***"
+  },
+  "Naiads:Undine please help me": {
+    "translation": "水泽仙女:Undine,请帮帮我"
+  },
+  "***stage fail***": {
+    "translation": "***关卡失败***"
+  },
+  "***please dont live me***": {
+    "translation": "***请不要离开我***"
+  },
+  "***wait for 50 sec***": {
+    "translation": "***等待50秒***"
+  },
+  "***zombie teleport 15 sec***": {
+    "translation": "***僵尸传送15秒***"
+  },
+  "***wait for 30 sec***": {
+    "translation": "***等待30秒***"
+  },
+  "***stay with Naiads***": {
+    "translation": "***和水泽仙女在一起***"
+  },
+  "***stage3***": {
+    "translation": "***关卡三***"
+  },
+  "***stage4***": {
+    "translation": "***关卡四***"
+  },
+  "***stage5***": {
+    "translation": "***关卡五***"
+  },
+  "***zombie win***": {
+    "translation": "***僵尸胜利***"
+  },
+  "***stage1***": {
+    "translation": "***关卡一***"
+  },
+  "***stage2***": {
+    "translation": "***关卡二***"
+  },
+  "***wait for 10 sec***": {
+    "translation": "***等待10秒***"
+  },
+  "***zombie teleport  25 sec***": {
+    "translation": "***僵尸传送25秒***"
+  }
+}
