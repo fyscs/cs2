@@ -10,326 +10,507 @@
   // countdown  (int)  -> 添加特殊的独立的倒计时
 
 {
+  "** ...Something is coming...? **": {
+    "translation": "...有什么东西要来了...?"
+  },
+  "** Both cores are activated **": {
+    "translation": "两个核心都已激活"
+  },
+  "** Current Version: v1.2.2 **": {
+    "translation": "当前版本: v1.2.2"
+  },
+  "** Did you make it back to reality...? **": {
+    "translation": "你回到现实了吗...?"
+  },
+  "** Go to the left door **": {
+    "translation": "前往左侧的门"
+  },
+  "** Go to the main door **": {
+    "translation": "前往主门"
+  },
+  "** Into the Shadow... **": {
+    "translation": "步入暗影..."
+  },
+  "** Lunar Phase Completed **": {
+    "translation": "月明阶段完成"
+  },
+  "** Sunrise Phase Completed **": {
+    "translation": "日出阶段完成"
+  },
+  "** The sun is going down... **": {
+    "translation": "太阳正在落下..."
+  },
+  "** We need to activate the core... **": {
+    "translation": "我们需要激活核心..."
+  },
+  ">> 5 seconds left <<": {
+    "translation": "还剩5秒",
+    "countdown": 5
+  },
+  ">> Admin set to Black Phase <<": {
+    "translation": "管理员设置为黑暗阶段"
+  },
+  ">> Admin set to Lunar Phase <<": {
+    "translation": "管理员设置为月明阶段"
+  },
+  ">> Admin set to Sunrise Phase <<": {
+    "translation": "管理员设置为日出阶段"
+  },
+  ">> Admin set to White Phase <<": {
+    "translation": "管理员设置为光明阶段"
+  },
+  ">> Core activating... <<": {
+    "translation": "核心激活中..."
+  },
+  ">> Failed <<": {
+    "translation": "失败"
+  },
+  ">> Hold 10 seconds <<": {
+    "translation": "坚守10秒",
+  },
+  ">> Hold 15 seconds <<": {
+    "translation": "坚守15秒",
+  },
+  ">> Hold 20 seconds <<": {
+    "translation": "坚守20秒",
+  },
+  ">> Hold 25 seconds <<": {
+    "translation": "坚守25秒",
+  },
+  ">> Hold 30 seconds <<": {
+    "translation": "坚守30秒",
+  },
+  ">> Hold 35 seconds <<": {
+    "translation": "坚守35秒",
+  },
+  ">> Hold 45 seconds <<": {
+    "translation": "坚守45秒",
+  },
+  ">> Hold 50 seconds <<": {
+    "translation": "坚守50秒",
+  },
+  ">> Hold 70 seconds <<": {
+    "translation": "坚守70秒",
+    "countdown": 70
+  },
+  ">> Power restored! <<": {
+    "translation": "能量已恢复!"
+  },
+  ">> Press the buttons at the same time <<": {
+    "translation": "同时按下按钮"
+  },
+  ">> Restart round... <<": {
+    "translation": "重新开始回合..."
+  },
+  ">> Shoot the Crystal <<": {
+    "translation": "射击水晶"
+  },
+  ">> Success! Core activating... <<": {
+    "translation": "成功!核心激活中..."
+  },
+  ">> Zombie teleport in 10 seconds <<": {
+    "translation": "僵尸将在10秒后传送",
+    "countdown": 10
+  },
+  ">> Zombies reached the door <<": {
+    "translation": "僵尸已到达门口"
+  },
+  ">> falltp update in 10 seconds <<": {
+    "translation": "坠落传送将在10秒后更新",
+    "countdown": 10
+  },
   "Ammo - Human Item": {
-    "translation": "弹药 - 人类道具"
+    "translation": "弹药 - 人类神器"
   },
   "Heal - Human Item": {
-    "translation": "治疗 - 人类道具"
+    "translation": "治疗 - 人类神器"
   },
   "Push - Human Item": {
-    "translation": "推力 - 人类道具"
+    "translation": "推力 - 人类神器"
   },
   "Regain - Human Item": {
-    "translation": "恢复 - 人类道具"
+    "translation": "恢复 - 人类神器"
   },
   "Slow - Human Item": {
-    "translation": "减速 - 人类道具"
+    "translation": "减速 - 人类神器"
   },
   "ZM Freeze - Zombie Item": {
-    "translation": "冰冻 - 僵尸道具"
+    "translation": "冰冻 - 僵尸神器"
   },
   "ZM Gravity - Zombie Item": {
-    "translation": "重力 - 僵尸道具"
+    "translation": "重力 - 僵尸神器"
   },
   "[ Black Phase ]": {
-    "translation": "[ 黑暗阶段 ]"
+    "translation": "黑暗阶段"
   },
   "[ Look Up ]": {
-    "translation": "[ 抬头 ]"
+    "translation": "抬头"
   },
   "[ Lunar Phase ]": {
-    "translation": "[ 月光阶段 ]"
+    "translation": "月明阶段"
   },
   "[ Sunrise Phase ]": {
-    "translation": "[ 日出阶段 ]"
+    "translation": "日出阶段"
   },
   "[ Timeleft : 0 ]": {
-    "translation": "[ 剩余时间 : 0 ]"
+    "translation": "剩余时间 : 0"
   },
   "[ Timeleft : 1 ]": {
-    "translation": "[ 剩余时间 : 1 ]"
+    "translation": "剩余时间 : 1"
   },
   "[ Timeleft : 10 ]": {
-    "translation": "[ 剩余时间 : 10 ]"
+    "translation": "剩余时间 : 10"
   },
   "[ Timeleft : 11 ]": {
-    "translation": "[ 剩余时间 : 11 ]"
+    "translation": "剩余时间 : 11"
   },
   "[ Timeleft : 12 ]": {
-    "translation": "[ 剩余时间 : 12 ]"
+    "translation": "剩余时间 : 12"
   },
   "[ Timeleft : 13 ]": {
-    "translation": "[ 剩余时间 : 13 ]"
+    "translation": "剩余时间 : 13"
   },
   "[ Timeleft : 14 ]": {
-    "translation": "[ 剩余时间 : 14 ]"
+    "translation": "剩余时间 : 14"
   },
   "[ Timeleft : 15 ]": {
-    "translation": "[ 剩余时间 : 15 ]"
+    "translation": "剩余时间 : 15"
   },
   "[ Timeleft : 16 ]": {
-    "translation": "[ 剩余时间 : 16 ]"
+    "translation": "剩余时间 : 16"
   },
   "[ Timeleft : 17 ]": {
-    "translation": "[ 剩余时间 : 17 ]"
+    "translation": "剩余时间 : 17"
   },
   "[ Timeleft : 18 ]": {
-    "translation": "[ 剩余时间 : 18 ]"
+    "translation": "剩余时间 : 18"
   },
   "[ Timeleft : 19 ]": {
-    "translation": "[ 剩余时间 : 19 ]"
+    "translation": "剩余时间 : 19"
   },
   "[ Timeleft : 2 ]": {
-    "translation": "[ 剩余时间 : 2 ]"
+    "translation": "剩余时间 : 2"
   },
   "[ Timeleft : 20 ]": {
-    "translation": "[ 剩余时间 : 20 ]"
+    "translation": "剩余时间 : 20"
   },
   "[ Timeleft : 21 ]": {
-    "translation": "[ 剩余时间 : 21 ]"
+    "translation": "剩余时间 : 21"
   },
   "[ Timeleft : 22 ]": {
-    "translation": "[ 剩余时间 : 22 ]"
+    "translation": "剩余时间 : 22"
   },
   "[ Timeleft : 23 ]": {
-    "translation": "[ 剩余时间 : 23 ]"
+    "translation": "剩余时间 : 23"
   },
   "[ Timeleft : 24 ]": {
-    "translation": "[ 剩余时间 : 24 ]"
+    "translation": "剩余时间 : 24"
   },
   "[ Timeleft : 25 ]": {
-    "translation": "[ 剩余时间 : 25 ]"
+    "translation": "剩余时间 : 25"
   },
   "[ Timeleft : 26 ]": {
-    "translation": "[ 剩余时间 : 26 ]"
+    "translation": "剩余时间 : 26"
   },
   "[ Timeleft : 27 ]": {
-    "translation": "[ 剩余时间 : 27 ]"
+    "translation": "剩余时间 : 27"
   },
   "[ Timeleft : 28 ]": {
-    "translation": "[ 剩余时间 : 28 ]"
+    "translation": "剩余时间 : 28"
   },
   "[ Timeleft : 29 ]": {
-    "translation": "[ 剩余时间 : 29 ]"
+    "translation": "剩余时间 : 29"
   },
   "[ Timeleft : 3 ]": {
-    "translation": "[ 剩余时间 : 3 ]"
+    "translation": "剩余时间 : 3"
   },
   "[ Timeleft : 30 ]": {
-    "translation": "[ 剩余时间 : 30 ]"
+    "translation": "剩余时间 : 30"
   },
   "[ Timeleft : 31 ]": {
-    "translation": "[ 剩余时间 : 31 ]"
+    "translation": "剩余时间 : 31"
   },
   "[ Timeleft : 32 ]": {
-    "translation": "[ 剩余时间 : 32 ]"
+    "translation": "剩余时间 : 32"
   },
   "[ Timeleft : 33 ]": {
-    "translation": "[ 剩余时间 : 33 ]"
+    "translation": "剩余时间 : 33"
   },
   "[ Timeleft : 34 ]": {
-    "translation": "[ 剩余时间 : 34 ]"
+    "translation": "剩余时间 : 34"
   },
   "[ Timeleft : 35 ]": {
-    "translation": "[ 剩余时间 : 35 ]"
+    "translation": "剩余时间 : 35"
   },
   "[ Timeleft : 36 ]": {
-    "translation": "[ 剩余时间 : 36 ]"
+    "translation": "剩余时间 : 36"
   },
   "[ Timeleft : 37 ]": {
-    "translation": "[ 剩余时间 : 37 ]"
+    "translation": "剩余时间 : 37"
   },
   "[ Timeleft : 38 ]": {
-    "translation": "[ 剩余时间 : 38 ]"
+    "translation": "剩余时间 : 38"
   },
   "[ Timeleft : 39 ]": {
-    "translation": "[ 剩余时间 : 39 ]"
+    "translation": "剩余时间 : 39"
   },
   "[ Timeleft : 4 ]": {
-    "translation": "[ 剩余时间 : 4 ]"
+    "translation": "剩余时间 : 4"
   },
   "[ Timeleft : 40 ]": {
-    "translation": "[ 剩余时间 : 40 ]"
+    "translation": "剩余时间 : 40"
   },
   "[ Timeleft : 41 ]": {
-    "translation": "[ 剩余时间 : 41 ]"
+    "translation": "剩余时间 : 41"
   },
   "[ Timeleft : 42 ]": {
-    "translation": "[ 剩余时间 : 42 ]"
+    "translation": "剩余时间 : 42"
   },
   "[ Timeleft : 43 ]": {
-    "translation": "[ 剩余时间 : 43 ]"
+    "translation": "剩余时间 : 43"
   },
   "[ Timeleft : 44 ]": {
-    "translation": "[ 剩余时间 : 44 ]"
+    "translation": "剩余时间 : 44"
   },
   "[ Timeleft : 45 ]": {
-    "translation": "[ 剩余时间 : 45 ]"
+    "translation": "剩余时间 : 45"
   },
   "[ Timeleft : 46 ]": {
-    "translation": "[ 剩余时间 : 46 ]"
+    "translation": "剩余时间 : 46"
   },
   "[ Timeleft : 47 ]": {
-    "translation": "[ 剩余时间 : 47 ]"
+    "translation": "剩余时间 : 47"
   },
   "[ Timeleft : 48 ]": {
-    "translation": "[ 剩余时间 : 48 ]"
+    "translation": "剩余时间 : 48"
   },
   "[ Timeleft : 49 ]": {
-    "translation": "[ 剩余时间 : 49 ]"
+    "translation": "剩余时间 : 49"
   },
   "[ Timeleft : 5 ]": {
-    "translation": "[ 剩余时间 : 5 ]"
+    "translation": "剩余时间 : 5"
   },
   "[ Timeleft : 50 ]": {
-    "translation": "[ 剩余时间 : 50 ]"
+    "translation": "剩余时间 : 50"
   },
   "[ Timeleft : 51 ]": {
-    "translation": "[ 剩余时间 : 51 ]"
+    "translation": "剩余时间 : 51"
   },
   "[ Timeleft : 52 ]": {
-    "translation": "[ 剩余时间 : 52 ]"
+    "translation": "剩余时间 : 52"
   },
   "[ Timeleft : 53 ]": {
-    "translation": "[ 剩余时间 : 53 ]"
+    "translation": "剩余时间 : 53"
   },
   "[ Timeleft : 54 ]": {
-    "translation": "[ 剩余时间 : 54 ]"
+    "translation": "剩余时间 : 54"
   },
   "[ Timeleft : 55 ]": {
-    "translation": "[ 剩余时间 : 55 ]"
+    "translation": "剩余时间 : 55"
   },
   "[ Timeleft : 56 ]": {
-    "translation": "[ 剩余时间 : 56 ]"
+    "translation": "剩余时间 : 56"
   },
   "[ Timeleft : 57 ]": {
-    "translation": "[ 剩余时间 : 57 ]"
+    "translation": "剩余时间 : 57"
   },
   "[ Timeleft : 58 ]": {
-    "translation": "[ 剩余时间 : 58 ]"
+    "translation": "剩余时间 : 58"
   },
   "[ Timeleft : 59 ]": {
-    "translation": "[ 剩余时间 : 59 ]"
+    "translation": "剩余时间 : 59"
   },
   "[ Timeleft : 6 ]": {
-    "translation": "[ 剩余时间 : 6 ]"
+    "translation": "剩余时间 : 6"
   },
   "[ Timeleft : 60 ]": {
-    "translation": "[ 剩余时间 : 60 ]"
+    "translation": "剩余时间 : 60"
   },
   "[ Timeleft : 61 ]": {
-    "translation": "[ 剩余时间 : 61 ]"
+    "translation": "剩余时间 : 61"
   },
   "[ Timeleft : 62 ]": {
-    "translation": "[ 剩余时间 : 62 ]"
+    "translation": "剩余时间 : 62"
   },
   "[ Timeleft : 63 ]": {
-    "translation": "[ 剩余时间 : 63 ]"
+    "translation": "剩余时间 : 63"
   },
   "[ Timeleft : 64 ]": {
-    "translation": "[ 剩余时间 : 64 ]"
+    "translation": "剩余时间 : 64"
   },
   "[ Timeleft : 65 ]": {
-    "translation": "[ 剩余时间 : 65 ]"
+    "translation": "剩余时间 : 65"
   },
   "[ Timeleft : 66 ]": {
-    "translation": "[ 剩余时间 : 66 ]"
+    "translation": "剩余时间 : 66"
   },
   "[ Timeleft : 67 ]": {
-    "translation": "[ 剩余时间 : 67 ]"
+    "translation": "剩余时间 : 67"
   },
   "[ Timeleft : 68 ]": {
-    "translation": "[ 剩余时间 : 68 ]"
+    "translation": "剩余时间 : 68"
   },
   "[ Timeleft : 69 ]": {
-    "translation": "[ 剩余时间 : 69 ]"
+    "translation": "剩余时间 : 69"
   },
   "[ Timeleft : 7 ]": {
-    "translation": "[ 剩余时间 : 7 ]"
+    "translation": "剩余时间 : 7"
   },
   "[ Timeleft : 70 ]": {
-    "translation": "[ 剩余时间 : 70 ]"
+    "translation": "剩余时间 : 70"
   },
   "[ Timeleft : 71 ]": {
-    "translation": "[ 剩余时间 : 71 ]"
+    "translation": "剩余时间 : 71"
   },
   "[ Timeleft : 72 ]": {
-    "translation": "[ 剩余时间 : 72 ]"
+    "translation": "剩余时间 : 72"
   },
   "[ Timeleft : 73 ]": {
-    "translation": "[ 剩余时间 : 73 ]"
+    "translation": "剩余时间 : 73"
   },
   "[ Timeleft : 74 ]": {
-    "translation": "[ 剩余时间 : 74 ]"
+    "translation": "剩余时间 : 74"
   },
   "[ Timeleft : 75 ]": {
-    "translation": "[ 剩余时间 : 75 ]"
+    "translation": "剩余时间 : 75"
   },
   "[ Timeleft : 76 ]": {
-    "translation": "[ 剩余时间 : 76 ]"
+    "translation": "剩余时间 : 76"
   },
   "[ Timeleft : 77 ]": {
-    "translation": "[ 剩余时间 : 77 ]"
+    "translation": "剩余时间 : 77"
   },
   "[ Timeleft : 78 ]": {
-    "translation": "[ 剩余时间 : 78 ]"
+    "translation": "剩余时间 : 78"
   },
   "[ Timeleft : 79 ]": {
-    "translation": "[ 剩余时间 : 79 ]"
+    "translation": "剩余时间 : 79"
   },
   "[ Timeleft : 8 ]": {
-    "translation": "[ 剩余时间 : 8 ]"
+    "translation": "剩余时间 : 8"
   },
   "[ Timeleft : 80 ]": {
-    "translation": "[ 剩余时间 : 80 ]"
+    "translation": "剩余时间 : 80"
   },
   "[ Timeleft : 81 ]": {
-    "translation": "[ 剩余时间 : 81 ]"
+    "translation": "剩余时间 : 81"
   },
   "[ Timeleft : 82 ]": {
-    "translation": "[ 剩余时间 : 82 ]"
+    "translation": "剩余时间 : 82"
   },
   "[ Timeleft : 83 ]": {
-    "translation": "[ 剩余时间 : 83 ]"
+    "translation": "剩余时间 : 83"
   },
   "[ Timeleft : 84 ]": {
-    "translation": "[ 剩余时间 : 84 ]"
+    "translation": "剩余时间 : 84"
   },
   "[ Timeleft : 85 ]": {
-    "translation": "[ 剩余时间 : 85 ]"
+    "translation": "剩余时间 : 85"
   },
   "[ Timeleft : 86 ]": {
-    "translation": "[ 剩余时间 : 86 ]"
+    "translation": "剩余时间 : 86"
   },
   "[ Timeleft : 87 ]": {
-    "translation": "[ 剩余时间 : 87 ]"
+    "translation": "剩余时间 : 87"
   },
   "[ Timeleft : 88 ]": {
-    "translation": "[ 剩余时间 : 88 ]"
+    "translation": "剩余时间 : 88"
   },
   "[ Timeleft : 89 ]": {
-    "translation": "[ 剩余时间 : 89 ]"
+    "translation": "剩余时间 : 89"
   },
   "[ Timeleft : 9 ]": {
-    "translation": "[ 剩余时间 : 9 ]"
+    "translation": "剩余时间 : 9"
   },
   "[ Timeleft : 90 ]": {
-    "translation": "[ 剩余时间 : 90 ]",
+    "translation": "剩余时间 : 90",
     "countdown": 90
   },
   "[ Timeleft : 91 ]": {
-    "translation": "[ 剩余时间 : 91 ]"
+    "translation": "剩余时间 : 91"
   },
   "[ Timeleft : 92 ]": {
-    "translation": "[ 剩余时间 : 92 ]"
+    "translation": "剩余时间 : 92"
   },
   "[ Timeleft : 93 ]": {
-    "translation": "[ 剩余时间 : 93 ]"
+    "translation": "剩余时间 : 93"
   },
   "[ White Phase ]": {
-    "translation": "[ 光明阶段 ]"
+    "translation": "光明阶段"
+  },
+  "[SpellCard] \"Drizzling Daydreams\"": {
+    "translation": "SpellCard 雾雨的白日梦"
+  },
+  "[SpellCard] \"Night Side Reflection\"": {
+    "translation": "SpellCard 夜侧倒影"
+  },
+  "[SpellCard] \"Vermion Prophecy\"": {
+    "translation": "SpellCard 朱红预言"
+  },
+  "[SpellCard] ** Spell Failed... **": {
+    "translation": "符卡失败..."
+  },
+  "[SpellCard] ** Spell Success! **": {
+    "translation": "符卡击破!"
+  },
+  "[SpellCard] Burn Sign \"Flare Break\"": {
+    "translation": "SpellCard 炎符烈焰破"
+  },
+  "[SpellCard] Glow Sign \"Twinkle Spica\"": {
+    "translation": "SpellCard 辉符闪烁角宿一"
+  },
+  "[SpellCard] Light Sign \"Astrology Rain\"": {
+    "translation": "SpellCard 光符星象之雨"
+  },
+  "[SpellCard] Light Sign \"Cosmic Ray\"": {
+    "translation": "SpellCard 光符宇宙射线"
+  },
+  "[SpellCard] Light Sign \"Pale Glow\"": {
+    "translation": "SpellCard 光符苍白辉光"
+  },
+  "[SpellCard] Moon Sign \"Starlight Serenade\"": {
+    "translation": "SpellCard 月符星光小夜曲"
+  },
+  "[SpellCard] Night Sign \"Shadow Collapse\"": {
+    "translation": "SpellCard 夜符暗影崩坏"
+  },
+  "[SpellCard] Shadow Sign \"Midnight Dancing\"": {
+    "translation": "SpellCard 暗符午夜之舞"
+  },
+  "[SpellCard] 「ナイトサイドリフレクション」": {
+    "translation": "SpellCard 夜侧倒影"
+  },
+  "[SpellCard] 「ヴェルミオンプロフェシー」": {
+    "translation": "SpellCard 朱红预言"
+  },
+  "[SpellCard] 「霧雨の白昼夢」": {
+    "translation": "SpellCard 雾雨的白日梦"
+  },
+  "[SpellCard] 光符「コズミックレイ」": {
+    "translation": "SpellCard 光符宇宙射线"
+  },
+  "[SpellCard] 明符「アストロジーレイン」": {
+    "translation": "SpellCard 明符星象之雨"
+  },
+  "[SpellCard] 明符「ペイルグロー」": {
+    "translation": "SpellCard 明符苍白辉光"
+  },
+  "[SpellCard] 暗符「シャドウコラプス」": {
+    "translation": "SpellCard 暗符暗影崩坏"
+  },
+  "[SpellCard] 月符「スターライトセレナーデ」": {
+    "translation": "SpellCard 月符星光小夜曲"
+  },
+  "[SpellCard] 炎符「フレアブレイク」": {
+    "translation": "SpellCard 炎符烈焰破"
+  },
+  "[SpellCard] 輝符「トゥインクルスピカ」": {
+    "translation": "SpellCard 輝符闪烁角宿一"
+  },
+  "[SpellCard] 闇符「常夜の舞」": {
+    "translation": "SpellCard 闇符常夜之舞"
   },
   "ze_Fracture": {
-    "translation": "ze_Fracture"
+    "translation": "残裂之域 作者:Kur4yam1 文本:Korihana"
   }
 }
