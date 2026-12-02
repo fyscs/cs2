@@ -1694,9 +1694,9 @@
   "ze_exit_this_earths_atomosphere": {
     "admin": true,
     "certainTimes": [-1],
-    "cooldown": 100,
+    "cooldown": 30,
     "nomination": true,
-    "price": 300,
+    "price": 600,
     "requiredOnline": -1,
     "requiredPlayers": 30
   },
