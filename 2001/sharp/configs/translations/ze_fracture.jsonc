@@ -44,8 +44,7 @@
     "translation": "我们需要激活核心..."
   },
   ">> 5 seconds left <<": {
-    "translation": "还剩5秒",
-    "countdown": 5
+    "translation": "还剩5秒"
   },
   ">> Admin set to Black Phase <<": {
     "translation": "管理员设置为黑暗阶段"
@@ -66,32 +65,31 @@
     "translation": "失败"
   },
   ">> Hold 10 seconds <<": {
-    "translation": "坚守10秒",
+    "translation": "坚守10秒"
   },
   ">> Hold 15 seconds <<": {
-    "translation": "坚守15秒",
+    "translation": "坚守15秒"
   },
   ">> Hold 20 seconds <<": {
-    "translation": "坚守20秒",
+    "translation": "坚守20秒"
   },
   ">> Hold 25 seconds <<": {
-    "translation": "坚守25秒",
+    "translation": "坚守25秒"
   },
   ">> Hold 30 seconds <<": {
-    "translation": "坚守30秒",
+    "translation": "坚守30秒"
   },
   ">> Hold 35 seconds <<": {
-    "translation": "坚守35秒",
+    "translation": "坚守35秒"
   },
   ">> Hold 45 seconds <<": {
-    "translation": "坚守45秒",
+    "translation": "坚守45秒"
   },
   ">> Hold 50 seconds <<": {
-    "translation": "坚守50秒",
+    "translation": "坚守50秒"
   },
   ">> Hold 70 seconds <<": {
-    "translation": "坚守70秒",
-    "countdown": 70
+    "translation": "坚守70秒"
   },
   ">> Power restored! <<": {
     "translation": "能量已恢复!"
@@ -109,15 +107,13 @@
     "translation": "成功!核心激活中..."
   },
   ">> Zombie teleport in 10 seconds <<": {
-    "translation": "僵尸将在10秒后传送",
-    "countdown": 10
+    "translation": "僵尸将在10秒后传送"
   },
   ">> Zombies reached the door <<": {
     "translation": "僵尸已到达门口"
   },
   ">> falltp update in 10 seconds <<": {
-    "translation": "坠落传送将在10秒后更新",
-    "countdown": 10
+    "translation": "坠落传送将在10秒后更新"
   },
   "Ammo - Human Item": {
     "translation": "弹药 - 人类神器"
