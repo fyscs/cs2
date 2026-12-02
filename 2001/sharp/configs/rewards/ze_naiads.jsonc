@@ -51,5 +51,21 @@
     "econPasses": 10,
     "econDamage": 24000,
     "econIntern": 0.3
+  },
+  "6": {
+    "rankPasses": 10,
+    "rankDamage": 18000,
+    "rankIntern": 0.4,
+    "econPasses": 7,
+    "econDamage": 24000,
+    "econIntern": 0.3
+  },
+  "7": {
+    "rankPasses": 8,
+    "rankDamage": 18000,
+    "rankIntern": 0.2,
+    "econPasses": 5,
+    "econDamage": 24000,
+    "econIntern": 0.2
   }
 }
