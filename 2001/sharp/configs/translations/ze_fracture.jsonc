@@ -1,6 +1,6 @@
 // Console SayText i18n file generator.
 // i18n Version v21
-// Copyright 2025 Kyle 'Kxnrl' Frankiss.
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
 // https://github.com/Kxnrl
 
   // 可用字段:
@@ -11,37 +11,37 @@
 
 {
   "Ammo - Human Item": {
-    "translation": "人类神器已拾取-弹药"
+    "translation": "弹药 - 人类道具"
   },
   "Heal - Human Item": {
-    "translation": "人类神器已拾取-治疗"
+    "translation": "治疗 - 人类道具"
   },
   "Push - Human Item": {
-    "translation": "人类神器已拾取-推力"
+    "translation": "推力 - 人类道具"
   },
   "Regain - Human Item": {
-    "translation": "人类神器已拾取-恢复"
+    "translation": "恢复 - 人类道具"
   },
   "Slow - Human Item": {
-    "translation": "人类神器已拾取-减速"
+    "translation": "减速 - 人类道具"
   },
   "ZM Freeze - Zombie Item": {
-    "translation": "僵尸神器已拾取-冰冻"
+    "translation": "冰冻 - 僵尸道具"
   },
   "ZM Gravity - Zombie Item": {
-    "translation": "僵尸神器已拾取-重力"
+    "translation": "重力 - 僵尸道具"
   },
   "[ Black Phase ]": {
-    "translation": "阶段-黑暗"
+    "translation": "[ 黑暗阶段 ]"
   },
   "[ Look Up ]": {
-    "translation": "抬头"
+    "translation": "[ 抬头 ]"
   },
   "[ Lunar Phase ]": {
-    "translation": "阶段-月光"
+    "translation": "[ 月光阶段 ]"
   },
   "[ Sunrise Phase ]": {
-    "translation": "阶段-日出"
+    "translation": "[ 日出阶段 ]"
   },
   "[ Timeleft : 0 ]": {
     "translation": "[ 剩余时间 : 0 ]"
@@ -407,45 +407,18 @@
     "countdown": 90
   },
   "[ Timeleft : 91 ]": {
-    "translation": "[ 剩余时间 : 91 ]",
-    "countdown": 91
+    "translation": "[ 剩余时间 : 91 ]"
   },
   "[ Timeleft : 92 ]": {
-    "translation": "[ 剩余时间 : 92 ]",
-    "countdown": 92
+    "translation": "[ 剩余时间 : 92 ]"
   },
   "[ Timeleft : 93 ]": {
-    "translation": "[ 剩余时间 : 93 ]",
-    "countdown": 93
+    "translation": "[ 剩余时间 : 93 ]"
   },
   "[ White Phase ]": {
-    "translation": "阶段-光明"
-  },
-  "[Auto activate]\nRecover nearby humans slowly.\nEffect : Regeneration\nRange : 400\nCooldown : Nothing": {
-    "translation": "[自动激活]缓慢治疗附近的人类."
-  },
-  "[E key to use]\nGiving bullets to nearby humans.\nDuration : 7 seconds\nEffect : Infinite ammo\nRange : 400\nCooldown : 75 seconds": {
-    "translation": "[按E键使用]为附近的人类提供子弹."
-  },
-  "[E key to use]\nPush zombies in a straight line.\nDuration : 7 seconds\nEffect : Push zombies\nRange : 600\nCooldown : 80 seconds": {
-    "translation": "[按E键使用]将僵尸沿直线推开."
-  },
-  "[E key to use]\nPush zombies in a straight line.\nDuration : 7 seconds\nEffect : Push zombies\nRange : 704\nCooldown : 80 seconds": {
-    "translation": "[按E键使用]将僵尸沿直线推开."
-  },
-  "[E key to use]\nRecover nearby humans.\nDuration : 7 seconds\nEffect : Heal(10HP/s)\nRange : 400\nCooldown : 65 seconds": {
-    "translation": "[按E键使用]治疗附近的人类."
-  },
-  "[E key to use]\nShoot out a bullet, slows down nearby humans when it hits.\nEffect : Freeze(4sec.)\nRange : 4000\nCooldown : 70 seconds": {
-    "translation": "[按E键使用]命中后减速附近的人类4秒."
-  },
-  "[E key to use]\nSlowly pull in nearby humans.\nDuration : 6 seconds\nEffect : Pull humans\nRange : 768\nCooldown : 80 seconds": {
-    "translation": "[按E键使用]将附近的人类拉过来."
-  },
-  "[E key to use]\nSlows down zombies in range.\nDuration : 7 seconds\nEffect : x0.3 speed in range\nRange : 384\nCooldown : 70 seconds": {
-    "translation": "[按E键使用]减速范围内的僵尸."
+    "translation": "[ 光明阶段 ]"
   },
   "ze_Fracture": {
-    "translation": "残裂之域 地图作者:Kur4yam1 文本:Korihana"
+    "translation": "ze_Fracture"
   }
 }
