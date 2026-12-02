@@ -1706,7 +1706,7 @@
     "cooldown": 30,
     "nomination": true,
     "price": 600,
-    "requiredOnline": 0,
+    "requiredOnline": -1,
     "requiredPlayers": 30
   },
   "ze_exit_this_earths_atomosphere_p": {
