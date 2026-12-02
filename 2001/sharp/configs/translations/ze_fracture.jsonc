@@ -434,44 +434,11 @@
   "[ White Phase ]": {
     "translation": "光明阶段"
   },
-  "[SpellCard] \"Drizzling Daydreams\"": {
-    "translation": "SpellCard 雾雨的白日梦"
-  },
-  "[SpellCard] \"Night Side Reflection\"": {
-    "translation": "SpellCard 夜侧倒影"
-  },
-  "[SpellCard] \"Vermion Prophecy\"": {
-    "translation": "SpellCard 朱红预言"
-  },
   "[SpellCard] ** Spell Failed... **": {
     "translation": "符卡失败..."
   },
   "[SpellCard] ** Spell Success! **": {
     "translation": "符卡击破!"
-  },
-  "[SpellCard] Burn Sign \"Flare Break\"": {
-    "translation": "SpellCard 炎符烈焰破"
-  },
-  "[SpellCard] Glow Sign \"Twinkle Spica\"": {
-    "translation": "SpellCard 辉符闪烁角宿一"
-  },
-  "[SpellCard] Light Sign \"Astrology Rain\"": {
-    "translation": "SpellCard 光符星象之雨"
-  },
-  "[SpellCard] Light Sign \"Cosmic Ray\"": {
-    "translation": "SpellCard 光符宇宙射线"
-  },
-  "[SpellCard] Light Sign \"Pale Glow\"": {
-    "translation": "SpellCard 光符苍白辉光"
-  },
-  "[SpellCard] Moon Sign \"Starlight Serenade\"": {
-    "translation": "SpellCard 月符星光小夜曲"
-  },
-  "[SpellCard] Night Sign \"Shadow Collapse\"": {
-    "translation": "SpellCard 夜符暗影崩坏"
-  },
-  "[SpellCard] Shadow Sign \"Midnight Dancing\"": {
-    "translation": "SpellCard 暗符午夜之舞"
   },
   "[SpellCard] 「ナイトサイドリフレクション」": {
     "translation": "SpellCard 夜侧倒影"
