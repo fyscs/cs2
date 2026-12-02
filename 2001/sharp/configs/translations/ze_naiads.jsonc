@@ -1,0 +1,313 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "***please dont live me***": {
+    "translation": "请不要离开我"
+  },
+  "***stage fail***": {
+    "translation": "关卡失败"
+  },
+  "***stage1***": {
+    "translation": "第1关"
+  },
+  "***stage2***": {
+    "translation": "第2关"
+  },
+  "***stage3***": {
+    "translation": "第3关"
+  },
+  "***stage4***": {
+    "translation": "第4关"
+  },
+  "***stage5***": {
+    "translation": "第5关"
+  },
+  "***stay with Naiads***": {
+    "translation": "留在Naiads身边"
+  },
+  "***wait for 10 sec***": {
+    "translation": "等待10秒",
+    "countdown": 10
+  },
+  "***wait for 20 sec***": {
+    "translation": "等待20秒",
+    "countdown": 20
+  },
+  "***wait for 25 sec***": {
+    "translation": "等待25秒",
+    "countdown": 25
+  },
+  "***wait for 30 sec***": {
+    "translation": "等待30秒",
+    "countdown": 30
+  },
+  "***wait for 40 sec***": {
+    "translation": "等待40秒",
+    "countdown": 40
+  },
+  "***wait for 50 sec***": {
+    "translation": "等待50秒",
+    "countdown": 50
+  },
+  "***you find the ture end***": {
+    "translation": "你发现了真结局"
+  },
+  "***zombie teleport  25 sec***": {
+    "translation": "僵尸传送在25秒后",
+    "countdown": 25
+  },
+  "***zombie teleport 15 sec***": {
+    "translation": "僵尸传送在15秒后",
+  },
+  "***zombie win***": {
+    "translation": "僵尸胜利"
+  },
+  "Flash Over[10]": {
+    "translation": "闪燃[10]",
+  },
+  "Flash Over[30]": {
+    "translation": "闪燃[30]",
+  },
+  "Flash Over[50]": {
+    "translation": "闪燃[50]",
+  },
+  "Flash Over[70]": {
+    "translation": "闪燃[70]",
+    "countdown": 70
+  },
+  "Flash Over[R]": {
+    "translation": "闪燃[就绪]"
+  },
+  "Flash Over[R](bottom E to use)": {
+    "translation": "闪燃[就绪](下方E键使用)"
+  },
+  "Fog[100]": {
+    "translation": "迷雾[100]",
+    "countdown": 100
+  },
+  "Fog[50]": {
+    "translation": "迷雾[50]",
+  },
+  "Fog[5]": {
+    "translation": "迷雾[5]",
+  },
+  "Fog[R]": {
+    "translation": "迷雾[就绪]"
+  },
+  "Framberge[20]": {
+    "translation": "炎刃[20]",
+  },
+  "Framberge[40]": {
+    "translation": "炎刃[40]",
+  },
+  "Framberge[60]": {
+    "translation": "炎刃[60]",
+  },
+  "Framberge[80]": {
+    "translation": "炎刃[80]",
+    "countdown": 80
+  },
+  "Framberge[R]": {
+    "translation": "炎刃[就绪]"
+  },
+  "Framberge[R](attack 2 to use)": {
+    "translation": "炎刃[就绪](鼠标右键使用)"
+  },
+  "Framberge[using]": {
+    "translation": "炎刃[使用中]"
+  },
+  "Frozen wall[20]": {
+    "translation": "冰墙[20]",
+  },
+  "Frozen wall[40]": {
+    "translation": "冰墙[40]",
+  },
+  "Frozen wall[60]": {
+    "translation": "冰墙[60]",
+  },
+  "Frozen wall[80]": {
+    "translation": "冰墙[80]",
+    "countdown": 80
+  },
+  "Frozen wall[R]": {
+    "translation": "冰墙[就绪]"
+  },
+  "Frozen wall[R](bottom E to use)": {
+    "translation": "冰墙[就绪](对下方按E键使用)"
+  },
+  "Frozenfield[100]": {
+    "translation": "冰封领域[100]",
+  },
+  "Frozenfield[150]": {
+    "translation": "冰封领域[150]",
+  },
+  "Frozenfield[200]": {
+    "translation": "冰封领域[200]",
+    "countdown": 200
+  },
+  "Frozenfield[50]": {
+    "translation": "冰封领域[50]",
+  },
+  "Frozenfield[R]": {
+    "translation": "冰封领域[就绪]"
+  },
+  "Frozenfield[R](top E to use)": {
+    "translation": "冰封领域[就绪](朝上方按E键使用)"
+  },
+  "GIGA FLARE[100]": {
+    "translation": "超级耀斑[100]",
+  },
+  "GIGA FLARE[150]": {
+    "translation": "超级耀斑[150]",
+    "countdown": 150
+  },
+  "GIGA FLARE[50]": {
+    "translation": "超级耀斑[50]",
+  },
+  "GIGA FLARE[R]": {
+    "translation": "超级耀斑[就绪]"
+  },
+  "GIGA FLARE[R](top E to use)": {
+    "translation": "超级耀斑[就绪](对上方按E键使用)"
+  },
+  "Gravity[100]": {
+    "translation": "重力[100]",
+    "countdown": 100
+  },
+  "Gravity[50]": {
+    "translation": "重力[50]",
+  },
+  "Gravity[5]": {
+    "translation": "重力[5]",
+  },
+  "Gravity[R]": {
+    "translation": "重力[就绪]"
+  },
+  "Heal[20]": {
+    "translation": "治疗[20]",
+  },
+  "Heal[40]": {
+    "translation": "治疗[40]",
+  },
+  "Heal[60]": {
+    "translation": "治疗[60]",
+  },
+  "Heal[80]": {
+    "translation": "治疗[80]",
+    "countdown": 80
+  },
+  "Heal[R]": {
+    "translation": "治疗[就绪]"
+  },
+  "Heal[R](attack 2 to use)": {
+    "translation": "治疗[就绪](按攻击2使用)"
+  },
+  "Naiads:Sorry, failed again this time": {
+    "translation": "Naiads:抱歉,这次又失败了"
+  },
+  "Naiads:Sorry, this time again...": {
+    "translation": "Naiads:抱歉,这次又..."
+  },
+  "Naiads:Undine please help me": {
+    "translation": "Naiads:Undine请帮帮我"
+  },
+  "Neikos Skill": {
+    "translation": "Neikos技能"
+  },
+  "No weirdness found this time": {
+    "translation": "这次没有发现异常"
+  },
+  "Salamander Skill": {
+    "translation": "Salamander技能"
+  },
+  "Salamander:I'm going to start the escape platform, hold them down": {
+    "translation": "Salamander:我准备启动逃生平台了,拖住它们"
+  },
+  "Salamander:I'm ready, go to the platform": {
+    "translation": "Salamander:我准备好了,去平台吧"
+  },
+  "Speed[30]": {
+    "translation": "加速[30]",
+    "countdown": 30
+  },
+  "Speed[5]": {
+    "translation": "加速[5]",
+    "countdown": 5
+  },
+  "Speed[60]": {
+    "translation": "加速[60]",
+    "countdown": 60
+  },
+  "Speed[R]": {
+    "translation": "加速[就绪]"
+  },
+  "Undine Skill": {
+    "translation": "Undine技能"
+  },
+  "[Attack 2]forcespawn sky laser(high damage) CD:10times 70sec": {
+    "translation": "[鼠标右键]生成天降激光(高伤害) 冷却:10次 70秒"
+  },
+  "[Attack 2]heal 200hp,infinite ammo,immune CD:80sec": {
+    "translation": "[鼠标右键]治疗200生命,无限弹药,免疫 冷却:80秒"
+  },
+  "[Attack 2]heal and speed CD:60sec": {
+    "translation": "[鼠标右键]治疗并加速 冷却:60秒"
+  },
+  "[Front E]forcespawn a small gravity ball press again can pull human CD:100": {
+    "translation": "[前方E]生成一个小重力球,再次按下可拉拽人类"
+  },
+  "[Front E]forcespawn fire ball when zombie touch it that will be slow CD:0sec": {
+    "translation": "[前方E]生成火球,僵尸触碰时会被减速"
+  },
+  "[Front E]forcespawn ice when zombie touch it the zombie will be freeze 1sec CD:0sec": {
+    "translation": "[前方E]生成冰块,僵尸触碰时会被冰冻1秒"
+  },
+  "[Top E]After 10sec will forcespawn a range to kill the zombie CD:200sec": {
+    "translation": "[头顶E]10秒后生成一片区域击杀僵尸"
+  },
+  "[Top E]After 5sec push zombie up and freeze them 11sec CD:150sec": {
+    "translation": "[头顶E]5秒后将僵尸击飞并冰冻11秒"
+  },
+  "[Top E]fog and slow human 5sec CD:100sec": {
+    "translation": "[头顶E]迷雾并使人类减速5秒"
+  },
+  "[bottom E]forcespawn a range when zombie touch it will be slow 7sec CD:70sec": {
+    "translation": "[脚底E]生成一片区域,僵尸触碰时会被减速7秒"
+  },
+  "[bottom E]forcespawn a wall when zombie touch it will be freeze 7sec CD:80sec": {
+    "translation": "[脚底E]生成一道墙,僵尸触碰时会被冰冻7秒"
+  },
+  "flash over is unlock": {
+    "translation": "闪燃已解锁"
+  },
+  "fog is unlock": {
+    "translation": "迷雾已解锁"
+  },
+  "frozen wall is unlock": {
+    "translation": "冰墙已解锁"
+  },
+  "frozenfield is unlock": {
+    "translation": "冰封领域已解锁"
+  },
+  "giga flare is unlock": {
+    "translation": "超级耀斑已解锁"
+  },
+  "gravity is unlock": {
+    "translation": "重力已解锁"
+  },
+  "music:End of Dream": {
+    "translation": "音乐:End of Dream"
+  },
+  "music:Record one's Dream": {
+    "translation": "音乐:Record one's Dream"
+  }
+}
