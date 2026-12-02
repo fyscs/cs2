@@ -1,0 +1,451 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2025 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "Ammo - Human Item": {
+    "translation": "人类神器已拾取-弹药"
+  },
+  "Heal - Human Item": {
+    "translation": "人类神器已拾取-治疗"
+  },
+  "Push - Human Item": {
+    "translation": "人类神器已拾取-推力"
+  },
+  "Regain - Human Item": {
+    "translation": "人类神器已拾取-恢复"
+  },
+  "Slow - Human Item": {
+    "translation": "人类神器已拾取-减速"
+  },
+  "ZM Freeze - Zombie Item": {
+    "translation": "僵尸神器已拾取-冰冻"
+  },
+  "ZM Gravity - Zombie Item": {
+    "translation": "僵尸神器已拾取-重力"
+  },
+  "[ Black Phase ]": {
+    "translation": "阶段-黑暗"
+  },
+  "[ Look Up ]": {
+    "translation": "抬头"
+  },
+  "[ Lunar Phase ]": {
+    "translation": "阶段-月光"
+  },
+  "[ Sunrise Phase ]": {
+    "translation": "阶段-日出"
+  },
+  "[ Timeleft : 0 ]": {
+    "translation": "[ 剩余时间 : 0 ]"
+  },
+  "[ Timeleft : 1 ]": {
+    "translation": "[ 剩余时间 : 1 ]",
+    "countdown": 1
+  },
+  "[ Timeleft : 10 ]": {
+    "translation": "[ 剩余时间 : 10 ]",
+    "countdown": 10
+  },
+  "[ Timeleft : 11 ]": {
+    "translation": "[ 剩余时间 : 11 ]",
+    "countdown": 11
+  },
+  "[ Timeleft : 12 ]": {
+    "translation": "[ 剩余时间 : 12 ]",
+    "countdown": 12
+  },
+  "[ Timeleft : 13 ]": {
+    "translation": "[ 剩余时间 : 13 ]",
+    "countdown": 13
+  },
+  "[ Timeleft : 14 ]": {
+    "translation": "[ 剩余时间 : 14 ]",
+    "countdown": 14
+  },
+  "[ Timeleft : 15 ]": {
+    "translation": "[ 剩余时间 : 15 ]",
+    "countdown": 15
+  },
+  "[ Timeleft : 16 ]": {
+    "translation": "[ 剩余时间 : 16 ]",
+    "countdown": 16
+  },
+  "[ Timeleft : 17 ]": {
+    "translation": "[ 剩余时间 : 17 ]",
+    "countdown": 17
+  },
+  "[ Timeleft : 18 ]": {
+    "translation": "[ 剩余时间 : 18 ]",
+    "countdown": 18
+  },
+  "[ Timeleft : 19 ]": {
+    "translation": "[ 剩余时间 : 19 ]",
+    "countdown": 19
+  },
+  "[ Timeleft : 2 ]": {
+    "translation": "[ 剩余时间 : 2 ]",
+    "countdown": 2
+  },
+  "[ Timeleft : 20 ]": {
+    "translation": "[ 剩余时间 : 20 ]",
+    "countdown": 20
+  },
+  "[ Timeleft : 21 ]": {
+    "translation": "[ 剩余时间 : 21 ]",
+    "countdown": 21
+  },
+  "[ Timeleft : 22 ]": {
+    "translation": "[ 剩余时间 : 22 ]",
+    "countdown": 22
+  },
+  "[ Timeleft : 23 ]": {
+    "translation": "[ 剩余时间 : 23 ]",
+    "countdown": 23
+  },
+  "[ Timeleft : 24 ]": {
+    "translation": "[ 剩余时间 : 24 ]",
+    "countdown": 24
+  },
+  "[ Timeleft : 25 ]": {
+    "translation": "[ 剩余时间 : 25 ]",
+    "countdown": 25
+  },
+  "[ Timeleft : 26 ]": {
+    "translation": "[ 剩余时间 : 26 ]",
+    "countdown": 26
+  },
+  "[ Timeleft : 27 ]": {
+    "translation": "[ 剩余时间 : 27 ]",
+    "countdown": 27
+  },
+  "[ Timeleft : 28 ]": {
+    "translation": "[ 剩余时间 : 28 ]",
+    "countdown": 28
+  },
+  "[ Timeleft : 29 ]": {
+    "translation": "[ 剩余时间 : 29 ]",
+    "countdown": 29
+  },
+  "[ Timeleft : 3 ]": {
+    "translation": "[ 剩余时间 : 3 ]",
+    "countdown": 3
+  },
+  "[ Timeleft : 30 ]": {
+    "translation": "[ 剩余时间 : 30 ]",
+    "countdown": 30
+  },
+  "[ Timeleft : 31 ]": {
+    "translation": "[ 剩余时间 : 31 ]",
+    "countdown": 31
+  },
+  "[ Timeleft : 32 ]": {
+    "translation": "[ 剩余时间 : 32 ]",
+    "countdown": 32
+  },
+  "[ Timeleft : 33 ]": {
+    "translation": "[ 剩余时间 : 33 ]",
+    "countdown": 33
+  },
+  "[ Timeleft : 34 ]": {
+    "translation": "[ 剩余时间 : 34 ]",
+    "countdown": 34
+  },
+  "[ Timeleft : 35 ]": {
+    "translation": "[ 剩余时间 : 35 ]",
+    "countdown": 35
+  },
+  "[ Timeleft : 36 ]": {
+    "translation": "[ 剩余时间 : 36 ]",
+    "countdown": 36
+  },
+  "[ Timeleft : 37 ]": {
+    "translation": "[ 剩余时间 : 37 ]",
+    "countdown": 37
+  },
+  "[ Timeleft : 38 ]": {
+    "translation": "[ 剩余时间 : 38 ]",
+    "countdown": 38
+  },
+  "[ Timeleft : 39 ]": {
+    "translation": "[ 剩余时间 : 39 ]",
+    "countdown": 39
+  },
+  "[ Timeleft : 4 ]": {
+    "translation": "[ 剩余时间 : 4 ]",
+    "countdown": 4
+  },
+  "[ Timeleft : 40 ]": {
+    "translation": "[ 剩余时间 : 40 ]",
+    "countdown": 40
+  },
+  "[ Timeleft : 41 ]": {
+    "translation": "[ 剩余时间 : 41 ]",
+    "countdown": 41
+  },
+  "[ Timeleft : 42 ]": {
+    "translation": "[ 剩余时间 : 42 ]",
+    "countdown": 42
+  },
+  "[ Timeleft : 43 ]": {
+    "translation": "[ 剩余时间 : 43 ]",
+    "countdown": 43
+  },
+  "[ Timeleft : 44 ]": {
+    "translation": "[ 剩余时间 : 44 ]",
+    "countdown": 44
+  },
+  "[ Timeleft : 45 ]": {
+    "translation": "[ 剩余时间 : 45 ]",
+    "countdown": 45
+  },
+  "[ Timeleft : 46 ]": {
+    "translation": "[ 剩余时间 : 46 ]",
+    "countdown": 46
+  },
+  "[ Timeleft : 47 ]": {
+    "translation": "[ 剩余时间 : 47 ]",
+    "countdown": 47
+  },
+  "[ Timeleft : 48 ]": {
+    "translation": "[ 剩余时间 : 48 ]",
+    "countdown": 48
+  },
+  "[ Timeleft : 49 ]": {
+    "translation": "[ 剩余时间 : 49 ]",
+    "countdown": 49
+  },
+  "[ Timeleft : 5 ]": {
+    "translation": "[ 剩余时间 : 5 ]",
+    "countdown": 5
+  },
+  "[ Timeleft : 50 ]": {
+    "translation": "[ 剩余时间 : 50 ]",
+    "countdown": 50
+  },
+  "[ Timeleft : 51 ]": {
+    "translation": "[ 剩余时间 : 51 ]",
+    "countdown": 51
+  },
+  "[ Timeleft : 52 ]": {
+    "translation": "[ 剩余时间 : 52 ]",
+    "countdown": 52
+  },
+  "[ Timeleft : 53 ]": {
+    "translation": "[ 剩余时间 : 53 ]",
+    "countdown": 53
+  },
+  "[ Timeleft : 54 ]": {
+    "translation": "[ 剩余时间 : 54 ]",
+    "countdown": 54
+  },
+  "[ Timeleft : 55 ]": {
+    "translation": "[ 剩余时间 : 55 ]",
+    "countdown": 55
+  },
+  "[ Timeleft : 56 ]": {
+    "translation": "[ 剩余时间 : 56 ]",
+    "countdown": 56
+  },
+  "[ Timeleft : 57 ]": {
+    "translation": "[ 剩余时间 : 57 ]",
+    "countdown": 57
+  },
+  "[ Timeleft : 58 ]": {
+    "translation": "[ 剩余时间 : 58 ]",
+    "countdown": 58
+  },
+  "[ Timeleft : 59 ]": {
+    "translation": "[ 剩余时间 : 59 ]",
+    "countdown": 59
+  },
+  "[ Timeleft : 6 ]": {
+    "translation": "[ 剩余时间 : 6 ]",
+    "countdown": 6
+  },
+  "[ Timeleft : 60 ]": {
+    "translation": "[ 剩余时间 : 60 ]",
+    "countdown": 60
+  },
+  "[ Timeleft : 61 ]": {
+    "translation": "[ 剩余时间 : 61 ]",
+    "countdown": 61
+  },
+  "[ Timeleft : 62 ]": {
+    "translation": "[ 剩余时间 : 62 ]",
+    "countdown": 62
+  },
+  "[ Timeleft : 63 ]": {
+    "translation": "[ 剩余时间 : 63 ]",
+    "countdown": 63
+  },
+  "[ Timeleft : 64 ]": {
+    "translation": "[ 剩余时间 : 64 ]",
+    "countdown": 64
+  },
+  "[ Timeleft : 65 ]": {
+    "translation": "[ 剩余时间 : 65 ]",
+    "countdown": 65
+  },
+  "[ Timeleft : 66 ]": {
+    "translation": "[ 剩余时间 : 66 ]",
+    "countdown": 66
+  },
+  "[ Timeleft : 67 ]": {
+    "translation": "[ 剩余时间 : 67 ]",
+    "countdown": 67
+  },
+  "[ Timeleft : 68 ]": {
+    "translation": "[ 剩余时间 : 68 ]",
+    "countdown": 68
+  },
+  "[ Timeleft : 69 ]": {
+    "translation": "[ 剩余时间 : 69 ]",
+    "countdown": 69
+  },
+  "[ Timeleft : 7 ]": {
+    "translation": "[ 剩余时间 : 7 ]",
+    "countdown": 7
+  },
+  "[ Timeleft : 70 ]": {
+    "translation": "[ 剩余时间 : 70 ]",
+    "countdown": 70
+  },
+  "[ Timeleft : 71 ]": {
+    "translation": "[ 剩余时间 : 71 ]",
+    "countdown": 71
+  },
+  "[ Timeleft : 72 ]": {
+    "translation": "[ 剩余时间 : 72 ]",
+    "countdown": 72
+  },
+  "[ Timeleft : 73 ]": {
+    "translation": "[ 剩余时间 : 73 ]",
+    "countdown": 73
+  },
+  "[ Timeleft : 74 ]": {
+    "translation": "[ 剩余时间 : 74 ]",
+    "countdown": 74
+  },
+  "[ Timeleft : 75 ]": {
+    "translation": "[ 剩余时间 : 75 ]",
+    "countdown": 75
+  },
+  "[ Timeleft : 76 ]": {
+    "translation": "[ 剩余时间 : 76 ]",
+    "countdown": 76
+  },
+  "[ Timeleft : 77 ]": {
+    "translation": "[ 剩余时间 : 77 ]",
+    "countdown": 77
+  },
+  "[ Timeleft : 78 ]": {
+    "translation": "[ 剩余时间 : 78 ]",
+    "countdown": 78
+  },
+  "[ Timeleft : 79 ]": {
+    "translation": "[ 剩余时间 : 79 ]",
+    "countdown": 79
+  },
+  "[ Timeleft : 8 ]": {
+    "translation": "[ 剩余时间 : 8 ]",
+    "countdown": 8
+  },
+  "[ Timeleft : 80 ]": {
+    "translation": "[ 剩余时间 : 80 ]",
+    "countdown": 80
+  },
+  "[ Timeleft : 81 ]": {
+    "translation": "[ 剩余时间 : 81 ]",
+    "countdown": 81
+  },
+  "[ Timeleft : 82 ]": {
+    "translation": "[ 剩余时间 : 82 ]",
+    "countdown": 82
+  },
+  "[ Timeleft : 83 ]": {
+    "translation": "[ 剩余时间 : 83 ]",
+    "countdown": 83
+  },
+  "[ Timeleft : 84 ]": {
+    "translation": "[ 剩余时间 : 84 ]",
+    "countdown": 84
+  },
+  "[ Timeleft : 85 ]": {
+    "translation": "[ 剩余时间 : 85 ]",
+    "countdown": 85
+  },
+  "[ Timeleft : 86 ]": {
+    "translation": "[ 剩余时间 : 86 ]",
+    "countdown": 86
+  },
+  "[ Timeleft : 87 ]": {
+    "translation": "[ 剩余时间 : 87 ]",
+    "countdown": 87
+  },
+  "[ Timeleft : 88 ]": {
+    "translation": "[ 剩余时间 : 88 ]",
+    "countdown": 88
+  },
+  "[ Timeleft : 89 ]": {
+    "translation": "[ 剩余时间 : 89 ]",
+    "countdown": 89
+  },
+  "[ Timeleft : 9 ]": {
+    "translation": "[ 剩余时间 : 9 ]",
+    "countdown": 9
+  },
+  "[ Timeleft : 90 ]": {
+    "translation": "[ 剩余时间 : 90 ]",
+    "countdown": 90
+  },
+  "[ Timeleft : 91 ]": {
+    "translation": "[ 剩余时间 : 91 ]",
+    "countdown": 91
+  },
+  "[ Timeleft : 92 ]": {
+    "translation": "[ 剩余时间 : 92 ]",
+    "countdown": 92
+  },
+  "[ Timeleft : 93 ]": {
+    "translation": "[ 剩余时间 : 93 ]",
+    "countdown": 93
+  },
+  "[ White Phase ]": {
+    "translation": "阶段-光明"
+  },
+  "[Auto activate]\nRecover nearby humans slowly.\nEffect : Regeneration\nRange : 400\nCooldown : Nothing": {
+    "translation": "[自动激活]缓慢治疗附近的人类."
+  },
+  "[E key to use]\nGiving bullets to nearby humans.\nDuration : 7 seconds\nEffect : Infinite ammo\nRange : 400\nCooldown : 75 seconds": {
+    "translation": "[按E键使用]为附近的人类提供子弹."
+  },
+  "[E key to use]\nPush zombies in a straight line.\nDuration : 7 seconds\nEffect : Push zombies\nRange : 600\nCooldown : 80 seconds": {
+    "translation": "[按E键使用]将僵尸沿直线推开."
+  },
+  "[E key to use]\nPush zombies in a straight line.\nDuration : 7 seconds\nEffect : Push zombies\nRange : 704\nCooldown : 80 seconds": {
+    "translation": "[按E键使用]将僵尸沿直线推开."
+  },
+  "[E key to use]\nRecover nearby humans.\nDuration : 7 seconds\nEffect : Heal(10HP/s)\nRange : 400\nCooldown : 65 seconds": {
+    "translation": "[按E键使用]治疗附近的人类."
+  },
+  "[E key to use]\nShoot out a bullet, slows down nearby humans when it hits.\nEffect : Freeze(4sec.)\nRange : 4000\nCooldown : 70 seconds": {
+    "translation": "[按E键使用]命中后减速附近的人类4秒."
+  },
+  "[E key to use]\nSlowly pull in nearby humans.\nDuration : 6 seconds\nEffect : Pull humans\nRange : 768\nCooldown : 80 seconds": {
+    "translation": "[按E键使用]将附近的人类拉过来."
+  },
+  "[E key to use]\nSlows down zombies in range.\nDuration : 7 seconds\nEffect : x0.3 speed in range\nRange : 384\nCooldown : 70 seconds": {
+    "translation": "[按E键使用]减速范围内的僵尸."
+  },
+  "ze_Fracture": {
+    "translation": "残裂之域 地图作者:Kur4yam1 文本:Korihana"
+  }
+}
