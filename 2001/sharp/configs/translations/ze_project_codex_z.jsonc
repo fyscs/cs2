@@ -10,187 +10,360 @@
   // countdown  (int)  -> 添加特殊的独立的倒计时
 
 {
-  "Admin force unlock stage PURPLE": {
-    "translation": "管理员强制解锁了关卡紫"
+  "......FALLEN......": {
+    "translation": "...坠落..."
   },
-  "Admin force unlock stage BLUE": {
-    "translation": "管理员强制解锁了关卡蓝"
+  "......GRAVITY......": {
+    "translation": "...重力..."
   },
-  "Admin force loading stage CODEX": {
-    "translation": "管理员选择了关卡CODEX"
+  "......LASER......": {
+    "translation": "...激光..."
   },
-  "Admin force unlock stage YELLOW": {
-    "translation": "管理员强制解锁了关卡黄W"
-  },
-  "Admin force unlock stage RED": {
-    "translation": "管理员强制解锁了关卡红"
-  },
-  "<<当前地图版本号为002>>": {
-    "translation": "当前地图版本号为002"
-  },
-  "0...6...0": {
-    "translation": "0...6...0"
-  },
-  "0...5...0": {
-    "translation": "0...5...0"
-  },
-  "0...4...0": {
-    "translation": "0...4...0"
-  },
-  "0...9...0": {
-    "translation": "0...9...0"
-  },
-  "0...8...0": {
-    "translation": "0...8...0"
-  },
-  "0...7...0": {
-    "translation": "0...7...0"
-  },
-  "1...2...0": {
-    "translation": "1...2...0"
-  },
-  "1...1...0": {
-    "translation": "1...1...0"
-  },
-  "1...0...0": {
-    "translation": "1...0...0"
-  },
-  "2...0...0": {
-    "translation": "2...0...0"
-  },
-  "1...5...0": {
-    "translation": "1...5...0"
-  },
-  "1...4...0": {
-    "translation": "1...4...0"
-  },
-  "1...3...0": {
-    "translation": "1...3...0"
-  },
-  "0...3...0": {
-    "translation": "0...3...0"
-  },
-  "0...2...0": {
-    "translation": "0...2...0"
-  },
-  "0...1...5": {
-    "translation": "0...1...5"
-  },
-  "0...1...0": {
-    "translation": "0...1...0"
-  },
-  "...5...": {
-    "translation": "...5..."
-  },
-  "...4...": {
-    "translation": "...4..."
-  },
-  "...3...": {
-    "translation": "...3..."
-  },
-  "...2...": {
-    "translation": "...2..."
+  "......SNOW......": {
+    "translation": "...暴雪..."
   },
   "...1...": {
     "translation": "...1..."
   },
+  "...2...": {
+    "translation": "...2..."
+  },
+  "...3...": {
+    "translation": "...3..."
+  },
+  "...4...": {
+    "translation": "...4..."
+  },
+  "...5...": {
+    "translation": "...5..."
+  },
+  "0...1...0": {
+    "translation": "0...1...0"
+  },
+  "0...1...5": {
+    "translation": "0...1...5"
+  },
+  "0...2...0": {
+    "translation": "0...2...0"
+  },
+  "0...3...0": {
+    "translation": "0...3...0"
+  },
+  "0...4...0": {
+    "translation": "0...4...0"
+  },
+  "0...5...0": {
+    "translation": "0...5...0"
+  },
+  "0...6...0": {
+    "translation": "0...6...0"
+  },
+  "0...7...0": {
+    "translation": "0...7...0"
+  },
+  "0...8...0": {
+    "translation": "0...8...0"
+  },
+  "0...9...0": {
+    "translation": "0...9...0"
+  },
+  "1...0...0": {
+    "translation": "1...0...0"
+  },
+  "1...1...0": {
+    "translation": "1...1...0"
+  },
+  "1...2...0": {
+    "translation": "1...2...0"
+  },
+  "1...3...0": {
+    "translation": "1...3...0"
+  },
+  "1...4...0": {
+    "translation": "1...4...0"
+  },
+  "1...5...0": {
+    "translation": "1...5...0"
+  },
+  "2...0...0": {
+    "translation": "2...0...0"
+  },
+  "<<QQ群聊:575698325>>": {
+    "translation": "QQ群聊:575698325"
+    "blocked: true"
+  },
+  "<<discord.gg/eXR7xumCfP>>": {
+    "translation": "discord.gg/eXR7xumCfP"
+    "blocked: true"
+  },
+  "<<oopz.cn/i/DGKzah>>": {
+    "translation": "oopz.cn/i/DGKzah"
+    "blocked: true"
+  },
+  "<<steamcommunity.com/groups/ZeroPort>>": {
+    "translation": "steamcommunity.com/groups/ZeroPort"
+    "blocked: true"
+  },
+  "<<反馈渠道 Feedback channel↓>>": {
+    "translation": "反馈渠道 Feedback channel"
+    "blocked: true"
+  },
+  "<<当前地图版本号为002>>": {
+    "translation": "当前地图版本号为002"
+  },
+  "AWAY FROM LOWER PLATFORM": {
+    "translation": "远离下层平台"
+  },
+  "Admin force loading stage CODEX": {
+    "translation": "管理员强制加载了Codex关卡"
+  },
+  "Admin force unlock stage BLUE": {
+    "translation": "管理员强制解锁了蓝色关卡"
+  },
+  "Admin force unlock stage PURPLE": {
+    "translation": "管理员强制解锁了紫色关卡"
+  },
+  "Admin force unlock stage RED": {
+    "translation": "管理员强制解锁了红色关卡"
+  },
+  "Admin force unlock stage YELLOW": {
+    "translation": "管理员强制解锁了黄色关卡"
+  },
+  "BLUE Item Unlock": {
+    "translation": "霜棱已解锁"
+  },
+  "CROUCH AT LOWER PLATFORM": {
+    "translation": "在下层平台蹲下"
+  },
+  "Color BLUE Recovered": {
+    "translation": "蓝色-霜棱之光已恢复"
+  },
+  "Color PURPLE Recovered": {
+    "translation": "紫色-奇点之光已恢复"
+  },
+  "Color RED Recovered": {
+    "translation": "红色-脉冲之光已恢复"
+  },
+  "Color YELLOW Recovered": {
+    "translation": "黄色-暖晶之光已恢复"
+  },
+  "Current Music: Electric Love": {
+    "translation": "当前音乐:Electric Love"
+  },
+  "Current Music: Guo": {
+    "translation": "当前音乐:Guo"
+  },
+  "Current Music: Moon Halo": {
+    "translation": "当前音乐:Moon Halo"
+  },
+  "Current Music: New Wave Hookers": {
+    "translation": "当前音乐:New Wave Hookers"
+  },
+  "Current Music: On A Good Day": {
+    "translation": "当前音乐:On A Good Day"
+  },
+  "Current Music: Plastic Love": {
+    "translation": "当前音乐:Plastic Love"
+  },
+  "Current Music: Sparkle": {
+    "translation": "当前音乐:Sparkle"
+  },
+  "Current Music: The Last Blossom": {
+    "translation": "当前音乐:The Last Blossom"
+  },
+  "Current Music: The Way Home": {
+    "translation": "当前音乐:The Way Home"
+  },
+  "Current Music: Untitled": {
+    "translation": "当前音乐:Untitled"
+  },
+  "Current Stage ... CODEX": {
+    "translation": "当前关卡 ... Codex"
+  },
+  "Current Stage RTV": {
+    "translation": "当前关卡 ... RTV"
+  },
+  "Current Stage: BLUE": {
+    "translation": "当前关卡:蓝色"
+  },
+  "Current Stage: PURPLE": {
+    "translation": "当前关卡:紫色"
+  },
+  "Current Stage: RED": {
+    "translation": "当前关卡:红色"
+  },
+  "Current Stage: RTV": {
+    "translation": "当前关卡: ... RTV"
+  },
+  "Current Stage: YELLOW": {
+    "translation": "当前关卡:黄色"
+  },
+  "Fight the PURPLE CRYSTAL to break it......": {
+    "translation": "攻击紫色水晶将其击碎......"
+  },
+  "HIDE UNDER THE BOSS": {
+    "translation": "躲在Boss下方"
+  },
+  "LOOK UP AND STAY ALIVE": {
+    "translation": "抬头并活下去"
+  },
+  "Map Completed": {
+    "translation": "地图完成"
+  },
+  "PURPLE Item Unlock": {
+    "translation": "奇点已解锁"
+  },
+  "RED Item Unlock": {
+    "translation": "脉冲已解锁"
+  },
+  "Recovering BLUE......": {
+    "translation": "正在恢复蓝色......"
+  },
+  "Recovering PURPLE......": {
+    "translation": "正在恢复紫色......"
+  },
+  "Recovering RED......": {
+    "translation": "正在恢复红色......"
+  },
+  "Recovering YELLOW......": {
+    "translation": "正在恢复黄色......"
+  },
+  "Special Thanks to Chrazini for Beautiful Letters!": {
+    "translation": "特别感谢Chrazini制作的精美字体!"
+  },
+  "Stage BLUE Completed": {
+    "translation": "蓝色关卡完成"
+  },
+  "Stage CODEX Completed": {
+    "translation": "Codex关卡完成"
+  },
+  "Stage PURPLE Completed": {
+    "translation": "紫色关卡完成"
+  },
+  "Stage RED Completed": {
+    "translation": "红色关卡完成"
+  },
+  "Stage YELLOW Completed": {
+    "translation": "黄色关卡完成"
+  },
+  "Step on the TOP of the BLUE CRYSTAL to break it......": {
+    "translation": "踩上蓝色水晶顶部将其击碎......"
+  },
+  "Thank you for playing": {
+    "translation": "感谢游玩"
+  },
+  "Touch the Laser to break the YELLOW CRYSTAL......": {
+    "translation": "触碰激光击碎黄色水晶......"
+  },
+  "Unknown stage, use the Admin button below the spawn to set the stage.": {
+    "translation": "未知关卡,请使用出生点下方的管理员按钮设置关卡."
+  },
+  "YELLOW Item Unlock": {
+    "translation": "暖晶已解锁"
+  },
+  "Zombie Detected, Stage Fail": {
+    "translation": "检测到僵尸,关卡失败"
+  },
   "[1/10]": {
-    "translation": "[1/10]"
-  },
-  "[2/10]": {
-    "translation": "[2/10]"
-  },
-  "[3/10]": {
-    "translation": "[3/10]"
-  },
-  "[4/10]": {
-    "translation": "[4/10]"
-  },
-  "[5/10]": {
-    "translation": "[5/10]"
-  },
-  "[6/10]": {
-    "translation": "[6/10]"
-  },
-  "[7/10]": {
-    "translation": "[7/10]"
-  },
-  "[8/10]": {
-    "translation": "[8/10]"
-  },
-  "[9/10]": {
-    "translation": "[9/10]"
-  },
-  "[10/10]": {
-    "translation": "[10/10]"
+    "translation": "1/10"
   },
   "[1/4]": {
-    "translation": "[1/4]"
-  },
-  "[2/4]": {
-    "translation": "[2/4]"
-  },
-  "[3/4]": {
-    "translation": "[3/4]"
-  },
-  "[4/4]": {
-    "translation": "[4/4]"
+    "translation": "1/4"
   },
   "[1/5]": {
-    "translation": "[1/5]"
-  },
-  "[2/5]": {
-    "translation": "[2/5]"
-  },
-  "[3/5]": {
-    "translation": "[3/5]"
-  },
-  "[4/5]": {
-    "translation": "[4/5]"
-  },
-  "[5/5]": {
-    "translation": "[5/5]"
-  },
-  "[1/8]": {
-    "translation": "[1/8]"
-  },
-  "[2/8]": {
-    "translation": "[2/8]"
-  },
-  "[3/8]": {
-    "translation": "[3/8]"
-  },
-  "[4/8]": {
-    "translation": "[4/8]"
-  },
-  "[5/8]": {
-    "translation": "[5/8]"
-  },
-  "[6/8]": {
-    "translation": "[6/8]"
-  },
-  "[7/8]": {
-    "translation": "[7/8]"
-  },
-  "[8/8]": {
-    "translation": "[8/8]"
+    "translation": "1/5"
   },
   "[1/6]": {
-    "translation": "[1/6]"
+    "translation": "1/6"
+  },
+  "[1/8]": {
+    "translation": "1/8"
+  },
+  "[10/10]": {
+    "translation": "10/10"
+  },
+  "[2/10]": {
+    "translation": "2/10"
+  },
+  "[2/4]": {
+    "translation": "2/4"
+  },
+  "[2/5]": {
+    "translation": "2/5"
   },
   "[2/6]": {
-    "translation": "[2/6]"
+    "translation": "2/6"
+  },
+  "[2/8]": {
+    "translation": "2/8"
+  },
+  "[3/10]": {
+    "translation": "3/10"
+  },
+  "[3/4]": {
+    "translation": "3/4"
+  },
+  "[3/5]": {
+    "translation": "3/5"
   },
   "[3/6]": {
-    "translation": "[3/6]"
+    "translation": "3/6"
+  },
+  "[3/8]": {
+    "translation": "3/8"
+  },
+  "[4/10]": {
+    "translation": "4/10"
+  },
+  "[4/4]": {
+    "translation": "4/4"
+  },
+  "[4/5]": {
+    "translation": "4/5"
   },
   "[4/6]": {
-    "translation": "[4/6]"
+    "translation": "4/6"
+  },
+  "[4/8]": {
+    "translation": "4/8"
+  },
+  "[5/10]": {
+    "translation": "5/10"
+  },
+  "[5/5]": {
+    "translation": "5/5"
   },
   "[5/6]": {
-    "translation": "[5/6]"
+    "translation": "5/6"
+  },
+  "[5/8]": {
+    "translation": "5/8"
+  },
+  "[6/10]": {
+    "translation": "6/10"
   },
   "[6/6]": {
-    "translation": "[6/6]"
+    "translation": "6/6"
+  },
+  "[6/8]": {
+    "translation": "6/8"
+  },
+  "[7/10]": {
+    "translation": "7/10"
+  },
+  "[7/8]": {
+    "translation": "7/8"
+  },
+  "[8/10]": {
+    "translation": "8/10"
+  },
+  "[8/8]": {
+    "translation": "8/8"
+  },
+  "[9/10]": {
+    "translation": "9/10"
+  },
+  "ouch the BOTTOM of the RED CRYSTAL to break it......": {
+    "translation": "触碰红色水晶底部将其击碎......"
   }
 }
