@@ -326,4 +326,36 @@
   "[We need to find 4 cubes and destroy it]": {
     "translation": "找到并摧毁4个方块"
   },
-  "[Will continue on my next map
+  "[Will continue on my next map]": {
+    "translation": "下张地图再继续"
+  },
+  "[You have 160 secs to find all cubes and destroy them]": {
+    "translation": "160秒内找到并摧毁所有方块"
+  },
+  "[Zombie item spawned]": {
+    "translation": "僵尸道具已生成"
+  },
+  "[Zombie shortcut has broken]": {
+    "translation": "僵尸捷径已被破坏"
+  },
+  "[Zombie tele in 10 secs]": {
+    "translation": "10秒后僵尸传送",
+    "countdown": 10
+  },
+  "[Zombie teleport in 10 secs]": {
+    "translation": "10秒后僵尸传送",
+    "countdown": 10
+  },
+  "[Zombie will free in 10 secs]": {
+    "translation": "僵尸10秒后解放",
+    "countdown": 10
+  },
+  "[Zombie will tele in 10 secs]": {
+    "translation": "10秒后僵尸传送",
+    "countdown": 10
+  },
+  "[afk tele in 3 secs]": {
+    "translation": "3秒后挂机传送",
+    "countdown": 3
+  }
+}
