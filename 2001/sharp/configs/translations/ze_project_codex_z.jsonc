@@ -208,9 +208,6 @@
   "Recovering YELLOW......": {
     "translation": "正在恢复黄色......"
   },
-  "Special Thanks to Chrazini for Beautiful Letters!": {
-    "translation": "特别感谢Chrazini制作的精美字体!"
-  },
   "Stage BLUE Completed": {
     "translation": "蓝色关卡完成"
   },
@@ -227,16 +224,13 @@
     "translation": "黄色关卡完成"
   },
   "Step on the TOP of the BLUE CRYSTAL to break it......": {
-    "translation": "踩上蓝色水晶顶部将其击碎......"
+    "translation": "踩上蓝色水晶顶部将其击碎..."
   },
   "Thank you for playing": {
     "translation": "感谢游玩"
   },
   "Touch the Laser to break the YELLOW CRYSTAL......": {
-    "translation": "触碰激光击碎黄色水晶......"
-  },
-  "Unknown stage, use the Admin button below the spawn to set the stage.": {
-    "translation": "未知关卡,请使用出生点下方的管理员按钮设置关卡."
+    "translation": "触碰激光击碎黄色水晶..."
   },
   "YELLOW Item Unlock": {
     "translation": "暖晶已解锁"
@@ -344,6 +338,6 @@
     "translation": "9/10"
   },
   "ouch the BOTTOM of the RED CRYSTAL to break it......": {
-    "translation": "触碰红色水晶底部将其击碎......"
+    "translation": "触碰红色水晶底部将其击碎..."
   }
 }
