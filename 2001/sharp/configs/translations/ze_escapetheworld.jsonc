@@ -10,10 +10,6 @@
   // countdown  (int)  -> 添加特殊的独立的倒计时
 
 {
-  " [Teleport in 20 secs ]": {
-    "translation": "20秒后传送",
-    "countdown": 20
-  },
   "Don't use the healthshot,or you will become 1 hp": {
     "translation": "别用医疗针,否则只剩1血"
   },
@@ -53,7 +49,7 @@
     "countdown": 13
   },
   "[All 4 cube have break DON'T MOVE you will teleport back in 5 secs]": {
-    "translation": "方块已毁,别动,5秒后传送",
+    "translation": "4方块已毁,别动,5秒后传回",
     "countdown": 5
   },
   "[DOOR WILL CLOSE IN 10 SECS!!!!]": {
@@ -171,7 +167,7 @@
     "translation": "看,有两部电话"
   },
   "[Map made by K-31]": {
-    "translation": "地图作者 K-31 文本:Korihana"
+    "translation": "地图作者 K-31"
   },
   "[Map port by 沉默中的羔羊]": {
     "translation": "地图移植 沉默中的羔羊"
@@ -218,6 +214,9 @@
   },
   "[Shoot the white cube]": {
     "translation": "射击白色方块"
+  },
+  "[Special Thanks Excaliber]": {
+    "translation": "特别感谢 Excaliber"
   },
   "[Stage 1 Complete]": {
     "translation": "第1关完成"
@@ -267,8 +266,14 @@
   "[Thank to Xeval for rtv2 music]": {
     "translation": "感谢Xeval制作RTV2音乐"
   },
+  "[Thanks Doan xem for music lv 3]": {
+    "translation": "感谢Doan xem提供第3关音乐"
+  },
   "[Thanks for playing my map]": {
     "translation": "感谢游玩我的地图"
+  },
+  "[Thanks to server Syndoria and tester for test my map]": {
+    "translation": "感谢Syndoria服务器与测试者"
   },
   "[The core is working again!!]": {
     "translation": "核心重新运作了"
@@ -281,7 +286,7 @@
     "translation": "第二条僵尸捷径已开"
   },
   "[This is my first map pls enjoy ^-^]": {
-    "translation": "这是我的第一张图"
+    "translation": "这是我的第一张图,请享用"
   },
   "[WHAT !?!]": {
     "translation": "什么?!"
@@ -321,36 +326,4 @@
   "[We need to find 4 cubes and destroy it]": {
     "translation": "找到并摧毁4个方块"
   },
-  "[Will continue on my next map]": {
-    "translation": "下张地图再继续"
-  },
-  "[You have 160 secs to find all cubes and destroy them]": {
-    "translation": "160秒内找到并摧毁所有方块"
-  },
-  "[Zombie item spawned]": {
-    "translation": "僵尸道具已生成"
-  },
-  "[Zombie shortcut has broken]": {
-    "translation": "僵尸捷径已被破坏"
-  },
-  "[Zombie tele in 10 secs]": {
-    "translation": "10秒后僵尸传送",
-    "countdown": 10
-  },
-  "[Zombie teleport in 10 secs]": {
-    "translation": "10秒后僵尸传送",
-    "countdown": 10
-  },
-  "[Zombie will free in 10 secs]": {
-    "translation": "僵尸10秒后解放",
-    "countdown": 10
-  },
-  "[Zombie will tele in 10 secs]": {
-    "translation": "10秒后僵尸传送",
-    "countdown": 10
-  },
-  "[afk tele in 3 secs]": {
-    "translation": "3秒后挂机传送",
-    "countdown": 3
-  }
-}
+  "[Will continue on my next map
