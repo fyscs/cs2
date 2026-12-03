@@ -215,10 +215,10 @@
     "translation": "Salamander技能"
   },
   "Salamander:I'm going to start the escape platform, hold them down": {
-    "translation": "Salamander:我准备启动逃生平台了,拖住它们"
+    "translation": "我准备启动逃生平台了,拖住它们"
   },
   "Salamander:I'm ready, go to the platform": {
-    "translation": "Salamander:我准备好了,去平台吧"
+    "translation": "我准备好了,去平台吧"
   },
   "Speed[30]": {
     "translation": "加速冷却还有30秒"
@@ -236,37 +236,37 @@
     "translation": "Undine技能"
   },
   "[Attack 2]forcespawn sky laser(high damage) CD:10times 70sec": {
-    "translation": "鼠标右键生成天降激光(高伤害) 冷却:10次"
+    "translation": "右键生成激光"
   },
   "[Attack 2]heal 200hp,infinite ammo,immune CD:80sec": {
-    "translation": "鼠标右键治疗200生命,无限弹药,免疫"
+    "translation": "右键治疗200生命"
   },
   "[Attack 2]heal and speed CD:60sec": {
-    "translation": "鼠标右键治疗并加速"
+    "translation": "右键治疗并加速"
   },
   "[Front E]forcespawn a small gravity ball press again can pull human CD:100": {
-    "translation": "前方E生成一个小重力球,再次按下可拉拽人类"
+    "translation": "前方E,再次按下拉拽人类"
   },
   "[Front E]forcespawn fire ball when zombie touch it that will be slow CD:0sec": {
-    "translation": "前方E生成火球,僵尸触碰时会被减速"
+    "translation": "前方E,生成火球,僵尸触碰减速"
   },
   "[Front E]forcespawn ice when zombie touch it the zombie will be freeze 1sec CD:0sec": {
-    "translation": "前方E生成冰块,僵尸触碰时会被冰冻1秒"
+    "translation": "前方E,生成冰块,僵尸触碰会冰冻"
   },
   "[Top E]After 10sec will forcespawn a range to kill the zombie CD:200sec": {
-    "translation": "抬头E10秒后生成一片区域击杀僵尸"
+    "translation": "抬头E,10秒后生成区域击杀僵尸"
   },
   "[Top E]After 5sec push zombie up and freeze them 11sec CD:150sec": {
-    "translation": "抬头E5秒后将僵尸击飞并冰冻11秒"
+    "translation": "抬头E,5秒后将僵尸击飞并冰冻"
   },
   "[Top E]fog and slow human 5sec CD:100sec": {
-    "translation": "抬头E迷雾并使人类减速5秒"
+    "translation": "抬头E,迷雾使人类减速5秒"
   },
   "[bottom E]forcespawn a range when zombie touch it will be slow 7sec CD:70sec": {
-    "translation": "低头E生成一片区域,僵尸触碰时会被减速7秒"
+    "translation": "低头E,生成区域,僵尸触碰时被减速"
   },
   "[bottom E]forcespawn a wall when zombie touch it will be freeze 7sec CD:80sec": {
-    "translation": "低头E生成一道墙,僵尸触碰时会被冰冻7秒"
+    "translation": "低头E,生成墙,僵尸触碰时被冰冻"
   },
   "flash over is unlock": {
     "translation": "闪燃已解锁"
@@ -287,9 +287,9 @@
     "translation": "重力已解锁"
   },
   "music:End of Dream": {
-    "translation": "音乐:梦之终结"
+    "translation": "音乐:End of Dream"
   },
   "music:Record one's Dream": {
-    "translation": "音乐:记录梦境"
+    "translation": "音乐:Record one's Dream"
   }
 }
