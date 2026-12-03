@@ -1,0 +1,60 @@
+// BossHP configuration file generator.
+// Boss Version v23
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+{
+  "Counters": [
+    {
+      "iterator": "hpc1",
+      "hitbox": "hit1",
+      "display": "第一关核心"
+    },
+    {
+      "iterator": "bosshpc",
+      "hitbox": "bosshit",
+      "display": "奈亚德斯",
+      "stages": 5
+    },
+    {
+      "iterator": "boss2hpc",
+      "hitbox": "boss2hit",
+      "display": "第三关奈亚德斯",
+      "stages": 5
+    },
+    {
+      "iterator": "twin1hpc",
+      "hitbox": "twin1hit",
+      "display": "双子一号",
+      "stages": 5
+    },
+    {
+      "iterator": "twin2hpc",
+      "hitbox": "twin2hit",
+      "display": "双子二号",
+      "stages": 5
+    },
+    {
+      "iterator": "hpc2",
+      "hitbox": "snaiadshp",
+      "display": "影之奈亚德斯"
+    },
+    {
+      "iterator": "fnlhpc",
+      "hitbox": "finaltrackb",
+      "display": "终局奈亚德斯",
+      "stages": 2
+    },
+    {
+      "iterator": "rtv1hpc2",
+      "hitbox": "rtv1trackb",
+      "display": "奈亚德斯",
+      "stages": 10
+    },
+    {
+      "iterator": "exhpc",
+      "hitbox": "exhit",
+      "display": "隐藏水晶"
+    }
+  ]
+}

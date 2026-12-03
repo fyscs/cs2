@@ -3680,6 +3680,15 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "ze_naiads": {
+    "admin": true,
+    "certainTimes": [-1],
+    "cooldown": 100,
+    "nomination": false,
+    "price": 500,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "ze_name_defense": {
     "admin": false,
     "certainTimes": [-1],

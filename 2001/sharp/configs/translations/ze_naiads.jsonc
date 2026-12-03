@@ -1,0 +1,88 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+{
+  "***stage1***": {
+    "translation": "第一关"
+  },
+  "***stage2***": {
+    "translation": "第二关"
+  },
+  "***stage3***": {
+    "translation": "第三关"
+  },
+  "***stage4***": {
+    "translation": "第四关"
+  },
+  "***stage5***": {
+    "translation": "第五关"
+  },
+  "***wait for 10 sec***": {
+    "translation": "请坚守 10 秒",
+    "countdown": 10
+  },
+  "***wait for 20 sec***": {
+    "translation": "请坚守 20 秒",
+    "countdown": 20
+  },
+  "***wait for 25 sec***": {
+    "translation": "请坚守 25 秒",
+    "countdown": 25
+  },
+  "***wait for 30 sec***": {
+    "translation": "请坚守 30 秒",
+    "countdown": 30
+  },
+  "***wait for 40 sec***": {
+    "translation": "请坚守 40 秒",
+    "countdown": 40
+  },
+  "***wait for 50 sec***": {
+    "translation": "请坚守 50 秒",
+    "countdown": 50
+  },
+  "***zombie teleport 15 sec***": {
+    "translation": "僵尸将在 15 秒后传送",
+    "countdown": 15
+  },
+  "***zombie teleport  25 sec***": {
+    "translation": "僵尸将在 25 秒后传送",
+    "countdown": 25
+  },
+  "***stay with Naiads***": {
+    "translation": "跟紧奈亚德斯"
+  },
+  "***please dont live me***": {
+    "translation": "求你们别丢下我"
+  },
+  "***stage fail***": {
+    "translation": "关卡挑战失败",
+    "clearTimer": true
+  },
+  "***zombie win***": {
+    "translation": "僵尸获胜",
+    "clearTimer": true
+  },
+  "***you find the ture end***": {
+    "translation": "你们找到了真结局",
+    "clearTimer": true
+  },
+  "Naiads:Undine please help me": {
+    "translation": "奈亚德斯: 温蒂妮，求你帮帮我!"
+  },
+  "Ryuli signed a contract with Undine": {
+    "translation": "琉璃与温蒂妮签订了契约"
+  },
+  "music:Record one's Dream": {
+    "translation": "音乐: Record one's Dream"
+  },
+  "music:End of Dream": {
+    "translation": "音乐: End of Dream"
+  },
+  "还有12秒": {
+    "translation": "还有12秒",
+    "countdown": 12
+  }
+}
