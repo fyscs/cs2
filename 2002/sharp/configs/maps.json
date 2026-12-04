@@ -269,6 +269,15 @@
     "requiredOnline": -1,
     "requiredPlayers": 10
   },
+  "ttt_cs2_skyscraper_2017_b1": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "ttt_cs2_slender_slayers": {
     "admin": false,
     "certainTimes": [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
