@@ -224,6 +224,10 @@
     "translation": "回收站最终门将在85秒后开启",
     "countdown": 85
   },
+  ">Recycling Stations< Final door will open in 145 sec.": {
+    "translation": "回收站最终门将在145秒后开启",
+    "countdown": 145
+  },
   ">Recycling Stations< It's not working,We have to find another way out.": {
     "translation": "回收站它不工作了,得找另一条出路"
   },
@@ -233,6 +237,10 @@
   ">Warehouse< Final door will open in 85 sec.": {
     "translation": "仓库最终门将在85秒后开启",
     "countdown": 85
+  },
+  ">Warehouse< Final door will open in 145 sec.": {
+    "translation": "仓库最终门将在145秒后开启",
+    "countdown": 145
   },
   ">Warehouse< It's not working,We have to find another way out.": {
     "translation": "仓库它不工作了,得找另一条出路"
@@ -316,6 +324,9 @@
   ">> A human traded Spirit Detecter,Metarials -300 <<": {
     "translation": "交易了灵体探测器 材料减300"
   },
+  ">> A human traded Spirit Detecter,Metarials -250 <<": {
+    "translation": "交易了灵体探测器 材料减250"
+  },
   ">> You need to left store to let other teammate trade. <<": {
     "translation": "你需要离开商店让其他队友交易"
   },
@@ -332,6 +343,10 @@
     "translation": "所有幻影实体能力将在30秒后解锁",
     "blocked": true
   },
+  "> All Phantom Entity's ability unlock in 26 sec. <": {
+    "translation": "所有幻影实体能力将在26秒后解锁",
+    "countdown": 26
+  },
   ">> Phantom Partygoner ability has locked. <<": {
     "translation": "幻影派对人能力已锁定"
   },
@@ -341,6 +356,10 @@
   ">Market< Final door will open in 85 sec.": {
     "translation": "市场最终门将在85秒后开启",
     "countdown": 85
+  },
+  ">Market< Final door will open in 145 sec.": {
+    "translation": "市场最终门将在145秒后开启",
+    "countdown": 145
   },
   ">Market< It's not working,We have to find another way out.": {
     "translation": "市场它不工作了 得找另一条出路"
@@ -721,6 +740,9 @@
   ">Liquid Pain< Press E to drink pain,if you want to try it?...": {
     "translation": ">Liquid Pain< Press E to drink pain,if you want to try it?...",
     "blocked": true
+  },
+  "< Partygoner are immune bullets,Don't stick together. >": {
+    "translation": "派对客免疫子弹,别挤在一起"
   },
   "僵尸技能已启用": {
     "translation": "请注意: 僵尸技能已启用"
