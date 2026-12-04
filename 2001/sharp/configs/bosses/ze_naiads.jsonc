@@ -1,46 +1,28 @@
-// BossHP configuration file generator.
-// Boss Version v23
-// Copyright 2026 Kyle 'Kxnrl' Frankiss.
-// https://github.com/Kxnrl
-
-  // 可用字段:
-  // [Boss (Breakables/Counters)]
-  // display    (string)   -> 显示的名称
-  // hitbox     (string)   -> 打击框
-  // stages     (int)      -> 阶段数
-  // target     (string)   -> 目标名称 (Breakable only)
-  // count      (int)      -> 血条格数 (Breakable only)
-  // iterator   (string)   -> 计数器 (MathCounter only)
-  // backup     (string)   -> 后备计数器 (MathCounter only)
-  // mass       (int)      -> 后备算法参数 (MathCounter only)
-  // counter    (string)   -> 血条计数器 (MathCounter only)
-  // increase   (bool)     -> iterator是OnHitMax模式 (MathCounter only) 
-  // reverse    (bool)     -> counter是OnHitMax模式 (MathCounter only)
-  // [Npc (Monsters)]
-  // display    (string)   -> 显示的名称
-  // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
-
 {
   "Counters": [
     {
       "iterator": "bosshpc",
       "hitbox": "bosshit",
-      "display": "那伊阿得斯"
+      "display": "那伊阿得斯",
+      "stages": 5
     },
     {
       "iterator": "boss2hpc",
       "hitbox": "boss2hit",
-      "display": "那伊阿得斯"
+      "display": "那伊阿得斯",
+      "stages": 5
     },
     {
       "iterator": "twin1hpc",
       "hitbox": "twin1hit",
-      "display": "双生那伊-其一"
+      "display": "双生那伊-其一",
+      "stages": 5
     },
     {
       "iterator": "twin2hpc",
       "hitbox": "twin2hit",
-      "display": "双生那伊-其二"
+      "display": "双生那伊-其二",
+      "stages": 5
     },
     {
       "iterator": "exhpc",
@@ -51,6 +33,23 @@
       "iterator": "hpc1",
       "hitbox": "hit1",
       "display": "那伊阿得斯"
+    },
+    {
+      "iterator": "hpc2",
+      "hitbox": "snaiadshp",
+      "display": "影之那伊阿得斯"
+    },
+    {
+      "iterator": "fnlhpc",
+      "hitbox": "finaltrackb",
+      "display": "终局那伊阿得斯",
+      "stages": 2
+    },
+    {
+      "iterator": "rtv1hpc2",
+      "hitbox": "rtv1trackb",
+      "display": "RTV1那伊阿得斯",
+      "stages": 10
     }
   ]
 }
