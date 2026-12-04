@@ -225,8 +225,7 @@
     "countdown": 85
   },
   ">Recycling Stations< Final door will open in 145 sec.": {
-    "translation": "回收站最终门将在145秒后开启",
-    "countdown": 145
+    "translation": "回收站最终门将在145秒后开启"
   },
   ">Recycling Stations< It's not working,We have to find another way out.": {
     "translation": "回收站它不工作了,得找另一条出路"
@@ -239,8 +238,7 @@
     "countdown": 85
   },
   ">Warehouse< Final door will open in 145 sec.": {
-    "translation": "仓库最终门将在145秒后开启",
-    "countdown": 145
+    "translation": "仓库最终门将在145秒后开启"
   },
   ">Warehouse< It's not working,We have to find another way out.": {
     "translation": "仓库它不工作了,得找另一条出路"
@@ -358,8 +356,7 @@
     "countdown": 85
   },
   ">Market< Final door will open in 145 sec.": {
-    "translation": "市场最终门将在145秒后开启",
-    "countdown": 145
+    "translation": "市场最终门将在145秒后开启"
   },
   ">Market< It's not working,We have to find another way out.": {
     "translation": "市场它不工作了 得找另一条出路"
