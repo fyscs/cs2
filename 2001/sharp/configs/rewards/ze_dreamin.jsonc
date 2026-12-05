@@ -13,35 +13,35 @@
 
 {
   "1": {
-    "rankPasses": 8,
+    "rankPasses": 13,
     "rankDamage": 18000,
     "rankIntern": 0.4,
-    "econPasses": 5,
+    "econPasses": 7,
     "econDamage": 20000,
-    "econIntern": 0.2
+    "econIntern": 0.3
   },
   "2": {
-    "rankPasses": 8,
+    "rankPasses": 14,
     "rankDamage": 18000,
     "rankIntern": 0.4,
-    "econPasses": 5,
-    "econDamage": 20000,
-    "econIntern": 0.2
-  },
-  "3": {
-    "rankPasses": 9,
-    "rankDamage": 18000,
-    "rankIntern": 0.4,
-    "econPasses": 6,
-    "econDamage": 20000,
-    "econIntern": 0.2
-  },
-  "4": {
-    "rankPasses": 10,
-    "rankDamage": 18000,
-    "rankIntern": 0.6,
     "econPasses": 8,
     "econDamage": 20000,
-    "econIntern": 0.48
+    "econIntern": 0.3
+  },
+  "3": {
+    "rankPasses": 17,
+    "rankDamage": 18000,
+    "rankIntern": 0.45,
+    "econPasses": 11,
+    "econDamage": 20000,
+    "econIntern": 0.4
+  },
+  "4": {
+    "rankPasses": 5,
+    "rankDamage": 18000,
+    "rankIntern": 0.3,
+    "econPasses": 3,
+    "econDamage": 20000,
+    "econIntern": 0.2
   }
 }
