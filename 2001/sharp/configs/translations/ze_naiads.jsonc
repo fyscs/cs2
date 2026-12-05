@@ -1,0 +1,83 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "***please dont live me***": {
+    "translation": "请不要离开我"
+  },
+  "***stage fail***": {
+    "translation": "关卡失败"
+  },
+  "***stage1***": {
+    "translation": "第1关"
+  },
+  "***stage2***": {
+    "translation": "第2关"
+  },
+  "***stage3***": {
+    "translation": "第3关"
+  },
+  "***stage4***": {
+    "translation": "第4关"
+  },
+  "***stage5***": {
+    "translation": "第5关"
+  },
+  "***stay with Naiads***": {
+    "translation": "留在Naiads身边"
+  },
+  "***wait for 10 sec***": {
+    "translation": "等待10秒"
+  },
+  "***wait for 20 sec***": {
+    "translation": "等待20秒"
+  },
+  "***wait for 25 sec***": {
+    "translation": "等待25秒"
+  },
+  "***wait for 30 sec***": {
+    "translation": "等待30秒"
+  },
+  "***wait for 40 sec***": {
+    "translation": "等待40秒"
+  },
+  "***wait for 50 sec***": {
+    "translation": "等待50秒"
+  },
+  "***you find the ture end***": {
+    "translation": "你发现了真结局"
+  },
+  "***zombie teleport  25 sec***": {
+    "translation": "僵尸将在25秒后传送"
+  },
+  "***zombie teleport 15 sec***": {
+    "translation": "僵尸将在15秒后传送"
+  },
+  "***zombie win***": {
+    "translation": "僵尸胜利"
+  },
+  "Naiads:Undine please help me": {
+    "translation": "Naiads:温蒂妮请帮帮我"
+  },
+  "Ryuli signed a contract with Undine": {
+    "translation": "琉璃与温蒂妮签订了契约"
+  },
+  "music:End of Dream": {
+    "translation": "音乐:End of Dream"
+  },
+  "music:Record one's Dream": {
+    "translation": "音乐:Record one's Dream"
+  },
+  "还有12秒": {
+    "translation": "还有12秒",
+    "countdown": 12
+  }
+}
