@@ -2,7 +2,7 @@
   "bhop_24": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -11,7 +11,7 @@
   "bhop_25": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -20,7 +20,7 @@
   "bhop_4azzlackz": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -29,7 +29,7 @@
   "bhop_4ibli": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -38,7 +38,7 @@
   "bhop_accelerate": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -47,7 +47,7 @@
   "bhop_aimers_hell": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -56,7 +56,7 @@
   "bhop_airphase": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -65,7 +65,7 @@
   "bhop_alley": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -74,16 +74,16 @@
   "bhop_alprazolam": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
-  "bhop_alvo2": {
+  "bhop_alvo": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -92,7 +92,7 @@
   "bhop_amaranthglow": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -101,7 +101,7 @@
   "bhop_ankha": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -110,7 +110,7 @@
   "bhop_apocalypse": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -119,7 +119,7 @@
   "bhop_arcane_final": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -128,7 +128,7 @@
   "bhop_aroma": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -137,7 +137,7 @@
   "bhop_asko": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -146,7 +146,7 @@
   "bhop_atom": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -155,7 +155,7 @@
   "bhop_aux_a9": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -164,7 +164,7 @@
   "bhop_aztec": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -173,7 +173,7 @@
   "bhop_backrooms": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -182,7 +182,7 @@
   "bhop_bathhouse": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -191,7 +191,7 @@
   "bhop_benfero": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -200,7 +200,7 @@
   "bhop_bhop": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -209,7 +209,7 @@
   "bhop_bhop2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -218,7 +218,7 @@
   "bhop_bhop3": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -227,7 +227,7 @@
   "bhop_blue_shade": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -236,7 +236,7 @@
   "bhop_blueglow": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -245,7 +245,7 @@
   "bhop_boredom": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -254,7 +254,7 @@
   "bhop_brodinski": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -263,7 +263,7 @@
   "bhop_bubblegum": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -272,7 +272,7 @@
   "bhop_bw": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -281,7 +281,7 @@
   "bhop_cherryblossom": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -290,7 +290,7 @@
   "bhop_chillim": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -299,7 +299,7 @@
   "bhop_classicrainbowaux_fix": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -308,7 +308,7 @@
   "bhop_cobblestone": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -317,7 +317,7 @@
   "Bhop_Colour": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -326,7 +326,7 @@
   "bhop_curse": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -335,7 +335,7 @@
   "bhop_cyon": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -344,7 +344,7 @@
   "bhop_degree": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -353,7 +353,7 @@
   "bhop_demetakalin": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -362,7 +362,7 @@
   "bhop_dom": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -371,7 +371,7 @@
   "bhop_door_door_door": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -380,7 +380,7 @@
   "bhop_dragon_fix": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -389,7 +389,7 @@
   "bhop_easyhop": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -398,7 +398,7 @@
   "bhop_easyjump_daily2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -407,7 +407,7 @@
   "bhop_eazy": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -416,7 +416,7 @@
   "bhop_emevaelx": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -425,7 +425,7 @@
   "bhop_emevaelx_2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -434,7 +434,7 @@
   "bhop_emevaelx3": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -443,7 +443,7 @@
   "bhop_epiphany": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -452,7 +452,7 @@
   "bhop_fauxie": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -461,7 +461,7 @@
   "bhop_floccidrift": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -470,7 +470,7 @@
   "bhop_fps_max": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -479,7 +479,7 @@
   "bhop_freakin": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -488,7 +488,7 @@
   "bhop_fur": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -497,7 +497,7 @@
   "bhop_gigaheish": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -506,7 +506,7 @@
   "bhop_gottagofast": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -515,7 +515,7 @@
   "bhop_greenglow": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -524,7 +524,7 @@
   "bhop_greenshit": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -533,7 +533,7 @@
   "bhop_grid2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -542,7 +542,7 @@
   "bhop_horoshechnenko": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -551,7 +551,7 @@
   "bhop_hz": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -560,7 +560,7 @@
   "bhop_iconic": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -569,7 +569,7 @@
   "bhop_infinitum": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -578,7 +578,7 @@
   "bhop_interloper": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -587,7 +587,7 @@
   "bhop_internetclub": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -596,7 +596,7 @@
   "bhop_island": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -605,7 +605,7 @@
   "bhop_ivy_final": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -614,7 +614,7 @@
   "bhop_japan": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -623,7 +623,7 @@
   "bhop_leaf": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -632,7 +632,7 @@
   "bhop_lego": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -641,7 +641,7 @@
   "bhop_lego_journey": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -650,7 +650,7 @@
   "bhop_lego_rnm_r": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -659,7 +659,7 @@
   "bhop_lego_zig_csgo": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -668,7 +668,7 @@
   "bhop_lego1": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -677,7 +677,7 @@
   "bhop_lego2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -686,7 +686,7 @@
   "bhop_lego3": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -695,7 +695,7 @@
   "bhop_licityyoi": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -704,7 +704,7 @@
   "bhop_linear_concrete2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -713,7 +713,7 @@
   "bhop_malabar5": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -722,7 +722,7 @@
   "bhop_masyunya": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -731,7 +731,7 @@
   "bhop_merzy": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -740,7 +740,7 @@
   "bhop_minecraft_dario000": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -749,7 +749,7 @@
   "bhop_miya": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -758,7 +758,7 @@
   "bhop_monotonous": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -767,7 +767,7 @@
   "bhop_nallieheai_v1": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -776,7 +776,7 @@
   "bhop_neon_space2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -785,7 +785,7 @@
   "bhop_nubia": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -794,7 +794,7 @@
   "bhop_null": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -803,7 +803,7 @@
   "bhop_ocean": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -812,7 +812,7 @@
   "bhop_oldschool": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -821,7 +821,7 @@
   "bhop_quack": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -830,7 +830,7 @@
   "bhop_qwerty": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -839,7 +839,7 @@
   "bhop_qwerty3": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -848,7 +848,7 @@
   "bhop_redshit": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -857,7 +857,7 @@
   "bhop_resolver": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -866,7 +866,7 @@
   "bhop_ripdream": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -875,7 +875,7 @@
   "bhop_rose": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -884,7 +884,7 @@
   "bhop_sanctuary": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -893,7 +893,7 @@
   "bhop_sandtrap": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -902,7 +902,7 @@
   "bhop_sandtrap3": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -911,7 +911,7 @@
   "bhop_serv": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -920,7 +920,7 @@
   "bhop_skylook2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -929,7 +929,7 @@
   "bhop_skyscrapers_fix": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -938,7 +938,7 @@
   "bhop_smoked_dev": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -947,7 +947,7 @@
   "bhop_spiral": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -956,7 +956,7 @@
   "bhop_sporulated": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -965,7 +965,7 @@
   "bhop_sqee": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -974,7 +974,7 @@
   "bhop_strafe_matans": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -983,7 +983,7 @@
   "bhop_strafing_in_heaven": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -992,7 +992,7 @@
   "bhop_stref_sky": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1001,7 +1001,7 @@
   "bhop_symphony": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1010,7 +1010,7 @@
   "bhop_tran": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1019,7 +1019,7 @@
   "bhop_treehouse": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1028,7 +1028,7 @@
   "bhop_treehouse2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1037,7 +1037,7 @@
   "bhop_treehouse3": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1046,7 +1046,7 @@
   "bhop_treehouse4": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1055,7 +1055,7 @@
   "bhop_verisimilitude": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1064,7 +1064,7 @@
   "bhop_warmzsteon": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1073,7 +1073,7 @@
   "bhop_whiteshit": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1082,7 +1082,7 @@
   "bhop_woodenxd": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1091,7 +1091,7 @@
   "bhop_x": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1100,7 +1100,7 @@
   "bhop_xof": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1109,7 +1109,7 @@
   "bhop_xulazu": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1118,7 +1118,7 @@
   "bhop_xyz": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1127,7 +1127,7 @@
   "bhop_y": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1136,7 +1136,7 @@
   "bhop_z": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1145,7 +1145,7 @@
   "bhop_zbalor_hell": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1154,7 +1154,7 @@
   "bhop_zentic": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1163,7 +1163,7 @@
   "bhop_zygos": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1172,7 +1172,7 @@
  "bhop_horseshit_2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1181,7 +1181,7 @@
   "bhop_lm": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1190,7 +1190,7 @@
   "bhop_bigshorts2_fix": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1199,7 +1199,7 @@
   "bhop_duster": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1208,7 +1208,7 @@
   "bhop_cetz_hard": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1217,7 +1217,7 @@
   "bhop_topgay": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1226,7 +1226,7 @@
   "bhop_qwerty5": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1235,7 +1235,7 @@
   "bhop_strawberryy": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1244,7 +1244,7 @@
   "bhop_torture_hard": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1253,7 +1253,7 @@
   "bhop_adventure_final": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1262,7 +1262,7 @@
   "bhop_activate_windows": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1271,7 +1271,7 @@
   "bhop_alt_saimaa": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1280,7 +1280,7 @@
   "bhop_qwerty6": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1289,7 +1289,7 @@
   "bhop_easy6": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1298,7 +1298,7 @@
   "bhop_flartstrafe_dejavu_fix": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1307,7 +1307,7 @@
   "bhop_strafing_in_japan": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1316,7 +1316,7 @@
   "bhop_qwerty4": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1325,7 +1325,7 @@
   "bhop_strafe_alviin_four": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1334,7 +1334,7 @@
   "bhop_qwerty2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1343,7 +1343,7 @@
   "bhop_qudal": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1352,7 +1352,7 @@
   "bhop_forest": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1361,7 +1361,7 @@
   "bhop_grigio": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1370,7 +1370,7 @@
   "bhop_2hrs": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1379,7 +1379,7 @@
   "bhop_shinkiro": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1388,7 +1388,7 @@
   "bhop_downdowndown": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1397,7 +1397,7 @@
   "bhop_flartstrafe_630s": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1406,7 +1406,7 @@
   "bhop_flartstrafe_tux": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1415,7 +1415,7 @@
   "bhop_straferoad": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1424,7 +1424,7 @@
   "bhop_cheatonthis2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1433,7 +1433,7 @@
   "bhop_furame": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -1442,7 +1442,7 @@
   "bhop_strafing_in_sane": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1451,7 +1451,7 @@
   "bhop_horseshit_3": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1460,7 +1460,7 @@
   "bhop_anaaws": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1469,7 +1469,7 @@
   "bhop_zbalor_lovealt": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1478,7 +1478,7 @@
   "bhop_strafing_in_minecraft": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1487,7 +1487,7 @@
   "bhop_easy_questionmark": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1496,7 +1496,7 @@
   "bhop_weed_control": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1505,7 +1505,7 @@
   "bhop_fantasy_speedrun": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1514,7 +1514,7 @@
   "bhop_sandtrap2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1523,7 +1523,7 @@
   "bhop_bug100_2nd": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1532,7 +1532,7 @@
   "bhop_celestial": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1541,7 +1541,7 @@
   "bhop_air": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1550,7 +1550,7 @@
   "bhop_mellowmood": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1559,7 +1559,7 @@
   "bhop_hades": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1568,7 +1568,7 @@
   "bhop_tumi": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1577,7 +1577,7 @@
   "bhop_dungeon": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1586,7 +1586,7 @@
   "bhop_red_shade": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1595,7 +1595,7 @@
   "bhop_saturn": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1604,7 +1604,7 @@
   "bhop_linear_concrete": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1613,7 +1613,7 @@
   "bhop_timecrunch": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1622,7 +1622,7 @@
   "bhop_rainbowroad": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1631,7 +1631,7 @@
   "bhop_crupt": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1640,7 +1640,7 @@
   "bhop_clrs2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1649,7 +1649,7 @@
   "bhop_appaisaniceman": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1658,7 +1658,7 @@
   "bhop_fogcandy": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1667,7 +1667,7 @@
   "bhop_winterland": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1676,7 +1676,7 @@
   "bhop_monumentalism": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1685,7 +1685,7 @@
   "bhop_linear_dust": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1694,7 +1694,7 @@
   "bhop_purea": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1703,7 +1703,7 @@
   "bhop_behomeby11": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1712,7 +1712,7 @@
   "bhop_smokeyxmas": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 10,
+    "cooldown": 65,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -1721,7 +1721,7 @@
   "bhop_fly_fracture": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1730,7 +1730,7 @@
   "bhop_moon": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1739,7 +1739,7 @@
   "bhop_appaisaniceman2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1748,7 +1748,7 @@
   "bhop_kotodama": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1757,7 +1757,7 @@
   "bhop_pinkglow": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1766,7 +1766,7 @@
   "bhop_polyworld": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1775,7 +1775,7 @@
   "bhop_green_shade": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1784,7 +1784,7 @@
   "bhop_superdooperhard_speedrun": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1793,7 +1793,7 @@
   "bhop_pokemans_xd": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1802,7 +1802,7 @@
   "bhop_relentless": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1811,7 +1811,7 @@
   "bhop_whiteglow": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1820,7 +1820,7 @@
   "bhop_desolation2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1829,7 +1829,7 @@
   "bhop_innovation": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1838,7 +1838,7 @@
   "bhop_blackglow": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1847,7 +1847,7 @@
   "bhop_translucidity_v2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1856,7 +1856,7 @@
   "bhop_redglow_fix": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1865,7 +1865,7 @@
   "bhop_cherry": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1874,7 +1874,7 @@
   "bhop_kuukkeli": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1883,7 +1883,7 @@
   "bhop_kairos": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1892,7 +1892,7 @@
   "bhop_blue_abstract": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 15,
+    "cooldown": 45,
     "nomination": false,
     "price": 300,
     "requiredOnline": -1,
@@ -1901,7 +1901,7 @@
   "bhop_aux_mini": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1910,7 +1910,7 @@
   "bhop_fps_max_sr": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1919,7 +1919,7 @@
   "bhop_alt_spacement": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1928,7 +1928,7 @@
   "bhop_kitsune": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1937,7 +1937,7 @@
   "bhop_rockthevote2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1946,7 +1946,7 @@
   "bhop_byrem": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1955,7 +1955,7 @@
   "bhop_together": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1964,7 +1964,7 @@
   "bhop_2nedomappera_v2_rework": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 20,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1973,7 +1973,7 @@
   "bhop_verbena_v2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1982,7 +1982,7 @@
   "bhop_cluster_hard": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -1991,7 +1991,7 @@
   "bhop_viridi": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2000,7 +2000,7 @@
   "bhop_grid": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2009,7 +2009,7 @@
   "bhop_halflife": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2018,7 +2018,7 @@
   "bhop_clarity": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2027,7 +2027,7 @@
   "bhop_dragon": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2036,7 +2036,7 @@
   "bhop_badges": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2045,7 +2045,7 @@
   "bhop_ponpon": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2054,7 +2054,7 @@
   "bhop_synthetic": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2063,7 +2063,7 @@
   "bhop_union": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2072,7 +2072,7 @@
   "bhop_silly": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2081,7 +2081,7 @@
   "bhop_crutle2": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2090,7 +2090,7 @@
   "bhop_cetz_mini_full": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2099,7 +2099,7 @@
   "bhop_strafecontrol": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2108,7 +2108,7 @@
   "bhop_puta": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2117,7 +2117,7 @@
   "bhop_finalmap_strange": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2126,7 +2126,7 @@
   "bhop_miansai": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2135,7 +2135,7 @@
   "bhop_krakozubr": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
@@ -2144,7 +2144,7 @@
   "bhop_pain_rw": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 25,
+    "cooldown": 45,
     "nomination": false,
     "price": 400,
     "requiredOnline": -1,
