@@ -1168,5 +1168,986 @@
     "price": 200,
     "requiredOnline": -1,
     "requiredPlayers": -1
+  },
+ "bhop_horseshit_2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_lm": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_bigshorts2_fix": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_duster": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_cetz_hard": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_topgay": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_qwerty5": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_strawberryy": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_torture_hard": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_adventure_final": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_activate_windows": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_alt_saimaa": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_qwerty6": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_easy6": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_flartstrafe_dejavu_fix": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_strafing_in_japan": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_qwerty4": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_strafe_alviin_four": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_qwerty2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_qudal": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_forest": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_grigio": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_2hrs": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_shinkiro": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_downdowndown": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_flartstrafe_630s": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_flartstrafe_tux": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_straferoad": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_cheatonthis2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_furame": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_strafing_in_sane": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_horseshit_3": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_anaaws": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_zbalor_lovealt": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_strafing_in_minecraft": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_easy_questionmark": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_weed_control": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_fantasy_speedrun": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_sandtrap2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_bug100_2nd": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_celestial": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_air": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_mellowmood": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_hades": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_tumi": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_dungeon": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_red_shade": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_saturn": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_linear_concrete": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_timecrunch": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_rainbowroad": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_crupt": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_clrs2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_appaisaniceman": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_fogcandy": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_winterland": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_monumentalism": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_linear_dust": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_purea": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_behomeby11": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_smokeyxmas": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_fly_fracture": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_moon": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_appaisaniceman2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_kotodama": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_pinkglow": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_polyworld": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_green_shade": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_superdooperhard_speedrun": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_pokemans_xd": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_relentless": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_whiteglow": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_desolation2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_innovation": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_blackglow": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_translucidity_v2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_redglow_fix": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_cherry": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_kuukkeli": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_kairos": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_blue_abstract": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_aux_mini": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_fps_max_sr": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_alt_spacement": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_kitsune": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_rockthevote2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_byrem": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_together": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_2nedomappera_v2_rework": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_verbena_v2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_cluster_hard": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_viridi": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_grid": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_halflife": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_clarity": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_dragon": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_badges": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_ponpon": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_synthetic": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_union": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_silly": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_crutle2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_cetz_mini_full": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_strafecontrol": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_puta": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_finalmap_strange": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_miansai": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_krakozubr": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "bhop_pain_rw": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
   }
 }
