@@ -26,6 +26,33 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_aircontrol_ksf": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_amantiss": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_anzchamps": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_aquaflow": {
     "admin": false,
     "certainTimes": [-1],
@@ -44,6 +71,33 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_artifex": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_asian": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_assail": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_astra": {
     "admin": false,
     "certainTimes": [-1],
@@ -53,10 +107,37 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_at_the_limit": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_atrium": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_aura": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_axiom2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -98,6 +179,15 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_boomer": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_borderlands": {
     "admin": false,
     "certainTimes": [-1],
@@ -125,6 +215,24 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_bugs": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 35,
+    "nomination": false,
+    "price": 350,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_cancer": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_cannonball": {
     "admin": false,
     "certainTimes": [-1],
@@ -149,6 +257,15 @@
     "cooldown": 15,
     "nomination": false,
     "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_catrix": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -188,6 +305,15 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_craneworks": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_crush": {
     "admin": false,
     "certainTimes": [-1],
@@ -212,6 +338,15 @@
     "cooldown": 15,
     "nomination": false,
     "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_cuboid": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -251,12 +386,39 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_demise": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_drain": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
     "nomination": false,
     "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_dreams": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_egypt": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -269,12 +431,39 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_elysium2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_ember2": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 20,
     "nomination": false,
     "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_ethereal": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_eunoia": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -296,6 +485,60 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_executioner": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_ezpz_fifiedition": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_facility": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_feverdream": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_fiellu": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_fire_eye": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_flow": {
     "admin": false,
     "certainTimes": [-1],
@@ -305,12 +548,30 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_for_all": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_fortum": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
     "nomination": false,
     "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_frey_remake": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -341,6 +602,15 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_fusubi": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_garden_h": {
     "admin": false,
     "certainTimes": [-1],
@@ -356,6 +626,60 @@
     "cooldown": 25,
     "nomination": false,
     "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_goodbye": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_gravity_ride": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_greenhouse": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_grid": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_guitar_hi": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_hades2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 35,
+    "nomination": false,
+    "price": 350,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -377,6 +701,15 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_hologram2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_how2surf": {
     "admin": false,
     "certainTimes": [-1],
@@ -395,10 +728,28 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_if_you_can": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_illusion": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_inferno": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
     "nomination": false,
     "price": 250,
     "requiredOnline": -1,
@@ -431,12 +782,48 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_interstellar": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_invert": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
     "nomination": false,
     "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_jade": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_jagerbomb": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_kinshi": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -458,6 +845,42 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_leidenfrost": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_lighrust_easy": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_lo_tek": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_longreach": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_lovetunnel": {
     "admin": false,
     "certainTimes": [-1],
@@ -467,12 +890,57 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_loweffort": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_lullaby_redone": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_lux": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
     "nomination": false,
     "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_mayday": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_meme": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_mesa": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -494,6 +962,24 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_mineshaft": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_minuet_njv": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_mom": {
     "admin": false,
     "certainTimes": [-1],
@@ -507,6 +993,15 @@
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_monochrome": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -539,12 +1034,30 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_newsflash_pal": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_not_so_neb": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
     "nomination": false,
     "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_nova": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -561,6 +1074,24 @@
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_oasis": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_orangewood": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -599,6 +1130,15 @@
     "cooldown": 15,
     "nomination": false,
     "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_pools": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -647,6 +1187,24 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_resource": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_revolution": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_rookie": {
     "admin": false,
     "certainTimes": [-1],
@@ -683,12 +1241,57 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_school": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_secluded": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_sinister2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 35,
+    "nomination": false,
+    "price": 350,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_sippysip": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 20,
     "nomination": false,
     "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_siren": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_sleeper": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -728,10 +1331,73 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_spaceracer": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_squirrelsonvacation": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_stargaze": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_stick": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_subway": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_sulfur": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": false,
+    "price": 150,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_summit": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_swagtoast": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -743,6 +1409,15 @@
     "cooldown": 10,
     "nomination": false,
     "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_technique": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": false,
+    "price": 300,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -764,10 +1439,28 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_thunder": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_tiltberg": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_tron": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
     "nomination": false,
     "price": 200,
     "requiredOnline": -1,
@@ -782,12 +1475,30 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "surf_tycho_fix": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "surf_utopia_njv": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
     "nomination": false,
     "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_vienna": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 25,
+    "nomination": false,
+    "price": 250,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
@@ -806,6 +1517,24 @@
     "cooldown": 20,
     "nomination": false,
     "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_yellow": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 20,
+    "nomination": false,
+    "price": 200,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
+  "surf_zae": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 100,
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
