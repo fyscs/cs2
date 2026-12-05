@@ -440,8 +440,8 @@
   "[SpellCard] ** Spell Success! **": {
     "translation": "符卡击破!"
   },
-  "[SpellCard] 「ナイトサイドリフレクション」": {
-    "translation": "SpellCard 夜侧倒影"
+    "[SpellCard] 「ナイトサイドリフレクション」": {
+    "translation": "SpellCard 夜侧反射"
   },
   "[SpellCard] 「ヴェルミオンプロフェシー」": {
     "translation": "SpellCard 朱红预言"
@@ -459,7 +459,7 @@
     "translation": "SpellCard 明符苍白辉光"
   },
   "[SpellCard] 暗符「シャドウコラプス」": {
-    "translation": "SpellCard 暗符暗影崩坏"
+    "translation": "SpellCard 暗符暗影坍缩"
   },
   "[SpellCard] 月符「スターライトセレナーデ」": {
     "translation": "SpellCard 月符星光小夜曲"
@@ -468,10 +468,10 @@
     "translation": "SpellCard 炎符烈焰破"
   },
   "[SpellCard] 輝符「トゥインクルスピカ」": {
-    "translation": "SpellCard 輝符闪烁角宿一"
+    "translation": "SpellCard 辉符闪耀角宿一"
   },
   "[SpellCard] 闇符「常夜の舞」": {
-    "translation": "SpellCard 闇符常夜之舞"
+    "translation": "SpellCard 暗符常夜之舞"
   },
   "ze_Fracture": {
     "translation": "作者:Kur4yam1 文本:Korihana"
