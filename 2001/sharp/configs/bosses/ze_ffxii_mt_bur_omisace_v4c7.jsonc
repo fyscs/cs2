@@ -27,7 +27,7 @@
       "mass": 60,
       "counter": "bergan1_endhp",
       "hitbox": "lvl4_bergan1_func",
-      "display": "bergan1_hp"
+      "display": "Boss1"
     },
     {
       "iterator": "bergan2gethp",
