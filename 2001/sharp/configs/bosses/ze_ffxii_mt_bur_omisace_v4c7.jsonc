@@ -1,0 +1,103 @@
+// BossHP configuration file generator.
+// Boss Version v23
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // [Boss (Breakables/Counters)]
+  // display    (string)   -> 显示的名称
+  // hitbox     (string)   -> 打击框
+  // stages     (int)      -> 阶段数
+  // target     (string)   -> 目标名称 (Breakable only)
+  // count      (int)      -> 血条格数 (Breakable only)
+  // iterator   (string)   -> 计数器 (MathCounter only)
+  // backup     (string)   -> 后备计数器 (MathCounter only)
+  // mass       (int)      -> 后备算法参数 (MathCounter only)
+  // counter    (string)   -> 血条计数器 (MathCounter only)
+  // increase   (bool)     -> iterator是OnHitMax模式 (MathCounter only)
+  // reverse    (bool)     -> counter是OnHitMax模式 (MathCounter only)
+  // [Npc (Monsters)]
+  // display    (string)   -> 显示的名称
+  // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
+
+{
+  "Counters": [
+    {
+      "iterator": "bergan1_hp",
+      "mass": 60,
+      "counter": "bergan1_endhp",
+      "hitbox": "lvl4_bergan1_func",
+      "display": "bergan1_hp"
+    },
+    {
+      "iterator": "bergan2gethp",
+      "mass": 65,
+      "counter": "bergan2_diehp",
+      "hitbox": "ifrit_phys_body",
+      "display": "bergan2gethp"
+    },
+    {
+      "iterator": "dragongethp",
+      "mass": 115,
+      "counter": "dragon_diehp",
+      "hitbox": "dragon_breakable",
+      "display": "dragongethp"
+    },
+    {
+      "iterator": "gabranthgethp",
+      "mass": 55,
+      "counter": "gabranth_diehp",
+      "hitbox": "solid_paper_hitbox",
+      "display": "gabranthgethp"
+    },
+    {
+      "iterator": "ghisgethp",
+      "mass": 115,
+      "counter": "ghis_diehp",
+      "hitbox": "frog2_hitbox",
+      "display": "ghisgethp"
+    },
+    {
+      "iterator": "stage3_venat_hp_counter",
+      "hitbox": "stage3_venat_hp_breakable",
+      "display": "stage3_venat_hp_counter"
+    },
+    {
+      "iterator": "stage4_berganending_counter",
+      "hitbox": "stage4_berganendingbossphysbox",
+      "display": "stage4_berganending_counter"
+    },
+    {
+      "iterator": "stage4_minibosscounter",
+      "hitbox": "stage4_minibossbreak",
+      "display": "stage4_minibosscounter"
+    },
+    {
+      "iterator": "stage5_bossroom_judge_bergan_hp",
+      "hitbox": "stage5_bossroom_judge_bergan_func",
+      "display": "stage5_bossroom_judge_bergan_hp"
+    },
+    {
+      "iterator": "stage5_bossroom_judge_gabranth_hp",
+      "hitbox": "stage5_bossroom_judge_gabranth_func",
+      "display": "stage5_bossroom_judge_gabranth_hp"
+    },
+    {
+      "iterator": "stage5_end_ghis_hp",
+      "hitbox": "end_ghis_func",
+      "display": "stage5_end_ghis_hp"
+    },
+    {
+      "iterator": "stage6_chaosminibossgethp",
+      "mass": 66,
+      "counter": "stage6_chaosminiboss_diehp",
+      "hitbox": "stage6_chaosminiboss_physbox",
+      "display": "stage6_chaosminibossgethp"
+    },
+    {
+      "iterator": "stage6_laser_hp_counter",
+      "hitbox": "stage6_ghis_func",
+      "display": "stage6_laser_hp_counter"
+    }
+  ]
+}
