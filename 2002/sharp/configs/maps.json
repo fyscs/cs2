@@ -8,38 +8,11 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
-  "ttt_antidote": {
-    "admin": false,
-    "certainTimes": [-1],
-    "cooldown": 15,
-    "nomination": true,
-    "price": 300,
-    "requiredOnline": -1,
-    "requiredPlayers": -1
-  },
   "ttt_apehouse_night": {
     "admin": false,
     "certainTimes": [-1],
     "cooldown": 10,
     "nomination": true,
-    "price": 300,
-    "requiredOnline": -1,
-    "requiredPlayers": -1
-  },
-  "ttt_backalley": {
-    "admin": false,
-    "certainTimes": [-1],
-    "cooldown": 10,
-    "nomination": false,
-    "price": 250,
-    "requiredOnline": -1,
-    "requiredPlayers": 10
-  },
-  "ttt_bikinibottom": {
-    "admin": false,
-    "certainTimes": [-1],
-    "cooldown": 10,
-    "nomination": false,
     "price": 300,
     "requiredOnline": -1,
     "requiredPlayers": -1
@@ -107,12 +80,41 @@
     "requiredOnline": -1,
     "requiredPlayers": 20
   },
+  "ttt_cs2_antidote": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 15,
+    "nomination": true,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": 20
+  },
   "ttt_cs2_ballistrade_ctg": {
     "admin": false,
     "certainTimes": [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
     "cooldown": 15,
     "nomination": true,
     "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": 20
+  },
+  "ttt_cs2_backalley": {
+    "admin": false,
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": true,
+    "price": 250,
+    "requiredOnline": -1,
+    "requiredPlayers": 20
+  },
+  "ttt_cs2_bikinibottom": {
+    "admin": false,
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": true,
+    "price": 250,
     "requiredOnline": -1,
     "requiredPlayers": 20
   },
