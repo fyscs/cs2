@@ -233,6 +233,15 @@
     "requiredOnline": -1,
     "requiredPlayers": 10
   },
+  "ttt_cs2_parishcity": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "ttt_cs2_parkhousefix_sg": {
     "admin": false,
     "certainTimes": [-1],
