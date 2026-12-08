@@ -23,21 +23,14 @@
 {
   "Counters": [
     {
-      "iterator": "",
-      "hitbox": "",
-      "display": ""
-    }
-  ],
-  "Breakables": [
+      "display": "激光首领",
+      "iterator": "Boss_Counter",
+      "hitbox": "Boss_Hitbox"
+    },
     {
-      "target": "",
-      "display": ""
-    }
-  ],
-  "Monsters": [
-    {
-      "identity": "",
-      "display": ""
+      "display": "僵尸怪物",
+      "iterator": "Monster_ZM_Counter",
+      "hitbox": "Monster_ZM_Phys"
     }
   ]
 }
