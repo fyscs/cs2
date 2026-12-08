@@ -16,23 +16,23 @@
     "rankPasses": 8,
     "rankDamage": 20000,
     "rankIntern": 0.4,
-    "econPasses": 4,
+    "econPasses": 6,
     "econDamage": 24000,
     "econIntern": 0.32
   },
   "2": {
-    "rankPasses": 10,
+    "rankPasses": 12,
     "rankDamage": 20000,
     "rankIntern": 0.4,
-    "econPasses": 4,
+    "econPasses": 10,
     "econDamage": 24000,
     "econIntern": 0.32
   },
   "3": {
-    "rankPasses": 12,
+    "rankPasses": 15,
     "rankDamage": 20000,
     "rankIntern": 0.4,
-    "econPasses": 4,
+    "econPasses": 12,
     "econDamage": 24000,
     "econIntern": 0.32
   }
