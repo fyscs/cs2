@@ -64,7 +64,7 @@
   },
   "ttt_closequarters": {
     "admin": false,
-    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
     "cooldown": 10,
     "nomination": false,
     "price": 300,
@@ -217,7 +217,7 @@
   },
   "ttt_cs2_minecraft_village_city": {
     "admin": false,
-    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
     "cooldown": 10,
     "nomination": false,
     "price": 250,
@@ -316,7 +316,7 @@
   },
   "ttt_cs2_toxa_west_v2": {
     "admin": false,
-    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
     "cooldown": 10,
     "nomination": false,
     "price": 250,
@@ -334,7 +334,7 @@
   },
   "ttt_cs2_two_house": {
     "admin": false,
-    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+    "certainTimes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
     "cooldown": 10,
     "nomination": false,
     "price": 250,
