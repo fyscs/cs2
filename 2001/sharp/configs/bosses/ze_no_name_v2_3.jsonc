@@ -32,5 +32,11 @@
       "hitbox": "st2_boss_hitbox",
       "display": "无名"
     }
+  ],
+  "Monsters": [
+    {
+      "identity": "579",
+      "display": "无名"
+    }
   ]
 }
