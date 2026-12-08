@@ -10,167 +10,147 @@
   // countdown  (int)  -> 添加特殊的独立的倒计时
 
 {
-  "~ Upper door open in 25s ~": {
-    "translation": "上层的门还有25秒打开"
+  "-Map by Chartapilus-": {
+    "translation": "地图作者 Chartapilus"
   },
-  "~ Upper door is now open ~": {
-    "translation": "上层的门打开了"
-  },
-  "~ Bottom door open in 25s ~": {
-    "translation": "底层的门还有25秒打开"
-  },
-  "~ Bottom door is now open ~": {
-    "translation": "底层的门打开了"
-  },
-  "~ Last portal open in 15s ~": {
-    "translation": "最后的传送15秒后启动"
-  },
-  "~ Last portal is now open ~": {
-    "translation": "传送已启动!"
-  },
-  "~ Upper portal open in 20s ~": {
-    "translation": "上层的传送还有20秒开启"
-  },
-  "~ Upper portal is now open ~": {
-    "translation": "上层的传送已开启"
-  },
-  "~ Bottom portal open in 20s ~": {
-    "translation": "底层的传送还有20秒开启"
-  },
-  "~ Bottom portal is now open ~": {
-    "translation": "底层的传送已开启"
-  },
-  "~ Both portals open in 20s ~": {
-    "translation": "两个传送在20秒内打开"
-  },
-  "Blaze an immortal": {
-    "translation": ">>Blaze an immortal",
-    "blocked": true
-  },
-  "Flame": {
-    "translation": ">>Flame",
-    "blocked": true
-  },
-  "Blaze an immortal flame": {
-    "translation": ">>Blaze an immortal flame",
-    "blocked": true
-  },
-  "~ 8 ~": {
-    "translation": "~ 8 ~"
-  },
-  "Shine like the sun": {
-    "translation": ">>Shine like the sun",
-    "blocked": true
-  },
-  "Piercing the sky": {
-    "translation": ">>Piercing the sky",
-    "blocked": true
-  },
-  "Pure hearts can never": {
-    "translation": ">>Pure hearts can never",
-    "blocked": true
-  },
-  "Die": {
-    "translation": ">>Die",
-    "blocked": true
-  },
-  "Rise from the fire": {
-    "translation": ">>Rise from the fire",
-    "blocked": true
-  },
-  "Begin again": {
-    "translation": ">>Begin again",
-    "blocked": true
-  },
-  "~ Portal will close in 30s ~": {
-    "translation": "传送还有30秒关闭"
-  },
-  "~ Last afk tele enable in 5s ~": {
-    "translation": "最后一处AFK传送5秒后启动"
-  },
-  "~ Portal will close in 10s ~": {
-    "translation": "传送于10秒后关闭"
-  },
-  "Truth be told": {
-    "translation": ">>Truth be told",
-    "blocked": true
-  },
-  "It's a lonely road": {
-    "translation": ">>It's a lonely road",
-    "blocked": true
-  },
-  "Chasing your dreams": {
-    "translation": ">>Chasing your dreams",
-    "blocked": true
+  "-Port by 花澪墨音 -": {
+    "translation": "移植 花澪墨音 文本:Korihana"
   },
   "And all that we are": {
-    "translation": ">>And all that we are",
-    "blocked": true
+    "translation": "我们的一切"
   },
   "And could ever be": {
-    "translation": ">>And could ever be",
-    "blocked": true
+    "translation": "以及所有可能"
   },
-  "Is within our reach": {
-    "translation": ">>Is within our reach",
-    "blocked": true
+  "Begin again": {
+    "translation": "重新开始"
   },
-  "Ignite the fire": {
-    "translation": ">>Ignite the fire",
-    "blocked": true
+  "Blaze an immortal": {
+    "translation": "燃起永恒"
   },
-  "Pure hearts can never expire": {
-    "translation": ">>Pure hearts can never expire",
-    "blocked": true
-  },
-  "May the bridges that we burn": {
-    "translation": ">>5月the bridges that we burn",
-    "blocked": true
-  },
-  "Light the way": {
-    "translation": ">>Light the way",
-    "blocked": true
-  },
-  "From the ash we rise": {
-    "translation": ">>From the ash we rise",
-    "blocked": true
-  },
-  "Like phoenix taking flights": {
-    "translation": ">>Like phoenix taking flights",
-    "blocked": true
-  },
-  "F L A M E": {
-    "translation": ">>F L A M E",
-    "blocked": true
+  "Blaze an immortal flame": {
+    "translation": "燃起永恒之焰"
   },
   "Blaze like an immortal flame": {
-    "translation": ">>Blaze like an immortal flame",
-    "blocked": true
+    "translation": "如永恒之焰般燃烧"
   },
-  "Waited all our lives": {
-    "translation": ">>Waited all our lives",
-    "blocked": true
+  "Chasing your dreams": {
+    "translation": "追逐你的梦想"
+  },
+  "Die": {
+    "translation": "消亡"
+  },
+  "F L A M E": {
+    "translation": "永恒之焰"
+  },
+  "Flame": {
+    "translation": "永恒烈焰"
+  },
+  "From the ash we rise": {
+    "translation": "自灰烬中崛起"
+  },
+  "Ignite the fire": {
+    "translation": "点燃圣火"
+  },
+  "Is within our reach": {
+    "translation": "就在我们触手可及之处"
+  },
+  "It's a lonely road": {
+    "translation": "注定孤独"
   },
   "Just to burn this bright": {
-    "translation": ">>Just to burn this bright",
-    "blocked": true
+    "translation": "只为燃烧得如此明亮"
   },
-  "-Map by Chartapilus-": {
-    "translation": "地图制作:Chartapilus- 文本翻译:Lia,龙离"
+  "Light the way": {
+    "translation": "照亮前路"
   },
-  "~ Door will open in 15s ~": {
-    "translation": "门还有15秒打开"
+  "Like phoenix taking flights": {
+    "translation": "如凤凰展翅高飞"
   },
-  "~ Door is now open ~": {
-    "translation": "门打开了"
+  "May the bridges that we burn": {
+    "translation": "愿我们燃尽的一切"
   },
-  "~ Upper door open in 30s ~": {
-    "translation": "上层的门还有30秒打开"
+  "Piercing the sky": {
+    "translation": "刺破苍穹"
   },
-  "~ Door will open in 25s ~": {
-    "translation": "门还有25秒打开"
+  "Pure hearts can never expire": {
+    "translation": "纯洁之心永不消逝"
+  },
+  "Rise from the fire": {
+    "translation": "从烈火中重生"
+  },
+  "Shine like the sun": {
+    "translation": "如太阳般闪耀"
+  },
+  "Truth be told": {
+    "translation": "诉说真相之路"
+  },
+  "Waited all our lives": {
+    "translation": "一生等待"
+  },
+  "~ 8 ~": {
+    "translation": "8"
   },
   "~ Afk tele enable in 10s ~": {
-    "translation": "AFK传送还有10秒启动"
+    "translation": "挂机传送10秒后开启",
+    "countdown": 10
+  },
+  "~ Both portals are now open ~": {
+    "translation": "两个传送门已开启"
+  },
+  "~ Both portals open in 20s ~": {
+    "translation": "两个传送门20秒后开启",
+    "countdown": 20
+  },
+  "~ Bottom door is now open ~": {
+    "translation": "下门已开启"
+  },
+  "~ Bottom door open in 25s ~": {
+    "translation": "下门25秒后开启",
+    "countdown": 25
+  },
+  "~ Door is now open ~": {
+    "translation": "门已开启"
+  },
+  "~ Door will open in 15s ~": {
+    "translation": "门15秒后开启",
+    "countdown": 15
+  },
+  "~ Door will open in 25s ~": {
+    "translation": "门25秒后开启",
+    "countdown": 25
+  },
+  "~ Last afk tele enable in 5s ~": {
+    "translation": "最后挂机传送5秒后开启",
+    "countdown": 5
+  },
+  "~ Last portal is now open ~": {
+    "translation": "最后的传送门已开启"
+  },
+  "~ Last portal open in 15s ~": {
+    "translation": "最后的传送门15秒后开启",
+    "countdown": 15
+  },
+  "~ Portal will close in 10s ~": {
+    "translation": "传送门10秒后关闭",
+    "countdown": 10
+  },
+  "~ Portal will close in 30s ~": {
+    "translation": "传送门30秒后关闭",
+    "countdown": 30
+  },
+  "~ Upper door is now open ~": {
+    "translation": "上门已开启"
+  },
+  "~ Upper door open in 25s ~": {
+    "translation": "上门25秒后开启",
+    "countdown": 25
+  },
+  "~ Upper door open in 30s ~": {
+    "translation": "上门30秒后开启",
+    "countdown": 30
+  },
+  "~ Zombies have reached a trigger... ~": {
+    "translation": "僵尸已到达触发点..."
   }
 }
