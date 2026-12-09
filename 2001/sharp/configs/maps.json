@@ -290,10 +290,10 @@
   "ze_arknights_caerula_arbor": {
     "admin": false,
     "certainTimes": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
-    "cooldown": 110,
+    "cooldown": 100,
     "nomination": true,
-    "price": 800,
-    "requiredOnline": 600,
+    "price": 550,
+    "requiredOnline": -1,
     "requiredPlayers": 45
   },
   "ze_arknights_initium": {
