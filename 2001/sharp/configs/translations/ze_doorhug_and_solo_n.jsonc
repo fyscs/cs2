@@ -11,294 +11,312 @@
 
 {
   "**The wall 1 will open in 50 seconds**": {
-    "translation": "**墙1将在50秒后打开**"
+    "translation": "墙1 50秒后开启"
   },
   "**The wall 2 will open in 40 seconds**": {
-    "translation": "**墙2将在40秒后打开**"
+    "translation": "墙2 40秒后开启"
   },
   "**The final wall will open in 40 seconds**": {
-    "translation": "**最后一道墙将在40秒后打开**"
+    "translation": "最终墙体40秒后开启"
   },
   "**Hello my fellow laser fags**": {
-    "translation": "**你好,我的激光同性恋同好**"
+    "translation": "各位激光玩家好"
   },
   "**We all know that all you need is to jump lasers and solo**": {
-    "translation": "**我们都知道你只需要跳激光和单人**"
+    "translation": "跳激光即可单人通关"
   },
   "**Heres a small gift for you**": {
-    "translation": "**这是给你的小礼物**"
+    "translation": "送你一份小礼物"
   },
   "**To be serious this map is fun made just to see if it will get to the top**": {
-    "translation": "**说真的,这张地图就是为了看看它能不能登顶而做的,很有趣**"
+    "translation": "此图仅供娱乐测试",
   },
   "**With any staff the laser fag needs**": {
-    "translation": "**任何激光烟需要的工作人员**"
+    "translation": "激光玩法所需道具"
   },
   "**Ah yeah... Music.. We got something good for you**": {
-    "translation": "**啊,是的......音乐..我们有好东西给你**"
+    "translation": "准备好欣赏音乐吧",
   },
   "**Enjoy the best tracks ever!**": {
-    "translation": "**尽情享受有史以来最棒的曲目!**"
+    "translation": "欣赏精彩曲目"
   },
   "**The wall 2 will open in 50 seconds**": {
-    "translation": "**墙2将在50秒后打开**"
+    "translation": "墙2 50秒后开启"
   },
   "**The wall 1 will open in 40 seconds**": {
-    "translation": "**墙1将在40秒后打开**"
+    "translation": "墙1 40秒后开启"
   },
   "**Show those laserfags that they should kiss your feets**": {
-    "translation": "**让那些激光娘们知道他们该亲你的脚**"
+    "translation": "让他们见识你的实力"
   },
   "**Map by Headsh and HaRyDe**": {
-    "translation": "**地图由 Headsh 和 HaRyDe 制作**"
+    "translation": "地图作者 Headsh HaRyDe",
+    "blocked": true
   },
   "**It was made to show the situation with new ZE maps in 2017-2022 and ZE at all**": {
-    "translation": "**它旨在展示2017-2022年新ZE地图以及ZE本身的现状**"
+    "translation": "展示早年ZE现状",
+    "blocked": true
   },
   "**And we hope that any mapper will not make shit like this anymore**": {
-    "translation": "**我们希望任何地图制作者以后都不会再做出这种烂东西**"
+    "translation": "希望不再有这类图",
+    "blocked": true
   },
   "**Only the chosen may survive...**": {
-    "translation": "**只有被选中的人才能活下来......**"
+    "translation": "天选之人方能存活"
   },
   "**DODGE THE LAZERZZZ**": {
-    "translation": "**躲避激光器**"
+    "translation": "躲避激光"
   },
   "**RUSH THEM IF YOU WANNA SOLO**": {
-    "translation": "**想单挑就冲他们**"
+    "translation": "想单人就向前冲"
   },
   "**Central ZM teleport is enabled**": {
-    "translation": "**中央ZM传送已启用**"
+    "translation": "中央ZM传送已开启"
   },
   "**No win for you shitters GG**": {
-    "translation": "**你们这些混蛋赢不了,GG**"
+    "translation": "你们无法获胜 GG"
   },
   "**Zombie chocobo has been picked up**": {
-    "translation": "**僵尸陆行鸟已被捕获**"
+    "translation": "拾取僵尸陆行鸟"
   },
   "**A player has picked up EARTH materia**": {
-    "translation": "**一名玩家已拾取地球魔石**"
+    "translation": "拾取大地魔石"
   },
   "**Admin set SOLO MODE for the next round**": {
-    "translation": "**管理员已为下一轮设置单人模式**"
+    "translation": "下回合：单人模式"
   },
   "**Admin set TEAM MODE for the next round**": {
-    "translation": "**管理员已为下一轮设置团队模式**"
+    "translation": "下回合：团队模式"
   },
   "**Admin set ZM MODE for the next round**": {
-    "translation": "**管理员为下一轮设置了ZM模式**"
+    "translation": "下回合：ZM模式"
   },
   "**Admin set PRO DEFEND MODE for the next round**": {
-    "translation": "**管理员已设置下一轮的专业防御模式**"
+    "translation": "下回合：专业防守",
+    "blocked": true
   },
   "**Admin set FOG MODE for the next round**": {
-    "translation": "**管理员设置了下一轮的FOG MODE**"
+    "translation": "下回合：迷雾模式",
+    "blocked": true
   },
   "**Admin set SPINNER MODE for the next round**": {
-    "translation": "**管理员设置了下一轮的旋转模式**"
+    "translation": "下回合：旋转模式"
   },
   "**[Playing] Allahu Akbar (Mix by Headshooter.SC)**": {
-    "translation": "**[播放] Allahu Akbar(Headshooter.SC 混音)**"
+    "translation": "[播放] 混音曲目",
+    "blocked": true
   },
   "**[Playing] Two Steps From Hell - To Glory (Chepoffs cover)**": {
-    "translation": "**[播放] 从地狱到荣耀的两步(Chepoffs翻唱)**"
+    "translation": "[播放] To Glory",
+    "blocked": true
   },
   "**[Playing] He-Man - HEYYEYAAEYAAAEYAEYAA**": {
-    "translation": "**[播放中] 希曼 - 嘿耶耶"
+    "translation": "[播放] 希曼曲目",
+    "blocked": true
   },
   "**[Playing] The are taking the Hobbits to Isengard**": {
-    "translation": "**[播放] 他们正带霍比特人去艾辛格**"
+    "translation": "[播放] 霍比特人",
+    "blocked": true
   },
   "**[Playing] XS Project - Bochka Bass Kolbaser**": {
-    "translation": "**[播放中] XS Project - Bochka Bass Kolbaser**"
+    "translation": "[播放] 电子曲目",
+    "blocked": true
   },
   "**[Playing] Hilarious Chinese Music**": {
-    "translation": "**[播放] 搞笑中国音乐**"
+    "translation": "[播放] 趣味乐曲",
+    "blocked": true
   },
   "**[Playing] Pendulum - Tarantula (Tom Budin Remix) (Edit by Headshooter.SC)**": {
-    "translation": "**[播放中] Pendulum - Tarantula(Tom Budin 混音版)(Headshooter.SC 编辑)**"
+    "translation": "[播放] Tarantula",
+    "blocked": true
   },
   "**[Playing] Emotional Titanic Flute**": {
-    "translation": "**[播放] 情感泰坦尼克长笛**"
+    "translation": "[播放] 泰坦尼克长笛",
+    "blocked": true
   },
   "**[Playing] Funny Chinese Music**": {
-    "translation": "**[播放] 有趣的中国音乐**"
+    "translation": "[播放] 趣味乐曲",
+    "blocked": true
   },
   "**[Playing] Lady LaLa (Lady Gaga feat. the La La Dog)**": {
-    "translation": "**[播放中] Lady LaLa(Lady Gaga feat. the La La Dog)**"
+    "translation": "[播放] Lady LaLa",
+    "blocked": true
   },
   "**[Playing] MC Danil (SFX) - Moles and hamsters**": {
-    "translation": "**[播放] MC Danil(音效)- 鼹鼠与仓鼠**"
+    "translation": "[播放] 音效曲目",
+    "blocked": true
   },
   "**[Playing] Pendulum - Encoder**": {
-    "translation": "**[播放] Pendulum - Encoder**"
+    "translation": "[播放] Encoder",
+    "blocked": true
   },
   "**The BOSS was picked up by a zombie**": {
-    "translation": "**BOSS被僵尸抓走了**"
+    "translation": "僵尸拾取BOSS"
   },
   "**This shit seems to be dead!** **Run to the final path**": {
-    "translation": "**这玩意儿好像死了!** **跑到最后的路去**"
+    "translation": "目标失效 冲向终点"
   },
   "**Defend like pro cocks for as long as i want**": {
-    "translation": "**像职业鸡巴一样防守,想多久就多久**"
+    "translation": "全力坚守阵地"
   },
   "**5 SECONDS LEFT**": {
-    "translation": "**还剩5秒**"
+    "translation": "剩余5秒"
   },
   "**The round is being lost by ZOMBIES** **No one got the boss**": {
-    "translation": "**这一轮被僵尸输掉了** **没人拿到Boss**"
+    "translation": "无人拿BOSS 僵尸落败"
   },
   "**Oh seems like its the end.. Well khm..**": {
-    "translation": "**哦,好像是结束了..嗯,嗯..**"
+    "translation": "看样子到此为止了"
   },
   "**I guess we need to cover this shit for some time. I think so!**": {
-    "translation": "**看来我们得把这事报道一阵子了.我也这么觉得!**"
+    "translation": "继续防守一段时间"
   },
   "**Its about 5 seconds left.. But i can lie kek**": {
-    "translation": "**大概还剩5秒......但我可以撒谎,kek**"
+    "translation": "大概剩5秒 仅供参考"
   },
   "**Okay its really like 15 seconds left.. So cover your asses..**": {
-    "translation": "**好吧,其实只剩下15秒了......所以把你们的屁股都遮好......**"
+    "translation": "实际剩余15秒 防守"
   },
   "**The player who took the boss seems to be left** **So get to the end**": {
-    "translation": "**那个拿下Boss的玩家似乎已经被留下** **所以快点到最后**"
+    "translation": "拿BOSS者掉队 速终点"
   },
   "**THE BOSS IS USING RAGE** WATCH OUT": {
-    "translation": "**老板正在使用狂怒** 小心"
+    "translation": "BOSS狂暴 小心"
   },
   "**Defend the house for 40 seconds**": {
-    "translation": "**守卫房子40秒**"
+    "translation": "守房子40秒"
   },
   "**Admin set THOMAS MODE for the next round**": {
-    "translation": "**管理员已设置THOMAS模式以迎接下一轮**"
+    "translation": "下回合：托马斯模式"
   },
   "**Admin set FLOOR IS LAVA MODE for the next round**": {
-    "translation": "**管理员套装\"地板是熔岩模式\",为下一轮提供**"
+    "translation": "下回合：熔岩地板"
   },
   "**Admin set BOSS MODE for the next round**": {
-    "translation": "**管理员已为下一轮设置BOSS模式**"
+    "translation": "下回合：BOSS模式"
   },
   "**[Playing] Rammstein - Du Hast (Animal remix)**": {
-    "translation": "**[播放中] Rammstein - Du Hast(Animal 混音版)**"
+    "translation": "[播放] Du Hast"
   },
   "**[Playing] Tommy - The tank engine**": {
-    "translation": "**[播放] 汤米-坦克机车**"
+    "translation": "[播放] 小火车曲目"
   },
   "**THOMAS THE TANK ENGINE MODE** Find Thomas and escape with him. Beware lasers..": {
-    "translation": "**托马斯小火车模式**找到托马斯,带他逃离.小心激光......"
+    "translation": "托马斯模式 找到它逃生"
   },
   "**FLOOR IS LAVA MODE** Watch out for rising lava boys": {
-    "translation": "**地板是熔岩模式** 小心上升的熔岩男孩"
+    "translation": "熔岩模式 当心岩浆上涨"
   },
   "**Dear survivors get to the roof in the middle or you will die in 30 seconds**": {
-    "translation": "**亲爱的幸存者们,请在中间赶到屋顶,否则你们将在30秒内死去**"
+    "translation": "30秒内抵达中央屋顶"
   },
   "**10 SECONDS for getting to the roof**": {
-    "translation": "**到达屋顶还有10秒**"
+    "translation": "抵达屋顶剩10秒"
   },
   "**Okay here we are. Survive your last 30 seconds**": {
-    "translation": "**好了,我们到了.熬过最后30秒**"
+    "translation": "在此撑过最后30秒"
   },
   "**1 SECONDS LEFT**": {
-    "translation": "**还剩1秒**"
+    "translation": "剩余1秒"
   },
   "**2 SECONDS LEFT**": {
-    "translation": "**还剩2秒**"
+    "translation": "剩余2秒"
   },
   "**3 SECONDS LEFT**": {
-    "translation": "**还剩3秒**"
+    "translation": "剩余3秒"
   },
   "**4 SECONDS LEFT**": {
-    "translation": "**还剩4秒**"
+    "translation": "剩余4秒"
   },
   "**10 SECONDS LEFT**": {
-    "translation": "**还剩10秒**"
+    "translation": "剩余10秒"
   },
   "**20 SECONDS LEFT**": {
-    "translation": "**还剩20秒**"
+    "translation": "剩余20秒"
   },
   "**BOSS MODE** Fight the most powerful creature on this map...": {
-    "translation": "**BOSS模式** 与这张地图上最强的生物战斗......"
+    "translation": "BOSS模式 迎战强敌"
   },
   "**SPINNER MODE** It is spinning YEEEAAAHHHF2389yhfwj3@HJ#": {
-    "translation": "**旋转模式** 它正在旋转 YEEEAAAHHHF2389yhfwj3@HJ#"
+    "translation": "旋转模式 高速转动"
   },
   "**FOG MODE** OMG where are lasersl! I cant see them!": {
-    "translation": "**雾模式**天哪,激光在哪儿!我看不见他们!"
+    "translation": "迷雾模式 激光看不见"
   },
   "**BYE BYE RETARDS**": {
-    "translation": "**再见了,白痴们**"
+    "translation": "到此结束"
   },
   "**10 SECONDS BEFORE THE DUCK DEPART**": {
-    "translation": "**鸭子出发前10秒**"
+    "translation": "鸭子出发前10秒"
   },
   "**30 SECONDS BEFORE THE DUCK DEPART**": {
-    "translation": "**鸭子出发前30秒**"
+    "translation": "鸭子出发前30秒"
   },
   "**60 SECONDS BEFORE THE DUCK DEPART**": {
-    "translation": "**鸭子出发前60秒**"
+    "translation": "鸭子出发前60秒"
   },
   "**90 SECONDS BEFORE THE DUCK DEPART**": {
-    "translation": "**鸭子出发前90秒**"
+    "translation": "鸭子出发前90秒"
   },
   "**120 SECONDS BEFORE THE DUCK DEPART**": {
-    "translation": "**鸭子出发前120秒**"
+    "translation": "鸭子出发前120秒"
   },
   "**150 SECONDS BEFORE THE DUCK DEPART**": {
-    "translation": "**鸭子离开前150秒**"
+    "translation": "鸭子出发前150秒"
   },
   "**PRO DEFEND MODE** Get to the tower and defend...": {
-    "translation": "**职业防御模式** 快上塔防守......"
+    "translation": "专业防守 上塔坚守"
   },
   "**30 SECONDS LEFT**": {
-    "translation": "**剩余30秒**"
+    "translation": "剩余30秒"
   },
   "**60 SECONDS LEFT**": {
-    "translation": "**剩余60秒**"
+    "translation": "剩余60秒"
   },
   "**90 SECONDS LEFT**": {
-    "translation": "**剩余90秒**"
+    "translation": "剩余90秒"
   },
   "**ZM MODE** Just survive the whole round...": {
-    "translation": "**ZM模式** 只要活过整个回合..."
+    "translation": "ZM模式 存活到底"
   },
   "**TEAM MODE** If you are good at lazerz you can win...": {
-    "translation": "**团队模式** 如果你激光技能好,你可以赢..."
+    "translation": "团队模式 善跳激光取胜"
   },
   "**SOLO MODE** Only the chosen can survive...": {
-    "translation": "**单人模式** 只有被选中的人才能生存..."
+    "translation": "单人模式 天选者存活"
   },
   "**No one entered the teleporter**": {
-    "translation": "**没有人进入传送器**"
+    "translation": "无人进入传送点"
   },
   "**Slaying all!**": {
-    "translation": "**屠戮所有人!**"
+    "translation": "全部清除"
   },
   "**Bloodsucker was picked up**": {
-    "translation": "**吸血鬼已被捡起**"
+    "translation": "拾取吸血道具"
   },
   "**A player has picked up the Dong Chainsaw**": {
-    "translation": "**一名玩家捡起了东链锯**"
+    "translation": "拾取链锯"
   },
   "**A player has picked up the Daddy's Minigun**": {
-    "translation": "**一名玩家捡起了爸爸的迷你枪**"
+    "translation": "拾取加特林"
   },
   "**A player has picked up YEKTIMA materia**": {
-    "translation": "**一名玩家捡起了YEKTIMA材料**"
+    "translation": "拾取YEKTIMA魔石",
+    "blocked": true
   },
   "** A player has learned SUPER Electro magick. **": {
-    "translation": "**一名玩家学会了超级电魔法.**"
+    "translation": "习得超级电魔法"
   },
   "**HOLY grenade has been picked**": {
-    "translation": "**圣光手榴弹已被捡起**"
+    "translation": "拾取圣光手雷"
   },
   "***Warning: Nazgul is coming.***": {
-    "translation": "***警告:纳兹古尔来了.***"
+    "translation": "警告：戒灵来袭"
   },
   "**A player has picked up WIND materia**": {
-    "translation": "**一名玩家捡起了风元素材料**"
+    "translation": "拾取风之魔石"
   },
   "** .. THE CREATURE OF SHADOW AND FIRE IS HERE ... **": {
-    "translation": "**.. 暗影与火焰的生物来了 ... **"
+    "translation": "暗影炎魔降临"
   }
 }
