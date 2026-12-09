@@ -83,24 +83,24 @@
     "translation": "拾取大地魔石"
   },
   "**Admin set SOLO MODE for the next round**": {
-    "translation": "下回合：单人模式"
+    "translation": "下回合: 单人模式"
   },
   "**Admin set TEAM MODE for the next round**": {
-    "translation": "下回合：团队模式"
+    "translation": "下回合: 团队模式"
   },
   "**Admin set ZM MODE for the next round**": {
-    "translation": "下回合：ZM模式"
+    "translation": "下回合: ZM模式"
   },
   "**Admin set PRO DEFEND MODE for the next round**": {
-    "translation": "下回合：专业防守",
+    "translation": "下回合: 专业防守",
     "blocked": true
   },
   "**Admin set FOG MODE for the next round**": {
-    "translation": "下回合：迷雾模式",
+    "translation": "下回合: 迷雾模式",
     "blocked": true
   },
   "**Admin set SPINNER MODE for the next round**": {
-    "translation": "下回合：旋转模式"
+    "translation": "下回合: 旋转模式"
   },
   "**[Playing] Allahu Akbar (Mix by Headshooter.SC)**": {
     "translation": "[播放] 混音曲目",
@@ -181,19 +181,19 @@
     "translation": "拿BOSS者掉队 速终点"
   },
   "**THE BOSS IS USING RAGE** WATCH OUT": {
-    "translation": "BOSS狂暴 小心"
+    "translation": "BOSS狂暴: 小心"
   },
   "**Defend the house for 40 seconds**": {
     "translation": "守房子40秒"
   },
   "**Admin set THOMAS MODE for the next round**": {
-    "translation": "下回合：托马斯模式"
+    "translation": "下回合: 托马斯模式"
   },
   "**Admin set FLOOR IS LAVA MODE for the next round**": {
-    "translation": "下回合：熔岩地板"
+    "translation": "下回合: 熔岩地板"
   },
   "**Admin set BOSS MODE for the next round**": {
-    "translation": "下回合：BOSS模式"
+    "translation": "下回合: BOSS模式"
   },
   "**[Playing] Rammstein - Du Hast (Animal remix)**": {
     "translation": "[播放] Du Hast"
@@ -202,10 +202,10 @@
     "translation": "[播放] 小火车曲目"
   },
   "**THOMAS THE TANK ENGINE MODE** Find Thomas and escape with him. Beware lasers..": {
-    "translation": "托马斯模式 找到它逃生"
+    "translation": "托马斯模式: 找到它逃生"
   },
   "**FLOOR IS LAVA MODE** Watch out for rising lava boys": {
-    "translation": "熔岩模式 当心岩浆上涨"
+    "translation": "熔岩模式: 当心岩浆上涨"
   },
   "**Dear survivors get to the roof in the middle or you will die in 30 seconds**": {
     "translation": "30秒内抵达中央屋顶"
@@ -235,13 +235,13 @@
     "translation": "剩余20秒"
   },
   "**BOSS MODE** Fight the most powerful creature on this map...": {
-    "translation": "BOSS模式 迎战强敌"
+    "translation": "BOSS模式: 迎战强敌"
   },
   "**SPINNER MODE** It is spinning YEEEAAAHHHF2389yhfwj3@HJ#": {
-    "translation": "旋转模式 高速转动"
+    "translation": "旋转模式: 高速转动"
   },
   "**FOG MODE** OMG where are lasersl! I cant see them!": {
-    "translation": "迷雾模式 激光看不见"
+    "translation": "迷雾模式: 激光看不见"
   },
   "**BYE BYE RETARDS**": {
     "translation": "到此结束"
@@ -265,7 +265,7 @@
     "translation": "鸭子出发前150秒"
   },
   "**PRO DEFEND MODE** Get to the tower and defend...": {
-    "translation": "专业防守 上塔坚守"
+    "translation": "专业防守: 上塔坚守"
   },
   "**30 SECONDS LEFT**": {
     "translation": "剩余30秒"
@@ -277,13 +277,13 @@
     "translation": "剩余90秒"
   },
   "**ZM MODE** Just survive the whole round...": {
-    "translation": "ZM模式 存活到底"
+    "translation": "ZM模式: 存活到底"
   },
   "**TEAM MODE** If you are good at lazerz you can win...": {
-    "translation": "团队模式 善跳激光取胜"
+    "translation": "团队模式: 善跳激光取胜"
   },
   "**SOLO MODE** Only the chosen can survive...": {
-    "translation": "单人模式 天选者存活"
+    "translation": "单人模式: 天选者存活"
   },
   "**No one entered the teleporter**": {
     "translation": "无人进入传送点"
@@ -311,7 +311,7 @@
     "translation": "拾取圣光手雷"
   },
   "***Warning: Nazgul is coming.***": {
-    "translation": "警告：戒灵来袭"
+    "translation": "警告: 戒灵来袭"
   },
   "**A player has picked up WIND materia**": {
     "translation": "拾取风之魔石"
