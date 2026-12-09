@@ -1,0 +1,345 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "< The skibidi warrior WAS DEFEATED!": {
+    "translation": "斯基比迪战士已被击败!"
+  },
+  "< PREPARE TO ESCAPE >": {
+    "translation": "准备撤离!"
+  },
+  "<< YOU RAN OUT OF TIME TO KILL THE BOSS >": {
+    "translation": "击败首领的时间已耗尽!"
+  },
+  "< RACE STARTS IN 10 SECONDS >": {
+    "translation": "比赛将在10秒后开始",
+    "countdown": 10
+  },
+  "< RACE HAS STARTED >": {
+    "translation": "比赛开始了"
+  },
+  "< FINISH ALL THE LAPS TO WIN >": {
+    "translation": "跑完所有圈数即可获胜"
+  },
+  "< AND HAS WON THE RACE >": {
+    "translation": "并赢得了比赛"
+  },
+  "< TELEPORTING EVERYONE SOON >": {
+    "translation": "即将传送所有玩家"
+  },
+  "< PLAYERS WERE TELEPORTED >": {
+    "translation": "玩家已传送"
+  },
+  "< GET READY TO RACE THE OTHER TEAM AGAIN >": {
+    "translation": "准备再次与另一队竞速"
+  },
+  "< TOUCH THE SKIBIDI MAN TO DAMAGE THE OTHER TEAM >": {
+    "translation": "触碰斯基比迪人对另一队造成伤害"
+  },
+  "< GO GO GO >": {
+    "translation": "快冲!"
+  },
+  "< A MEMBER FROM THE HUMAN TEAM CROSSED THE FINISH LINE >": {
+    "translation": "一名人类队员冲过了终点"
+  },
+  "< EAT FREELY ZOMBIES :D >": {
+    "translation": "僵尸们,尽情开吃吧!"
+  },
+  "< Nuking everyone in 10 seconds >": {
+    "translation": "10秒后消灭所有玩家",
+    "countdown": 10
+  },
+  "< NUKING ALL >": {
+    "translation": "正在消灭所有玩家"
+  },
+  "< Nuking everyone in 5 seconds >": {
+    "translation": "5秒后消灭所有玩家"
+  },
+  "< NO ONE CROSSED THE FINISH LINE IN TIME NUKING EVERYONE >": {
+    "translation": "无人及时冲过终点,将消灭所有玩家"
+  },
+  "< A MEMBER FROM THE ZOMBIE TEAM CROSSED THE FINISH LINE >": {
+    "translation": "一名僵尸队员冲过了终点"
+  },
+  "< HE IS GOING TO SEND US TO SPACE - FIND A WAY TO DODGE IT >": {
+    "translation": "他要把我们送上太空,想办法躲开!"
+  },
+  "< SLAP INCOMING ON LEFT! >": {
+    "translation": "左侧有巴掌袭来!"
+  },
+  "< Track created by HOBGOBLIN >": {
+    "translation": "赛道由霍布哥布林制作"
+  },
+  "< Disabling lasers >": {
+    "translation": "正在关闭激光"
+  },
+  "<> An admin have changed to level 5 <>": {
+    "translation": "管理员已切换到第5关"
+  },
+  "< The zombies took damage >": {
+    "translation": "僵尸队受到了伤害"
+  },
+  "< The zombies lost >": {
+    "translation": "僵尸队输了"
+  },
+  "< Boss door opens in 15 seconds >": {
+    "translation": "首领房大门将在15秒后打开",
+    "countdown": 15
+  },
+  "< HE IS GOING TO SUCK US IN GO BACK ! >": {
+    "translation": "他要把我们吸过去了,快后退!"
+  },
+  "< THANK GOD HE STOPPED Hehe >": {
+    "translation": "谢天谢地,他终于停了"
+  },
+  "< SLAP INCOMING ON RIGHT! >": {
+    "translation": "右侧有巴掌袭来!"
+  },
+  "< SLAP INCOMING ON MIDDLE! >": {
+    "translation": "中间有巴掌袭来!"
+  },
+  "< DO NOT SHOOT HIM >": {
+    "translation": "别开枪打他!"
+  },
+  "< YOU CAN SHOOT AGAIN >": {
+    "translation": "现在可以继续开枪了"
+  },
+  "< REACH THE END >": {
+    "translation": "到达终点"
+  },
+  "< HOLD UNTIL THE TOILET IS READY TO FLUSH YOU OUT OF HERE! >": {
+    "translation": "守住,等马桶准备好把你们冲出去!"
+  },
+  "< TOILET IS SOON READY! GO NOW JUMP >": {
+    "translation": "马桶快准备好了,现在快跳!"
+  },
+  "< TOILET IS FLUSHING HUMANS AWAY! >": {
+    "translation": "马桶正在把人类冲走!"
+  },
+  "< OH NO >": {
+    "translation": "糟了!"
+  },
+  "< IS IT REALLY TIME FOR THAT? >": {
+    "translation": "真的到那时候了吗?"
+  },
+  "< DOORS BREAK IN 3 SECONDS >": {
+    "translation": "门将在3秒后破开",
+    "countdown": 3
+  },
+  "< WAIT MAP NUKE? GG >": {
+    "translation": "等等,要全图清场?完了!"
+  },
+  "< Track created by Hobbitten & Capuno >": {
+    "translation": "赛道由Hobbitten & Capuno制作",
+    "blocked": true
+  },
+  "< Track created by Ransmi >": {
+    "translation": "赛道由兰斯米制作"
+  },
+  "< Track created by Heavy >": {
+    "translation": "赛道由赫维制作"
+  },
+  "< THE CAGES BROKE >": {
+    "translation": "笼子破了"
+  },
+  "< DEFEND THE CORNERS >": {
+    "translation": "守住各个角落"
+  },
+  "< AHAHA GLAD TO KNOW THEY ARE STUCK AGAIN >": {
+    "translation": "哈哈哈,他们又被困住了!"
+  },
+  "<> An admin have changed to level 4 <>": {
+    "translation": "管理员已切换到第4关"
+  },
+  "< Track created by Hobbitten >": {
+    "translation": "赛道由霍比滕制作"
+  },
+  "<< STAGE 6 COMPLETED >>": {
+    "translation": "第6关已完成"
+  },
+  "<< RESETTING MAP >>": {
+    "translation": "正在重置地图"
+  },
+  "<< STAGE 5 COMPLETED >>": {
+    "translation": "第5关已完成"
+  },
+  "<< STAGE 4 COMPLETED >>": {
+    "translation": "第4关已完成"
+  },
+  "<< STAGE 3 COMPLETED >>": {
+    "translation": "第3关已完成"
+  },
+  "<< STAGE 2 COMPLETED >>": {
+    "translation": "第2关已完成"
+  },
+  "<< STAGE 1 COMPLETED >>": {
+    "translation": "第1关已完成"
+  },
+  "*** Map by: Hobbitten & Capuno ***": {
+    "translation": "地图由Hobbitten & Capuno制作",
+    "blocked": true
+  },
+  "*** Tracks from these mappers: Ransmi - Hobbitten - Capuno - HOBGOBLIN - Heavy - Berke ***": {
+    "translation": "赛道作者:兰斯米,霍比滕,卡普诺,霍布哥布林,赫维,伯克",
+    "blocked": true
+  },
+  "*** Special thanks to: Kaemon - HOBGOBLIN - Skoollz - Lardy ***": {
+    "translation": "特别感谢:凯蒙,霍布哥布林,斯库尔兹,拉迪",
+    "blocked": true
+  },
+  "< DOOR IS CLOSING SOON >": {
+    "translation": "大门即将关闭"
+  },
+  "< HE'S BACK? - ITS GG GUYS SHOOT IT!  >": {
+    "translation": "他又回来了?快开枪打他!"
+  },
+  "< Odd location huh  >": {
+    "translation": "这地方真奇怪,对吧?"
+  },
+  "< SAD LIFE FOR PEOPLE THAT DID NOT MAKE IT IN >": {
+    "translation": "没进来的玩家惨了"
+  },
+  "< The humans lost >": {
+    "translation": "人类队输了"
+  },
+  "< The humans took damage >": {
+    "translation": "人类队受到了伤害"
+  },
+  "< KILL THEM ALL >": {
+    "translation": "干掉他们!"
+  },
+  "< NUKING MAP >": {
+    "translation": "正在清场"
+  },
+  "<> An admin have changed to level 6 <>": {
+    "translation": "管理员已切换到第6关"
+  },
+  "*** TAKE A TOILET TO PARTICIPATE IN THE RACE! >": {
+    "translation": "坐上马桶参加比赛!"
+  },
+  "*** MAP TELEPORTERS OPEN IN 10 SECONDS ***": {
+    "translation": "地图传送门将在10秒后开启",
+    "countdown": 10
+  },
+  "<< WARMUP ENDS IN 60 SECONDS >>": {
+    "translation": "热身将在60秒后结束",
+    "countdown": 60
+  },
+  "<< WARMUP ENDS IN 30 SECONDS >>": {
+    "translation": "热身还有30秒结束"
+  },
+  "<< WARMUP ENDS IN 10 SECONDS >>": {
+    "translation": "热身还有10秒结束"
+  },
+  "<< WARMUP ENDING >>": {
+    "translation": "热身即将结束"
+  },
+  "< Track created by Berke >": {
+    "translation": "赛道由伯克制作"
+  },
+  "<> An admin have changed to level 3 <>": {
+    "translation": "管理员已切换到第3关"
+  },
+  "<> An admin have changed to level 2 <>": {
+    "translation": "管理员已切换到第2关"
+  },
+  "<> An admin have changed to level 1 <>": {
+    "translation": "管理员已切换到第1关"
+  },
+  "< HUMANS WERE TELEPORTED >": {
+    "translation": "人类已传送"
+  },
+  "< REACH THE END AND HOLD >": {
+    "translation": "到达终点并守住"
+  },
+  "< HUMANS MUST FINISH WITHN 15 SECONDS TO BE SAFE >": {
+    "translation": "人类必须在15秒内跑完才能安全",
+    "countdown": 15
+  },
+  "< FIRST HUMANS WERE TELEPORTED >": {
+    "translation": "首批人类已传送"
+  },
+  "<< SPAWNGROUPS STILL LOADING >>": {
+    "translation": "地图区块仍在加载"
+  },
+  "*** Spawngroups loaded ***": {
+    "translation": "地图区块加载完成"
+  },
+  "< A PLAYER COMPLETED LAP 1 >": {
+    "translation": "一名玩家完成了第1圈"
+  },
+  "< A PLAYER COMPLETED LAP 2 >": {
+    "translation": "一名玩家完成了第2圈"
+  },
+  "< A PLAYER COMPLETED LAP 3 >": {
+    "translation": "一名玩家完成了第3圈"
+  },
+  "< A PLAYER COMPLETED LAP 4 >": {
+    "translation": "一名玩家完成了第4圈"
+  },
+  "< A PLAYER COMPLETED LAP 5 >": {
+    "translation": "一名玩家完成了第5圈"
+  },
+  "< A PLAYER COMPLETED LAP 6 >": {
+    "translation": "一名玩家完成了第6圈"
+  },
+  "< A PLAYER COMPLETED LAP 7 >": {
+    "translation": "一名玩家完成了第7圈"
+  },
+  "< A PLAYER COMPLETED LAP 8 >": {
+    "translation": "一名玩家完成了第8圈"
+  },
+  "< A PLAYER COMPLETED LAP 9 >": {
+    "translation": "一名玩家完成了第9圈"
+  },
+  "< A PLAYER COMPLETED LAP 10 >": {
+    "translation": "一名玩家完成了第10圈"
+  },
+  "< A PLAYER COMPLETED LAP 11 >": {
+    "translation": "一名玩家完成了第11圈"
+  },
+  "< A PLAYER COMPLETED LAP 12 >": {
+    "translation": "一名玩家完成了第12圈"
+  },
+  "< A PLAYER COMPLETED LAP 13 >": {
+    "translation": "一名玩家完成了第13圈"
+  },
+  "< A PLAYER COMPLETED LAP 14 >": {
+    "translation": "一名玩家完成了第14圈"
+  },
+  "< A PLAYER COMPLETED LAP 15 >": {
+    "translation": "一名玩家完成了第15圈"
+  },
+  "< A PLAYER COMPLETED LAP 16 >": {
+    "translation": "一名玩家完成了第16圈"
+  },
+  "< A PLAYER COMPLETED LAP 17 >": {
+    "translation": "一名玩家完成了第17圈"
+  },
+  "< A PLAYER COMPLETED LAP 18 >": {
+    "translation": "一名玩家完成了第18圈"
+  },
+  "< A PLAYER COMPLETED LAP 19 >": {
+    "translation": "一名玩家完成了第19圈"
+  },
+  "< A PLAYER COMPLETED LAP 20 >": {
+    "translation": "一名玩家完成了第20圈"
+  },
+  "< A PLAYER COMPLETED LAP 21 >": {
+    "translation": "一名玩家完成了第21圈"
+  },
+  "< A PLAYER COMPLETED LAP 22 >": {
+    "translation": "一名玩家完成了第22圈"
+  },
+  "< A PLAYER COMPLETED LAP 23 >": {
+    "translation": "一名玩家完成了第23圈"
+  }
+}
