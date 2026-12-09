@@ -1251,7 +1251,7 @@
     "requiredPlayers": 45
   },
   "ze_deadly_archive": {
-    "admin": true,
+    "admin": false,
     "certainTimes": [-1],
     "cooldown": 80,
     "nomination": true,
