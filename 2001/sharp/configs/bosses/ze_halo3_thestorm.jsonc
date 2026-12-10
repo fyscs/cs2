@@ -21,5 +21,55 @@
   // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
 
 {
-  "Proxy": true
+  "Proxy": true,
+  "Counters": [
+    {
+      "iterator": "fys_halo_phantom_hp",
+      "display": "Phantom",
+      "hitbox": "phantom_phys"
+    },
+    {
+      "iterator": "fys_halo_aa_gun_hp",
+      "display": "Anti-Air Gun",
+      "hitbox": "aa_core_phys"
+    }
+  ],
+  "Monsters": [
+    {
+      "identity": "99060310",
+      "display": "Grunt"
+    },
+    {
+      "identity": "99060311",
+      "display": "Brute Chieftain"
+    },
+    {
+      "identity": "99060312",
+      "display": "Spiker Brute"
+    },
+    {
+      "identity": "99060313",
+      "display": "Jackal"
+    },
+    {
+      "identity": "99060314",
+      "display": "Hunter"
+    },
+    {
+      "identity": "99060315",
+      "display": "Bugger"
+    },
+    {
+      "identity": "99060316",
+      "display": "Grunt Turret"
+    },
+    {
+      "identity": "99060317",
+      "display": "Scarab Leg"
+    },
+    {
+      "identity": "99060318",
+      "display": "Scarab Turret"
+    }
+  ]
 }
