@@ -21,30 +21,55 @@
   // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
 
 {
+  "Proxy": true,
   "Counters": [
     {
-      "iterator": "scarab_head_hp",
-      "increase": true,
-      "display": "Head",
-      "hitbox": "scarab_head_phys"
+      "iterator": "fys_halo_phantom_hp",
+      "display": "Phantom",
+      "hitbox": "phantom_phys"
     },
     {
-      "iterator": "scarab_core_counter",
-      "increase": true,
-      "display": "Core",
-      "hitbox": "scarab_core_phys"
+      "iterator": "fys_halo_aa_gun_hp",
+      "display": "Anti-Air Gun",
+      "hitbox": "aa_core_phys"
+    }
+  ],
+  "Monsters": [
+    {
+      "identity": "99060310",
+      "display": "Grunt"
     },
     {
-      "iterator": "scarab_left_leg_hp",
-      "increase": true,
-      "display": "Left",
-      "hitbox": "scarab_leg_left_physbox"
+      "identity": "99060311",
+      "display": "Brute Chieftain"
     },
     {
-      "iterator": "scarab_right_leg_hp",
-      "increase": true,
-      "display": "Right",
-      "hitbox": "scarab_leg_right_physbox"
+      "identity": "99060312",
+      "display": "Spiker Brute"
+    },
+    {
+      "identity": "99060313",
+      "display": "Jackal"
+    },
+    {
+      "identity": "99060314",
+      "display": "Hunter"
+    },
+    {
+      "identity": "99060315",
+      "display": "Bugger"
+    },
+    {
+      "identity": "99060316",
+      "display": "Grunt Turret"
+    },
+    {
+      "identity": "99060317",
+      "display": "Scarab Leg"
+    },
+    {
+      "identity": "99060318",
+      "display": "Scarab Turret"
     }
   ]
 }
