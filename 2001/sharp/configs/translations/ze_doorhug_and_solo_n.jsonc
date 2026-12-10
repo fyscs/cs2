@@ -54,12 +54,10 @@
     "blocked": true
   },
   "**It was made to show the situation with new ZE maps in 2017-2022 and ZE at all**": {
-    "translation": "展示早年ZE现状",
-    "blocked": true
+    "translation": "展示早年ZE现状"
   },
   "**And we hope that any mapper will not make shit like this anymore**": {
-    "translation": "希望不再有这类图",
-    "blocked": true
+    "translation": "希望不再有这类图"
   },
   "**Only the chosen may survive...**": {
     "translation": "天选之人方能存活"
@@ -92,12 +90,10 @@
     "translation": "下回合: ZM模式"
   },
   "**Admin set PRO DEFEND MODE for the next round**": {
-    "translation": "下回合: 专业防守",
-    "blocked": true
+    "translation": "下回合: 专业防守"
   },
   "**Admin set FOG MODE for the next round**": {
-    "translation": "下回合: 迷雾模式",
-    "blocked": true
+    "translation": "下回合: 迷雾模式"
   },
   "**Admin set SPINNER MODE for the next round**": {
     "translation": "下回合: 旋转模式"
@@ -301,8 +297,7 @@
     "translation": "拾取加特林"
   },
   "**A player has picked up YEKTIMA materia**": {
-    "translation": "拾取YEKTIMA魔石",
-    "blocked": true
+    "translation": "拾取YEKTIMA魔石"
   },
   "** A player has learned SUPER Electro magick. **": {
     "translation": "习得超级电魔法"
