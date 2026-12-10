@@ -21,30 +21,5 @@
   // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
 
 {
-  "Counters": [
-    {
-      "iterator": "scarab_head_hp",
-      "increase": true,
-      "display": "Head",
-      "hitbox": "scarab_head_phys"
-    },
-    {
-      "iterator": "scarab_core_counter",
-      "increase": true,
-      "display": "Core",
-      "hitbox": "scarab_core_phys"
-    },
-    {
-      "iterator": "scarab_left_leg_hp",
-      "increase": true,
-      "display": "Left",
-      "hitbox": "scarab_leg_left_physbox"
-    },
-    {
-      "iterator": "scarab_right_leg_hp",
-      "increase": true,
-      "display": "Right",
-      "hitbox": "scarab_leg_right_physbox"
-    }
-  ]
+  "Proxy": true
 }
