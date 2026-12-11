@@ -56,8 +56,8 @@
     "translation": "重新运作还得一会"
   },
   "Defend for 1 minutes": {
-    "translation": "大概60秒",
-    "countdown": 60
+    "translation": "门还有60秒打开",
+    "blocked": true
   },
   "Door opened": {
     "translation": "门开了"
@@ -183,7 +183,8 @@
     "translation": "门开了,向实验室内部继续前进!"
   },
   "Defend here! Door opening in 30 seconds.": {
-    "translation": "门还有30秒打开"
+    "translation": "实验区机械门还有34秒开启",
+    "blocked": true
   },
   "Defend yourself!": {
     "translation": "坚守!"
@@ -246,7 +247,8 @@
     "translation": ">> 扭转阀门使核心超载 >>"
   },
   "The gate will open in 25 seconds. Defend!": {
-    "translation": "门还有25秒打开"
+    "translation": "隧道小门还有31秒开启",
+    "blocked": true
   },
   "Its opening! Run!": {
     "translation": "正在打开,快跑"
@@ -261,7 +263,8 @@
     "translation": "系统正在重启"
   },
   "50 Seconds till the panel gets working. Keep defending the hallways!": {
-    "translation": "控制面板还有50秒恢复作用"
+    "translation": "通往控制室的面板还有57秒解锁",
+    "blocked": true
   },
   "The System restarted! Open the door and head to the control room!": {
     "translation": "系统完成重启!打开门前往控制室"
@@ -291,7 +294,8 @@
     "translation": "净化程序已启动!"
   },
   "20 Seconds Remaining. Stay here and defend.": {
-    "translation": "还有20秒"
+    "translation": "两侧眼部扫描器还有21秒解锁",
+    "blocked": true
   },
   "The doors are unlocked! Activate the eyescanner and keep moving forward!": {
     "translation": "门已解除锁定,完成扫描并继续前进!"
@@ -312,8 +316,8 @@
     "translation": "发电机正在暖机"
   },
   "Resist for about 1 minute.": {
-    "translation": "需要大概60秒",
-    "countdown": 60
+    "translation": "应急发电机出口还有90秒开启",
+    "blocked": true
   },
   "The Generator is working! Get the hell out of here!": {
     "translation": "发电机启动了!快离开这里"
@@ -332,5 +336,165 @@
   },
   "Go into that office before the zombies catch up with us.": {
     "translation": "在被追上之前到那办公室里面去!"
+  },
+  "Its down!": {
+    "translation": "梯子放下来了!"
+  },
+  "Prepare for the next fight..": {
+    "translation": "准备迎接下一波!"
+  },
+  "门开还有37秒": {
+    "translation": "门开还有37秒",
+    "countdown": 37
+  },
+  "阀门后的门还有29秒打开": {
+    "translation": "阀门后的门还有29秒打开",
+    "countdown": 29
+  },
+  "门还有60秒炸开": {
+    "translation": "门还有60秒打开",
+    "countdown": 60
+  },
+  "梯子还有27秒下放": {
+    "translation": "梯子还有27秒下放",
+    "countdown": 27
+  },
+  "控制室入口还有31秒炸开": {
+    "translation": "控制室入口还有31秒炸开",
+    "countdown": 31
+  },
+  "隔离门还有11秒开始关闭": {
+    "translation": "隔离门还有11秒开始关闭",
+    "countdown": 11
+  },
+  "电力室出口还有79秒打开": {
+    "translation": "电力室出口还有79秒打开",
+    "countdown": 79
+  },
+  "维修区闸门还有30秒开启": {
+    "translation": "维修区闸门还有30秒开启",
+    "countdown": 30
+  },
+  "木板清除还有63秒": {
+    "translation": "木板清除还有63秒",
+    "countdown": 63
+  },
+  "两侧眼部扫描器还有21秒解锁": {
+    "translation": "两侧眼部扫描器还有21秒解锁",
+    "countdown": 21
+  },
+  "悬崖出口还有28秒打开": {
+    "translation": "悬崖出口还有28秒打开",
+    "countdown": 28
+  },
+  "蒸汽管通道还有12秒开放": {
+    "translation": "蒸汽管通道还有12秒开放",
+    "countdown": 12
+  },
+  "军械库出口还有14秒炸开": {
+    "translation": "军械库出口还有14秒炸开",
+    "countdown": 14
+  },
+  "实验区里门还有8秒开启": {
+    "translation": "实验区里门还有8秒开启",
+    "countdown": 8
+  },
+  "应急发电机出口还有90秒开启": {
+    "translation": "应急发电机出口还有90秒开启",
+    "countdown": 90
+  },
+  "实验区机械门还有34秒开启": {
+    "translation": "实验区机械门还有34秒开启",
+    "countdown": 34
+  },
+  "实验室外闸门还有54秒开启": {
+    "translation": "实验室外闸门还有54秒开启",
+    "countdown": 54
+  },
+  "大实验室入口还有15秒开启": {
+    "translation": "大实验室入口还有15秒开启",
+    "countdown": 15
+  },
+  "管道区闸门还有68秒可蹲着通过": {
+    "translation": "管道区闸门还有68秒可蹲着通过",
+    "countdown": 68
+  },
+  "通往控制室的面板还有57秒解锁": {
+    "translation": "通往控制室的面板还有57秒解锁",
+    "countdown": 57
+  },
+  "反应堆入口还有47秒解锁": {
+    "translation": "反应堆入口还有47秒解锁",
+    "countdown": 47
+  },
+  "伸缩桥还有9秒收回": {
+    "translation": "伸缩桥还有9秒收回",
+    "countdown": 9
+  },
+  "核心入口还有39秒开启": {
+    "translation": "核心入口还有39秒开启",
+    "countdown": 39
+  },
+  "僵尸侧门还有21秒开启": {
+    "translation": "僵尸侧门还有21秒开启",
+    "countdown": 21
+  },
+  "核心门还有70秒打开": {
+    "translation": "核心门还有70秒打开",
+    "countdown": 70
+  },
+  "门还有19秒开启": {
+    "translation": "门还有19秒开启",
+    "countdown": 19
+  },
+  "隧道小门还有31秒开启": {
+    "translation": "隧道小门还有31秒开启",
+    "countdown": 31
+  },
+  "隧道出口还有47秒开启": {
+    "translation": "隧道出口还有47秒开启",
+    "countdown": 47
+  },
+  "隧道出口正在开启 快撤": {
+    "translation": "隧道出口正在开启 快撤"
+  },
+  "最后一道防守门还有23秒开启": {
+    "translation": "最后一道防守门还有23秒开启",
+    "countdown": 23
+  },
+  "最后一道防守门正在开启 快撤": {
+    "translation": "最后一道防守门正在开启 快撤"
+  },
+  "撤离大门还有15秒开启": {
+    "translation": "撤离大门还有15秒开启",
+    "countdown": 15
+  },
+  "僵尸侧门还有25秒开启": {
+    "translation": "僵尸侧门还有25秒开启",
+    "countdown": 25
+  },
+  "小门还有20秒开启": {
+    "translation": "小门还有20秒开启",
+    "countdown": 20
+  },
+  "隧道小门还有22秒开启": {
+    "translation": "隧道小门还有22秒开启",
+    "countdown": 22
+  },
+  "隧道出口还有61秒开启": {
+    "translation": "隧道出口还有61秒开启",
+    "countdown": 61
+  },
+  "最后一道防守门还有47秒开启": {
+    "translation": "最后一道防守门还有47秒开启",
+    "countdown": 47
+  },
+  "最终撤离门还有18秒开启": {
+    "translation": "最终撤离门还有18秒开启",
+    "countdown": 18
+  },
+  "最后21秒": {
+    "translation": "最后21秒",
+    "countdown": 21
   }
 }
