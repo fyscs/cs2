@@ -1709,6 +1709,15 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "ze_exit_this_earths_atomosphere": {
+    "admin": true,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": true,
+    "price": 600,
+    "requiredOnline": -1,
+    "requiredPlayers": 30
+  },
   "ze_exit_this_earths_atomosphere_p": {
     "admin": true,
     "certainTimes": [-1],
