@@ -27,10 +27,11 @@
     "translation": "那些箱子挡住我们路了.."
   },
   "<<< defend zombies, the cases will break soon >>>": {
-    "translation": "箱子马上就碎了,坚持会"
+    "translation": "路障箱子破碎还有14秒",
+    "countdown": 14
   },
   "<<<Mapper: Nino>>>": {
-    "translation": "地图制作: Nino 文本翻译: Lia"
+    "translation": "地图制作: Nino 翻译: Lia & kk"
   },
   "<<<Script: 7ychu5>>>": {
     "translation": "地图脚本: 7ychu5"
@@ -110,5 +111,185 @@
   },
   "Music Triggered.": {
     "translation": "音乐已触发"
+  },
+  "起点双门开启还有10秒": {
+    "translation": "起点双门开启还有10秒",
+    "countdown": 10
+  },
+  "起点主路打开还有60秒": {
+    "translation": "起点主路打开还有60秒",
+    "countdown": 60
+  },
+  "红色大门开启还有10秒": {
+    "translation": "红色大门开启还有10秒",
+    "countdown": 10
+  },
+  "红色双门打开还有35秒": {
+    "translation": "红色双门打开还有35秒",
+    "countdown": 35
+  },
+  "前方双门还有5秒": {
+    "translation": "前方双门还有5秒",
+    "countdown": 5
+  },
+  "第二道隔离门开启还有25秒": {
+    "translation": "第二道隔离门开启还有25秒",
+    "countdown": 25
+  },
+  "隔离门还有28秒": {
+    "translation": "隔离门还有28秒",
+    "countdown": 28
+  },
+  "挡板破碎还有35秒": {
+    "translation": "挡板破碎还有35秒",
+    "countdown": 35
+  },
+  "电车区通道开启还有15秒": {
+    "translation": "电车区通道开启还有15秒",
+    "countdown": 15
+  },
+  "电车站入口开启还有90秒": {
+    "translation": "电车站入口开启还有90秒",
+    "countdown": 90
+  },
+  "电车车门开启还有5秒": {
+    "translation": "电车车门开启还有5秒",
+    "countdown": 5
+  },
+  "电车车门关闭还有20秒": {
+    "translation": "电车车门关闭还有20秒",
+    "countdown": 20
+  },
+  "下车后第一道门开启还有20秒": {
+    "translation": "下车后第一道门开启还有20秒",
+    "countdown": 20
+  },
+  "升降梯入口开启还有6秒": {
+    "translation": "升降梯入口开启还有6秒",
+    "countdown": 6
+  },
+  "升降梯出发还有15秒": {
+    "translation": "升降梯出发还有15秒",
+    "countdown": 15
+  },
+  "激光关闭还有45秒": {
+    "translation": "激光关闭还有45秒",
+    "countdown": 45
+  },
+  "双红门还有60秒打开": {
+    "translation": "双红门还有60秒打开",
+    "countdown": 60
+  },
+  "下一道闸门开启还有10秒": {
+    "translation": "下一道闸门开启还有10秒",
+    "countdown": 10
+  },
+  "小门开启还有15秒": {
+    "translation": "小门开启还有15秒",
+    "countdown": 15
+  },
+  "开启还有60秒": {
+    "translation": "开启还有60秒",
+    "countdown": 60
+  },
+  "防爆门还有5秒": {
+    "translation": "防爆门还有5秒",
+    "countdown": 5
+  },
+  "切割机启动还有40秒": {
+    "translation": "切割机启动还有40秒",
+    "countdown": 40
+  },
+  "还有25秒切开挡板": {
+    "translation": "还有25秒切开挡板",
+    "countdown": 25
+  },
+  "出口炸开还有50秒": {
+    "translation": "出口炸开还有50秒",
+    "countdown": 50
+  },
+  "带电墙炸开还有55秒": {
+    "translation": "带电墙炸开还有55秒",
+    "countdown": 55
+  },
+  "按钮旁的门开启还有5秒": {
+    "translation": "按钮旁的门开启还有5秒",
+    "countdown": 5
+  },
+  "第三段隧道双门开启还有20秒": {
+    "translation": "第三段隧道双门开启还有20秒",
+    "countdown": 20
+  },
+  "第四段隧道左门还有20秒": {
+    "translation": "第四段隧道左门还有20秒",
+    "countdown": 20
+  },
+  "双门开启还有30秒": {
+    "translation": "双门开启还有30秒",
+    "countdown": 30
+  },
+  "蒸汽区入口开启还有10秒": {
+    "translation": "蒸汽区入口开启还有10秒",
+    "countdown": 10
+  },
+  "蒸汽伤害关闭还有10秒": {
+    "translation": "蒸汽伤害关闭还有10秒",
+    "countdown": 10
+  },
+  "蒸汽区侧路开启还有15秒": {
+    "translation": "蒸汽区侧路开启还有15秒",
+    "countdown": 15
+  },
+  "Boss 区入口开启还有30秒": {
+    "translation": "Boss 区入口开启还有30秒",
+    "countdown": 30
+  },
+  "Boss 通道双门开启还有30秒": {
+    "translation": "Boss 通道双门开启还有30秒",
+    "countdown": 30
+  },
+  "Boss 区出口开启还有20秒": {
+    "translation": "Boss 区出口开启还有20秒",
+    "countdown": 20
+  },
+  "红门还有30秒打开": {
+    "translation": "红门还有30秒打开",
+    "countdown": 30
+  },
+  "单门门开还有60秒": {
+    "translation": "单门门开还有60秒",
+    "countdown": 60
+  },
+  "红门开还有30秒": {
+    "translation": "红门开还有30秒",
+    "countdown": 30
+  },
+  "入口开启还有20秒": {
+    "translation": "入口开启还有20秒",
+    "countdown": 20
+  },
+  "第一道门开启还有50秒": {
+    "translation": "第一道门开启还有50秒",
+    "countdown": 50
+  },
+  "第二道门开启还有15秒": {
+    "translation": "第二道门开启还有15秒",
+    "countdown": 15
+  },
+  "第一道木板炸开还有35秒": {
+    "translation": "第一道木板炸开还有35秒",
+    "countdown": 35
+  },
+  "第二道木板炸开还有25秒": {
+    "translation": "第二道木板炸开还有25秒",
+    "countdown": 25
+  },
+  "列车启动还有90秒": {
+    "translation": "列车启动还有90秒",
+    "countdown": 90
+  },
+  "撤离列车发车还有11秒": {
+    "translation": "撤离列车发车还有11秒",
+    "countdown": 11
   }
 }
