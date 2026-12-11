@@ -26,7 +26,6 @@
   "<<< Those cases blocked our way >>>": {
     "translation": "那些箱子挡住我们路了.."
   },
-  // [PR#]door09 完全打开后第 6 秒提示, 第 20 秒破坏 [PR#]blockroadcase.
   "<<< defend zombies, the cases will break soon >>>": {
     "translation": "路障箱子破碎还有14秒",
     "countdown": 14
