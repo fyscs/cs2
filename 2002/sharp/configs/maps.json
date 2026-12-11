@@ -278,6 +278,15 @@
     "requiredOnline": -1,
     "requiredPlayers": 10
   },
+  "ttt_cs2_roy_the_ship": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 10,
+    "nomination": false,
+    "price": 300,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "ttt_cs2_safehouse_b1": {
     "admin": false,
     "certainTimes": [-1],
