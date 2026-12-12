@@ -5125,9 +5125,9 @@
     "certainTimes": [-1],
     "cooldown": 100,
     "nomination": true,
-    "price": 400,
+    "price": 300,
     "requiredOnline": -1,
-    "requiredPlayers": 40
+    "requiredPlayers": 25
   },
   "ze_serpentis_temple": {
     "admin": false,
