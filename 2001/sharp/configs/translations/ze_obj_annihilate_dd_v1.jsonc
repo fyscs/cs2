@@ -133,8 +133,8 @@
     "countdown": 30
   },
   "40s后门开": {
-    "translation": "40s后门开",
-    "blocked": true
+    "translation": "第二道门40秒后破",
+    "countdown": 40
   },
   "距离门开还有35s": {
     "translation": "距离门开还有35s",
@@ -330,8 +330,8 @@
     "translation": "侧路墙15秒后破",
     "countdown": 15
   },
-  "第一道门20秒后开": {
-    "translation": "第一道门20秒后开",
+  "僵尸侧门20秒后开": {
+    "translation": "僵尸侧门20秒后开",
     "countdown": 20
   },
   "井盖15秒后移除": {
