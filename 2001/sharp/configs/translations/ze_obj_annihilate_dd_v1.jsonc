@@ -258,10 +258,6 @@
     "translation": "僵尸侧路25秒后开门",
     "countdown": 25
   },
-  "围栏20秒后破": {
-    "translation": "围栏20秒后破",
-    "countdown": 20
-  },
   "食堂双门20秒后破": {
     "translation": "食堂双门20秒后破",
     "countdown": 20
