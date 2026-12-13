@@ -121,7 +121,7 @@
     "countdown": 30
   },
   "30s后墙体破碎": {
-    "translation": "第二面墙30秒后破",
+    "translation": "炸弹30秒后爆炸",
     "countdown": 30
   },
   "坚守30s直到门开": {
@@ -326,8 +326,8 @@
     "translation": "僵尸侧路17秒后打开",
     "countdown": 17
   },
-  "第一面墙15秒后破": {
-    "translation": "第一面墙15秒后破",
+  "侧路墙15秒后破": {
+    "translation": "侧路墙15秒后破",
     "countdown": 15
   },
   "第一道门20秒后开": {
