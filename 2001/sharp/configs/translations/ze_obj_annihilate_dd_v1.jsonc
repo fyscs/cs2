@@ -294,6 +294,10 @@
     "translation": "火场围栏14秒后移除",
     "countdown": 14
   },
+  "水位将在18秒后停止上升": {
+    "translation": "水位将在18秒后停止上升",
+    "countdown": 18
+  },
   "僵尸侧路将在13秒后打开": {
     "translation": "僵尸侧路将在13秒后打开",
     "countdown": 13
