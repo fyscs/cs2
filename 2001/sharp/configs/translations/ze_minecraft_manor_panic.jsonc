@@ -11,61 +11,79 @@
 
 
 {
+  "A zombie picked up the TNT!": {
+    "translation": "有僵尸捡起了炸药!"
+  },
   ">> Map made by Lastims <<": {
-    "translation": " 地图由 Lastims 制作 翻译@白姬"
+    "translation": "地图由Lastims制作,翻译:白姬"
   },
   ">> Huge thanks to HHZB!!! <<": {
-    "translation": " 非常感谢 HHZB"
+    "translation": "非常感谢HHZB!!!"
   },
-  "Defend for 150s!": {
-    "translation": " 坚守150秒"
+  ">>万分感谢恩师小三Berserker对人物模型制作的教学!!! <<": {
+    "translation": "万分感谢恩师小三Berserker"
+  },
+  ">> Map Version:2026/10/19 <<": {
+    "translation": "地图版本:2026年10月19日"
+  },
+  "Defend for 110s!": {
+    "translation": "坚守110秒!"
   },
   "Zombie teleport activated in 25s!": {
-    "translation": " 僵尸传送将在25秒后激活"
+    "translation": "25秒后开启僵尸传送!",
+    "countdown": 25
   },
-  "Defend for 90s!": {
-    "translation": " 坚守90秒"
-  },
-  "The ship will leave in 60s!": {
-    "translation": " 飞船将在60秒后离开"
+  "The ship will leave in 50s!": {
+    "translation": "飞船将在50秒后离开!",
+    "countdown": 50
   },
   "Elevator to 2nd floor available now!": {
-    "translation": " 前往二楼的电梯现已可用"
+    "translation": "前往二楼的电梯现已可用!"
   },
   "Elevator to 3rd floor available now!": {
-    "translation": " 前往三楼的电梯现已可用"
+    "translation": "前往三楼的电梯现已可用!"
   },
   "Zombie push is disabled!": {
-    "translation": " 僵尸推送功能已禁用"
+    "translation": "僵尸推力已关闭!"
+  },
+  "Defend for 5s!": {
+    "translation": "再守5秒!",
+    "countdown": 5
   },
   "Someone picked up the bookshelf!": {
-    "translation": " 有人搬起了书架"
+    "translation": "有人搬起了书架"
   },
   "Someone picked up the table!": {
-    "translation": " 有人搬起了桌子"
+    "translation": "有人搬起了桌子"
   },
   "Someone picked up the oak log!": {
-    "translation": " 有人搬起了橡木原木"
+    "translation": "有人搬起了橡木原木"
   },
   "Someone picked up the barrels!": {
-    "translation": " 有人搬起了木桶"
+    "translation": "有人搬起了木桶"
   },
   "Someone picked up the toilet!": {
-    "translation": " 有人搬起了马桶"
+    "translation": "有人搬起了马桶"
   },
   "Someone picked up the bed!": {
-    "translation": " 有人搬起了床"
+    "translation": "有人搬起了床"
   },
   "Someone picked up the stairs!": {
-    "translation": " 有人搬起了楼梯"
+    "translation": "有人搬起了台阶"
   },
   "Someone picked up the netherite!": {
-    "translation": " 有人搬起了下界合金"
+    "translation": "有人搬起了下界合金块"
   },
   "Someone picked up the jukebox!": {
-    "translation": " 有人搬起了唱片机"
+    "translation": "有人搬起了唱片机"
   },
   "Zombie detected!": {
-    "translation": " 检测到僵尸"
+    "translation": "检测到僵尸!"
+  },
+  "Someone picked up the nether portal!": {
+    "translation": "有人搬起了下界传送门"
+  },
+  "Someone picked up the Cake!": {
+    "translation": "有人拿到了蛋糕"
   }
 }
