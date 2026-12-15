@@ -944,6 +944,15 @@
     "requiredOnline": -1,
     "requiredPlayers": 30
   },
+  "ze_christmas_town": {
+    "admin": true,
+    "certainTimes": [-1],
+    "cooldown": 80,
+    "nomination": true,
+    "price": 450,
+    "requiredOnline": -1,
+    "requiredPlayers": -1
+  },
   "ze_chronicle_a": {
     "admin": false,
     "certainTimes": [-1],
