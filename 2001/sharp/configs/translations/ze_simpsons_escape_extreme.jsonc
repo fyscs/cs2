@@ -1,0 +1,256 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "*** Otto has a plan to defeat homer ***": {
+    "translation": "***奥托有一个击败霍默的计划***"
+  },
+  "*** Defend the bus from zombies for 30 seconds ***": {
+    "translation": "***保护公交车抵御僵尸30秒***"
+  },
+  "*** ZOMBIES REACHED THE BUS ***": {
+    "translation": "***僵尸到达公交车***"
+  },
+  "*** The Sludge of Springfield ***": {
+    "translation": "***斯普林菲尔德的污泥***"
+  },
+  "*** The Simpson Shield Special ***": {
+    "translation": "***辛普森护盾特别版***"
+  },
+  "*** The Duff Stupor ***": {
+    "translation": "***达夫昏迷***"
+  },
+  "*** Homer has been defeated...... ***": {
+    "translation": "***霍默已被击败......***"
+  },
+  "*** Teleport out in 5 seconds ***": {
+    "translation": "***5秒后传送出去***"
+  },
+  "*** DONUT O' DOOM ***": {
+    "translation": "***末日甜甜圈***"
+  },
+  "*** MAGGIE RESCUED ***": {
+    "translation": "***玛吉获救***"
+  },
+  "*** RESCUE MAGGIE OR WE DIE ***": {
+    "translation": "***救出玛吉,否则我们死定了***"
+  },
+  "**Final Door Unlocks In 30 Seconds**": {
+    "translation": "**最终之门将在30秒后解锁**"
+  },
+  "**Final Door Unlocks In 15 Seconds**": {
+    "translation": "**最终之门将在15秒后解锁**"
+  },
+  "**Final Door Unlocks In 5 Seconds**": {
+    "translation": "**最终之门将在5秒后解锁**"
+  },
+  "***Door Opens in 20 Seconds***": {
+    "translation": "***20秒后门开启***"
+  },
+  "**Elevator Leaves In 10 Seconds**": {
+    "translation": "**电梯10秒后离开**"
+  },
+  "**Kwik-E-Mart Backdoor Opens In 5 Seconds**": {
+    "translation": "**Kwik-E-Mart后门5秒后开启**"
+  },
+  "**Kwik-E-Mart Backdoor Opens In 15 Seconds**": {
+    "translation": "**Kwik-E-Mart后门15秒后开启**"
+  },
+  "**Kwik-E-Mart Backdoor Opens In 30 Seconds**": {
+    "translation": "**Kwik-E-Mart后门30秒后开启**"
+  },
+  "**Kwik-E-Mart Opens In 10 Seconds**": {
+    "translation": "**Kwik-E-Mart在10秒后开放**"
+  },
+  "**Door One Opens In 30 Seconds**": {
+    "translation": "**门一在30秒后开启**"
+  },
+  "**Door One Opens In 15 Seconds**": {
+    "translation": "**门一在15秒后开启**"
+  },
+  "**Door One Opens In 5 Seconds**": {
+    "translation": "**门一在5秒后开启**"
+  },
+  "***ze_simpsons_escape_extreme***": {
+    "translation": "***ze_simpsons_escape_extreme***"
+  },
+  "***STRIPPER 3 LOADED***": {
+    "translation": "***脱衣舞娘3 已加载***"
+  },
+  "**Now Playing: Pendulum - Crush (Scuffed Homer ver.)": {
+    "translation": "**正在播放:Pendulum - Crush(败家霍默版)**"
+  },
+  "**Now Playing: Simpons Main Theme**": {
+    "translation": "**正在播放:辛普森主题曲**"
+  },
+  "*** Original map by prosom ***": {
+    "translation": "***原地图由prosom制作***"
+  },
+  "*** Edit by ransmi and HOBGOBLIN ***": {
+    "translation": "***编辑:ransmi和HOBGOBLIN***"
+  },
+  "*** Additional help from harraga and seven ***": {
+    "translation": "***额外帮助:harraga和seven***"
+  },
+  "*** Stage 100% Entirely by HOBGOBLIN ***": {
+    "translation": "***关卡100%完全由HOBGOBLIN制作***"
+  },
+  "*** UFO Will Leave in 30 seconds ***": {
+    "translation": "***UFO将在30秒后离开***"
+  },
+  "***Homer is defeated... ***": {
+    "translation": "***霍默已被击败...***"
+  },
+  "*** Homer is Coming ***": {
+    "translation": "***霍默来了***"
+  },
+  "*** 45 Seconds to Kill Homer ***": {
+    "translation": "***还有45秒击杀霍默***"
+  },
+  "*** UFO Will Leave in 8 Seconds ***": {
+    "translation": "***UFO将在8秒后离开***"
+  },
+  "*** Diablo Homer has left..... for now ***": {
+    "translation": "***恶魔霍默暂时离开.....***"
+  },
+  "***Stay alive for 10 seconds ***": {
+    "translation": "***保持活着10秒***"
+  },
+  "*** WARNING Stage Contains Flashing Lights***": {
+    "translation": "***警告:关卡包含闪光灯***"
+  },
+  "*** UFO will teleport us in 30 seconds ***": {
+    "translation": "***UFO将在30秒后传送我们***"
+  },
+  "*** Teleporter is now enabled ***": {
+    "translation": "***传送器已启用***"
+  },
+  "*** Zombies Teleport in 5 Seconds ***": {
+    "translation": "***僵尸将在5秒后传送***"
+  },
+  "*** MAGGIE HAS DIED XD ***": {
+    "translation": "***玛吉已经死了XD***"
+  },
+  "***The Bart Burst ***": {
+    "translation": "***巴特爆发***"
+  },
+  "*** We are in Homer's Lair ***": {
+    "translation": "***我们在霍默的巢穴***"
+  },
+  "*** We need to lure him out ***": {
+    "translation": "***我们需要引他出来***"
+  },
+  "*** He has 3 special brews hidden among these boxes ***": {
+    "translation": "***他在这些箱子里藏了3种特殊饮料***"
+  },
+  "*** Find them and collect them ***": {
+    "translation": "***找到它们并收集***"
+  },
+  "*** The doors will open in 25 seconds ***": {
+    "translation": "***门将在25秒后开启***"
+  },
+  "*** Homer's chamber will open in 25 seconds ***": {
+    "translation": "***霍默的房间将在25秒后开启***"
+  },
+  "*** Get in and keep zombies out for 10 seconds ***": {
+    "translation": "*** 进入并在10秒内阻止僵尸 ***"
+  },
+  "*** Zombies arrive in 8 seconds ***": {
+    "translation": "*** 僵尸在8秒后到达 ***"
+  },
+  "*** 30 seconds to reach the front of the house ***": {
+    "translation": "*** 30秒内到达房子前面 ***"
+  },
+  "*** Extreme 1 Selected ***": {
+    "translation": "*** 极限模式1已选择 ***"
+  },
+  "*** Extreme 2 Selected ***": {
+    "translation": "*** 极限模式2已选择 ***"
+  },
+  "*** Race Mode Selected ***": {
+    "translation": "*** 竞速模式已选择 ***"
+  },
+  "*** You are the masters of simpsons escape ***": {
+    "translation": "*** 你们是辛普森逃脱的高手 ***"
+  },
+  "*** UFO Will Teleport us in 15 seconds ***": {
+    "translation": "*** UFO将在15秒后传送我们 ***"
+  },
+  "*** Teleport Open ***": {
+    "translation": "*** 传送开启 ***"
+  },
+  "*** We're back but something seems off ***": {
+    "translation": "*** 我们回来了,但感觉有点不对 ***"
+  },
+  "*** Defend this area until something happens ***": {
+    "translation": "*** 防御此区域直到发生某些事情 ***"
+  },
+  "*** Homer isn't here but we can't turn around now. ***": {
+    "translation": "*** 荷马不在这里,但我们现在不能回头. ***"
+  },
+  "*** Homer's Chamber opens in 15 seconds ***": {
+    "translation": "*** 荷马的房间将在15秒后开启 ***"
+  },
+  "*** No way dudes, you like totally found me ***": {
+    "translation": "*** 不可能吧,伙计们,你们完全找到了我 ***"
+  },
+  "*** If you wanna get out of here the only way is the sewers ***": {
+    "translation": "*** 如果你想离开这里,唯一的办法就是下水道 ***"
+  },
+  "*** I'll have the lid open in 15 seconds ***": {
+    "translation": "*** 我将在15秒后打开盖子 ***"
+  },
+  "*** IT'S A DEAD END ***": {
+    "translation": "*** 这是死路 ***"
+  },
+  "*** Maybe that raft can be freed ***": {
+    "translation": "*** 也许那个木筏可以被释放 ***"
+  },
+  "*** One side will be cleared in 25 seconds ***": {
+    "translation": "*** 一边区域将在25秒后清理 ***"
+  },
+  "*** The Raft will move again in 10 seconds ***": {
+    "translation": "*** 木筏将在10秒后再次移动 ***"
+  },
+  "*** We can take the ladder in 15 seconds ***": {
+    "translation": "*** 我们可以在15秒后使用梯子 ***"
+  },
+  "*** Garage door opens in 10 seconds ***": {
+    "translation": "*** 车库门将在10秒后开启 ***"
+  },
+  "*** Doors will open eventually ***": {
+    "translation": "*** 门最终会打开 ***"
+  },
+  "*** Small lab door opens in 15 seconds ***": {
+    "translation": "*** 小实验室门将在15秒后开启 ***"
+  },
+  "*** Homer is attacking the East Tower ***": {
+    "translation": "*** 荷马正在攻击东塔 ***"
+  },
+  "*** Homer is attacking the West Tower ***": {
+    "translation": "*** 荷马正在攻击西塔 ***"
+  },
+  "*** STAGE COMPLETED ***": {
+    "translation": "*** 关卡完成 ***"
+  },
+  "*** RTV Stage Selected ***": {
+    "translation": "*** RTV关卡已选择 ***"
+  },
+  "*** Ship leaves in 7 seconds ***": {
+    "translation": "*** 船将在7秒后离开 ***"
+  },
+  "**Holy crap marge I'm in final fantasy ***": {
+    "translation": "*** 天哪,玛姬,我进入最终幻想了 ***"
+  },
+  "*** The raft has been freed ***": {
+    "translation": "*** 木筏已被释放 ***"
+  }
+}
