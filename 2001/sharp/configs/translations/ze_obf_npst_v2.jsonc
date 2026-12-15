@@ -175,5 +175,257 @@
   },
   "Sniper downn.": {
     "translation": "<< 狙击手已清除 <<"
+  },
+  "第一大门还有30秒": {
+    "translation": "第一大门还有30秒",
+    "countdown": 30
+  },
+  "实验室区域的门50秒后打开": {
+    "translation": "实验室区域的门50秒后打开",
+    "countdown": 50
+  },
+  "双门还有10秒打开": {
+    "translation": "双门还有10秒打开",
+    "countdown": 10
+  },
+  "通道还有10秒炸开": {
+    "translation": "通道还有10秒炸开",
+    "countdown": 10
+  },
+  "双门还有40秒打开": {
+    "translation": "双门还有40秒打开",
+    "countdown": 40
+  },
+  "蓝门还有22秒碎裂": {
+    "translation": "蓝门还有22秒碎裂",
+    "countdown": 22
+  },
+  "电梯门还有25秒打开": {
+    "translation": "电梯门还有25秒打开",
+    "countdown": 25
+  },
+  "电梯门还有8秒关闭": {
+    "translation": "电梯门还有8秒关闭",
+    "countdown": 8
+  },
+  "面板玻璃还有25秒碎裂": {
+    "translation": "面板玻璃还有25秒碎裂",
+    "countdown": 25
+  },
+  "还有25秒断电": {
+    "translation": "还有25秒断电",
+    "countdown": 25
+  },
+  "小门还有15秒": {
+    "translation": "小门还有15秒",
+    "countdown": 15
+  },
+  "天花板还有30秒炸开": {
+    "translation": "天花板还有30秒炸开",
+    "countdown": 30
+  },
+  "门还有49秒打开": {
+    "translation": "门还有49秒打开",
+    "countdown": 49
+  },
+  "前门还有15秒打开": {
+    "translation": "前门还有15秒打开",
+    "countdown": 15
+  },
+  "下道门还有25秒打开": {
+    "translation": "下道门还有25秒打开",
+    "countdown": 25
+  },
+  "门还有36秒打开": {
+    "translation": "门还有36秒打开",
+    "countdown": 36
+  },
+  "通道还有4秒开启": {
+    "translation": "通道还有4秒开启",
+    "countdown": 4
+  },
+  "通道还有10秒关闭": {
+    "translation": "通道还有10秒关闭",
+    "countdown": 10
+  },
+  "僵尸还有42秒传送": {
+    "translation": "僵尸还有42秒传送",
+    "countdown": 42
+  },
+  "门还有28秒打开": {
+    "translation": "门还有28秒打开",
+    "countdown": 28
+  },
+  "红门还有15秒打开": {
+    "translation": "红门还有15秒打开",
+    "countdown": 15
+  },
+  "门还有16秒打开": {
+    "translation": "门还有16秒打开",
+    "countdown": 16
+  },
+  "下道门还有9秒打开": {
+    "translation": "下道门还有9秒打开",
+    "countdown": 9
+  },
+  "卷帘门还有55秒打开": {
+    "translation": "卷帘门还有55秒打开",
+    "countdown": 55
+  },
+  "还有10秒关闭": {
+    "translation": "还有10秒关闭",
+    "countdown": 10
+  },
+  "电梯通道还有31秒开启": {
+    "translation": "电梯通道还有31秒开启",
+    "countdown": 31
+  },
+  "电梯还有40秒启动": {
+    "translation": "电梯还有40秒启动",
+    "countdown": 40
+  },
+  "下水道还有25秒打开": {
+    "translation": "下水道还有25秒打开",
+    "countdown": 25
+  },
+  "火焰还有29秒消失": {
+    "translation": "火焰还有29秒消失",
+    "countdown": 29
+  },
+  "电梯门还有57秒打开": {
+    "translation": "电梯门还有57秒打开",
+    "countdown": 57
+  },
+  "障碍物清除还有40秒": {
+    "translation": "障碍物清除还有40秒",
+    "countdown": 40
+  },
+  "双门还有8秒打开": {
+    "translation": "双门还有8秒打开",
+    "countdown": 8
+  },
+  "大电梯还有90秒开门": {
+    "translation": "大电梯还有90秒开门",
+    "countdown": 90
+  },
+  "大电梯还有15秒关门": {
+    "translation": "大电梯还有15秒关门",
+    "countdown": 15
+  },
+  "出口还有8秒打开": {
+    "translation": "出口还有8秒打开",
+    "countdown": 8
+  },
+  "蒸汽还有18秒关闭": {
+    "translation": "蒸汽还有18秒关闭",
+    "countdown": 18
+  },
+  "还有25秒": {
+    "translation": "还有25秒",
+    "countdown": 25
+  },
+  "通道侧路还有10秒": {
+    "translation": "通道侧路还有10秒",
+    "countdown": 10
+  },
+  "下道门还有5秒打开": {
+    "translation": "下道门还有5秒打开",
+    "countdown": 5
+  },
+  "大型门还有50秒打开": {
+    "translation": "大型门还有50秒打开",
+    "countdown": 50
+  },
+  "下道门还有21秒打开": {
+    "translation": "下道门还有21秒打开",
+    "countdown": 21
+  },
+  "铁网还有20秒碎": {
+    "translation": "铁网还有20秒碎",
+    "countdown": 20
+  },
+  "出口还有13秒开": {
+    "translation": "出口还有13秒开",
+    "countdown": 13
+  },
+  "下道门还有13秒打开": {
+    "translation": "下道门还有13秒打开",
+    "countdown": 13
+  },
+  "通道还有30秒开启": {
+    "translation": "通道还有30秒开启",
+    "countdown": 30
+  },
+  "返回大门还有26秒打开": {
+    "translation": "返回大门还有26秒打开",
+    "countdown": 26
+  },
+  "还有13秒关闭": {
+    "translation": "还有13秒关闭",
+    "countdown": 13
+  },
+  "双门还有10秒关闭": {
+    "translation": "双门还有10秒关闭",
+    "countdown": 10
+  },
+  "大门还有26秒打开": {
+    "translation": "大门还有26秒打开",
+    "countdown": 26
+  },
+  "下道门还有12秒打开": {
+    "translation": "下道门还有12秒打开",
+    "countdown": 12
+  },
+  "大门还有35秒打开": {
+    "translation": "大门还有35秒打开",
+    "countdown": 35
+  },
+  "第二道门还有40秒打开": {
+    "translation": "第二道门还有40秒打开",
+    "countdown": 40
+  },
+  "墙体还有20秒炸开": {
+    "translation": "墙体还有20秒炸开",
+    "countdown": 20
+  },
+  "下道门还有35秒打开": {
+    "translation": "下道门还有35秒打开",
+    "countdown": 35
+  },
+  "下道门还有15秒打开": {
+    "translation": "下道门还有15秒打开",
+    "countdown": 15
+  },
+  "通道还有10秒开启": {
+    "translation": "通道还有10秒开启",
+    "countdown": 10
+  },
+  "障碍还有20秒碎裂": {
+    "translation": "障碍还有20秒碎裂",
+    "countdown": 20
+  },
+  "大门还有25秒打开": {
+    "translation": "大门还有25秒打开",
+    "countdown": 25
+  },
+  "下道门还有33秒打开": {
+    "translation": "下道门还有33秒打开",
+    "countdown": 33
+  },
+  "火车隧道还有50秒开": {
+    "translation": "火车隧道还有50秒开",
+    "countdown": 50
+  },
+  "安全区门还有12秒打开": {
+    "translation": "安全区门还有12秒打开",
+    "countdown": 12
+  },
+  "还有37秒": {
+    "translation": "还有37秒",
+    "countdown": 37
+  },
+  "男厕门还有27秒被锯开": {
+    "translation": "男厕门还有27秒被锯开",
+    "countdown": 27
   }
 }
