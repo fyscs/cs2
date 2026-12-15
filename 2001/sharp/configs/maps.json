@@ -4664,7 +4664,7 @@
   "ze_pukey_bar": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 100,
+    "cooldown": 30,
     "nomination": true,
     "price": 350,
     "requiredOnline": -1,
