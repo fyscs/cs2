@@ -1026,7 +1026,7 @@
     "requiredPlayers": -1
   },
   "surf_neck_hurts": {
-    "admin": false,
+    "admin": true,
     "certainTimes": [-1],
     "cooldown": 50,
     "nomination": false,
