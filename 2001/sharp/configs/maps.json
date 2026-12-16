@@ -4337,15 +4337,6 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
-  "ze_paper_escaper_p": {
-    "admin": false,
-    "certainTimes": [-1],
-    "cooldown": 30,
-    "nomination": true,
-    "price": 400,
-    "requiredOnline": -1,
-    "requiredPlayers": 30
-  },
   "ze_paradise_t": {
     "admin": false,
     "certainTimes": [-1],
