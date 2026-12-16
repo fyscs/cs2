@@ -11,7 +11,8 @@
 
 {
   "<< 僵尸传送将在55秒后开启>>": {
-    "translation": "<< 僵尸传送将在55秒后开启>>"
+    "translation": "僵尸传送将在55秒后开启",
+    "countdown": 55
   },
   "<<  20  >>": {
     "translation": "还有20秒",
@@ -26,14 +27,16 @@
     "countdown": 10
   },
   "红色双门将在10秒后开启": {
-    "translation": "红色双门将在10秒后开启"
+    "translation": "红色双门将在10秒后开启",
+    "countdown": 10
   },
   "<<  5  >>": {
     "translation": "还有5秒",
     "countdown": 5
   },
   "电源将在20秒后关闭": {
-    "translation": "电源将在20秒后关闭"
+    "translation": "电源将在20秒后关闭",
+    "countdown": 20
   },
   "<<  10 >>": {
     "translation": "还有10秒",
@@ -139,7 +142,8 @@
     "countdown": 20
   },
   "一层Zmdoor<<  15  >>": {
-    "translation": "一层Zmdoor<<  15  >>"
+    "translation": "一层僵尸侧路还有15秒",
+    "countdown": 15
   },
   "<< 15 >>": {
     "translation": "还有15秒",
