@@ -29,16 +29,16 @@
     "translation": "丧尸危机的源头..."
   },
   "Humans must reach the Core of the facility and destroy the lab": {
-    "translation": "必须抵达设施的核心位置,炸毁实验室"
+    "translation": "抵达设施核心,炸毁实验室"
   },
   "You'll have to go to the Maintenance Area to turn off the power first however.": {
     "translation": "我们首先要去储藏区把电闸拉了"
   },
   "And Optionally take a quick break at the armory to catch supplies before going into the labs.": {
-    "translation": "在进入实验室之前可以到军械库稍做休息,同时也可以补充装备.."
+    "translation": "进实验室前可到军械库休整补给"
   },
   "Make sure to not stay behind. The Void will consume those who remain alone.": {
-    "translation": "保持移动不要掉队!尸潮会吞噬掉那些离队的人"
+    "translation": "别掉队!落单会被尸潮吞噬"
   },
   "Best of luck.": {
     "translation": "祝你们好运"
@@ -96,7 +96,7 @@
     "translation": "不要碰下面的有毒液体..."
   },
   "Well. It seems safe here. Take a time to rest before..": {
-    "translation": "看起来是安全屋,可以在那里休整一下.."
+    "translation": "这里像是安全屋,先休整一下"
   },
   "Shit": {
     "translation": "靠"
@@ -123,10 +123,10 @@
     "translation": "我们快要离开设施的储藏区域了"
   },
   "We just need to cross the cliffside and reach the elevator to go to the labs below.": {
-    "translation": "我们只需穿过悬崖到电梯那就能去到下面的实验室了"
+    "translation": "沿崖边走,坐电梯下到实验室"
   },
   "It seems that the door to the cliffside is locked however.  We're gonna have to take a detour around": {
-    "translation": "看起来边缘区域的道路被封锁了,得绕路了!"
+    "translation": "通往悬崖的门锁了,得绕路!"
   },
   "Get Ready to defend.": {
     "translation": "准备防守"
@@ -147,7 +147,7 @@
     "translation": "下面有僵尸"
   },
   "Hold the Cliffside until we can get the door fixed.": {
-    "translation": "守住边缘区域!正在想办法打开这扇门!"
+    "translation": "守住悬崖边,等我们修好门!"
   },
   "The door is open.": {
     "translation": "门开了"
@@ -202,16 +202,16 @@
     "translation": "是这里.反应堆的前置控制室"
   },
   "We must disable the security systems before we can open the door however.": {
-    "translation": "开这扇门之前我们必须要关掉安全系统!"
+    "translation": "必须先关闭安全系统才能开门!"
   },
   "Here they come!": {
     "translation": "僵尸来了"
   },
   "Resist until the Security System is shut off!": {
-    "translation": "守住这里!安全系统下线还需要一点时间"
+    "translation": "守住这里,直到安全系统关闭!"
   },
   "The Security system is down! Open the door and run to the reactor!": {
-    "translation": "安全系统已下线!开门并尽快前往反应堆!"
+    "translation": "安全系统已关闭!开门直奔反应堆!"
   },
   "This is the entrance to the Core!": {
     "translation": "守住反应堆入口!"
@@ -279,7 +279,7 @@
     "translation": "哦草"
   },
   "A Battery should be enough to get the thing running again.": {
-    "translation": "需要块动力电池,这样应该能重新启动"
+    "translation": "一块动力电池应该就能重启"
   },
   "Try to look around for one.": {
     "translation": "想办法找一块"
@@ -298,7 +298,7 @@
     "blocked": true
   },
   "The doors are unlocked! Activate the eyescanner and keep moving forward!": {
-    "translation": "门已解除锁定,完成扫描并继续前进!"
+    "translation": "门已解锁,完成眼部扫描后前进!"
   },
   "We are almost on the other side.": {
     "translation": "我们就快到那里了"
@@ -465,8 +465,8 @@
   "最后一道防守门正在开启 快撤": {
     "translation": "最后一道防守门正在开启 快撤"
   },
-  "撤离大门还有15秒开启": {
-    "translation": "撤离大门还有15秒开启",
+  "胜利演出还有15秒开始": {
+    "translation": "胜利演出还有15秒开始",
     "countdown": 15
   },
   "僵尸侧门还有25秒开启": {
