@@ -5010,7 +5010,7 @@
     "nomination": true,
     "price": 450,
     "requiredOnline": -1,
-    "requiredPlayers": -1
+    "requiredPlayers": 35
   },
   "ze_s_a_m": {
     "admin": false,
