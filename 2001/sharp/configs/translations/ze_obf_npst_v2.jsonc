@@ -302,7 +302,7 @@
   },
   "双门还有8秒打开": {
     "translation": "双门还有8秒打开",
-    "countdown": 8
+    "blocked": true
   },
   "大电梯还有90秒开门": {
     "translation": "大电梯还有90秒开门",
