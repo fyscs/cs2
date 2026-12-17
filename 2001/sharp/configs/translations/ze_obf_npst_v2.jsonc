@@ -266,7 +266,7 @@
   },
   "下道门还有9秒打开": {
     "translation": "下道门还有9秒打开",
-    "countdown": 9
+    "blocked": true
   },
   "卷帘门还有55秒打开": {
     "translation": "卷帘门还有55秒打开",
