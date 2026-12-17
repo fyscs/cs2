@@ -386,7 +386,7 @@
   },
   "墙体还有20秒炸开": {
     "translation": "墙体还有20秒炸开",
-    "countdown": 20
+    "blocked": true
   },
   "下道门还有35秒打开": {
     "translation": "下道门还有35秒打开",
