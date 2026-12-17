@@ -4351,7 +4351,7 @@
     "certainTimes": [-1],
     "cooldown": 80,
     "nomination": true,
-    "price": 400,
+    "price": 450,
     "requiredOnline": -1,
     "requiredPlayers": 30
   },
