@@ -4349,7 +4349,7 @@
   "ze_paper_escaper_p": {
     "admin": false,
     "certainTimes": [-1],
-    "cooldown": 60,
+    "cooldown": 80,
     "nomination": true,
     "price": 400,
     "requiredOnline": -1,
