@@ -5030,6 +5030,15 @@
     "requiredOnline": -1,
     "requiredPlayers": -1
   },
+  "ze_simpsons_escape_extreme": {
+    "admin": true,
+    "certainTimes": [-1],
+    "cooldown": 80,
+    "nomination": true,
+    "price": 450,
+    "requiredOnline": -1,
+    "requiredPlayers": 35
+  },
   "ze_s_a_m": {
     "admin": false,
     "certainTimes": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
