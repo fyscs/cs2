@@ -17,7 +17,7 @@
     "translation": "必须清理剩余的僵尸..."
   },
   "< Congratulations! You have beaten Trial mode! >": {
-    "translation": ">> 你通过了 试炼模式,恭喜! >>"
+    "translation": "恭喜通过试炼模式!"
   },
   "< Defend until the final gate opens! >": {
     "translation": "最后的门即将打开"
@@ -36,7 +36,7 @@
     "translation": "大门还有30秒打开"
   },
   "< Nades deal extra damage >": {
-    "translation": ">> 使用[手雷]造成更多伤害 >>"
+    "translation": "使用[手雷]造成更多伤害"
   },
   "< ZM Mode >": {
     "translation": "<< ZM模式 <<"
@@ -66,31 +66,32 @@
     "translation": "与[泽罗姆斯]的战斗10秒后开始"
   },
   "< Zeromus has been defeated... let's get out of Lowtown >": {
-    "translation": "[泽罗姆斯]已被击败...我们离开下城"
+    "translation": "[泽罗姆斯]已被击败,离开下城"
   },
   "< ZE_RABANASTRE_ROYAL >": {
-    "translation": ">>> 失落之都:拉巴纳斯塔 >>>"
+    "translation": "失落之都:拉巴纳斯塔"
   },
   "< Map by Tianli >": {
     "translation": "地图制作:Tianli"
   },
   "< Special thanks to Lishang and Koyomaple >": {
-    "translation": "特别感谢:Lishang,Koyomaple"
+    "translation": "特别感谢:Lishang,Koyomaple",
+    "blocked": true
   },
   "< Moogling is closed now,kupo~ >": {
     "translation": "现在处于关闭状态,Kupo~"
   },
   "<<< ADMIN HAS SET NORMAL MODE >>>": {
-    "translation": "<<< 管理员已设置普通模式 >>>"
+    "translation": "管理员已设置普通模式"
   },
   "<<< ADMIN HAS SET EXTREME MODE >>>": {
-    "translation": "<<< 管理员已设置极限模式 >>>"
+    "translation": "管理员已设置极限模式"
   },
   "<<< ADMIN HAS SET TRIAL MODE >>>": {
-    "translation": "<<< 管理员已设置试炼模式 >>>"
+    "translation": "管理员已设置试炼模式"
   },
   "<<< ADMIN HAS SET ZM MODE >>>": {
-    "translation": "<<< 管理员已设置ZM模式 >>>"
+    "translation": "管理员已设置ZM模式"
   },
   "< A player has acquired Thunder Magick >": {
     "translation": "玩家获得了 <雷电魔法>"
@@ -108,31 +109,31 @@
     "translation": "僵尸传送还有5秒开启"
   },
   "< Zeromus casted Aero >": {
-    "translation": "[泽罗姆斯]使用了 <风暴: W>"
+    "translation": "[泽罗姆斯]风暴:按W"
   },
   "< Zeromus is preparing to cast Bleed! You have 15 seconds to kill it >": {
-    "translation": "[泽罗姆斯]使用了流血,我们只剩下15秒了"
+    "translation": "[泽罗姆斯]流血!剩15秒"
   },
   "< Zeromus casted Dark Power! Go to the sunlight in the middle of the arena >": {
-    "translation": "[泽罗姆斯]使用了 <黑暗力量: 去中间>"
+    "translation": "[泽罗姆斯]黑暗:去中间"
   },
   "< Zeromus casted Fire >": {
-    "translation": "[泽罗姆斯]使用了 <火焰: 远离脚下特效>"
+    "translation": "[泽罗姆斯]火焰:远离脚下"
   },
   "< Zeromus casted Gravity >": {
-    "translation": "[泽罗姆斯]使用了 <黑洞: S>"
+    "translation": "[泽罗姆斯]黑洞:按S"
   },
   "< Zeromus casted Holy >": {
-    "translation": "[泽罗姆斯]使用了 <神圣: Ctrl>"
+    "translation": "[泽罗姆斯]神圣:按Ctrl"
   },
   "< Zeromus casted Ice >": {
-    "translation": "[泽罗姆斯]使用了 <寒冰: 减速>"
+    "translation": "[泽罗姆斯]寒冰:减速"
   },
   "< Zeromus casted Posion Rain >": {
-    "translation": "[泽罗姆斯]使用了 <毒雨: AOE>"
+    "translation": "[泽罗姆斯]毒雨:AOE"
   },
   "< Zeromus casted Shield >": {
-    "translation": "[泽罗姆斯]使用了 <吸收: 停止射击>"
+    "translation": "[泽罗姆斯]吸收:停止射击"
   },
   "< Zeromus casted Reverse >": {
     "translation": "[泽罗姆斯]使用了 <效果反转>"
@@ -141,7 +142,7 @@
     "translation": "[泽罗姆斯]使用了 <冲击波>"
   },
   "< Zeromus casted Thunder >": {
-    "translation": "[泽罗姆斯]使用了 <雷电: 远离脚下特效>"
+    "translation": "[泽罗姆斯]雷电:远离脚下"
   },
   "< A player has acquired Wind Magick >": {
     "translation": "玩家获得了 <风暴魔法>"
@@ -174,13 +175,13 @@
     "translation": "飞船还有10秒离开,快点!"
   },
   "< Congratulations! You have beaten Hard mode! >": {
-    "translation": ">> 你通过了 困难模式,恭喜! >>"
+    "translation": "恭喜通过困难模式!"
   },
   "< Wait... who is that? >": {
     "translation": "那...那是谁?"
   },
   "< Congratulations! You have beaten Extreme mode! >": {
-    "translation": ">> 你通过了 极限模式,恭喜! >>"
+    "translation": "恭喜通过极限模式!"
   },
   "< A zombie has acquired Doom Magick >": {
     "translation": "僵尸拾起了 <毁灭魔法>"
@@ -222,7 +223,7 @@
     "translation": ">> 最后的守点 <<"
   },
   "< Congratulations! You have beaten Normal mode! >": {
-    "translation": ">> 你通过了 普通模式,恭喜! >>"
+    "translation": "恭喜通过普通模式!"
   },
   "< A player has acquired Cure Magick >": {
     "translation": "玩家获得了 <治疗魔法>"
