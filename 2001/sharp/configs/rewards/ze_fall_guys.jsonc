@@ -15,9 +15,33 @@
   "1": {
     "rankPasses": 8,
     "rankDamage": 20000,
-    "rankIntern": 0.48,
-    "econPasses": 5,
-    "econDamage": 24000,
+    "rankIntern": 0.54,
+    "econPasses": 6,
+    "econDamage": 22000,
+    "econIntern": 0.42
+  },
+  "2": {
+    "rankPasses": 9,
+    "rankDamage": 20000,
+    "rankIntern": 0.5,
+    "econPasses": 6,
+    "econDamage": 22000,
+    "econIntern": 0.4
+  },
+  "3": {
+    "rankPasses": 13,
+    "rankDamage": 20000,
+    "rankIntern": 0.5,
+    "econPasses": 8,
+    "econDamage": 22000,
+    "econIntern": 0.4
+  },
+  "4": {
+    "rankPasses": 5,
+    "rankDamage": 20000,
+    "rankIntern": 0.5,
+    "econPasses": 3,
+    "econDamage": 22000,
     "econIntern": 0.3
   }
 }
