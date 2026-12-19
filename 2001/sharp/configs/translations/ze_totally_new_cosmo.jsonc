@@ -23,7 +23,7 @@
     "translation": "吉纳塔克 正在使用重力,抵抗重力"
   },
   "**Gi Nattak has healed 500 hp**": {
-    "translation": "吉纳塔克 回复了500HP"
+    "translation": "吉纳塔克 回复了五百HP"
   },
   "**Gi Nattak is using wind**": {
     "translation": "吉纳塔克 正在使用风,抵抗风"
@@ -41,13 +41,13 @@
     "translation": "吉纳塔克 正在使用沉默"
   },
   "**Gi Nattak is using Fire Nova!!! Get out of middle**": {
-    "translation": "吉纳塔克 正在使用火焰新星!!!远离中间"
+    "translation": "吉纳塔克使用火焰新星!远离中间"
   },
   "**Gi Nattak is spawning minions. Watch out for them**": {
     "translation": "吉纳塔克 正在召唤小怪,注意"
   },
   "**GI NATTAK IS USING ULTIMA. KILL HIM FASTER!!**": {
-    "translation": "吉纳塔克 正在使用终极,尽快击杀!!"
+    "translation": "吉纳塔克使用终极,尽快击杀!!"
   },
   "**This is your last hold point**": {
     "translation": "这是你们最后的防守点"
@@ -57,7 +57,8 @@
     "countdown": 25
   },
   "[Red-XIII] Congrats! You made it.. But seems like Gi Nattak ran away somehow.. We will defeat him next time..": {
-    "translation": "[赤红十三] 恭喜!你们做到了...但 吉纳塔克 似乎还是逃走了...下次我们一定会击败他..."
+    "translation": "[赤红十三] 恭喜!你们做到了...但 吉纳塔克 似乎还是逃走了...下次我们一定会击败他...",
+    "blocked": true
   },
   "**NORMAL mode was beaten. Unlocking HARD mode **": {
     "translation": "普通模式已通关,解锁困难模式"
@@ -76,7 +77,7 @@
     "translation": "大门已开,欢迎来到宇宙峡谷"
   },
   "**Zombies are coming. Defend Cosmo Bar for 25 seconds before we open the back door**": {
-    "translation": "僵尸来了,在宇宙酒吧防守25秒,我们将打开后门",
+    "translation": "守住宇宙酒吧25秒,等待开后门",
     "countdown": 25
   },
   "**FALL BACK**": {
@@ -142,13 +143,16 @@
     "countdown": 25
   },
   "[Cloud] If you succeed with that then we explode the base with Jenova.": {
-    "translation": "[克劳德] 如果你们成功了,我们就用杰诺瓦把基地炸掉."
+    "translation": "[克劳德] 如果你们成功了,我们就用杰诺瓦把基地炸掉.",
+    "blocked": true
   },
   "[Cloud] Especially if he got Gi Nattak soul.. Hard to imagine how mighty he will become..": {
-    "translation": "[克劳德] 尤其是如果他得到了 吉纳塔克 的灵魂...很难想象他会变得多强..."
+    "translation": "[克劳德] 尤其是如果他得到了 吉纳塔克 的灵魂...很难想象他会变得多强...",
+    "blocked": true
   },
   "[Cloud] Guys be careful! If Genesis is really here then it might be Jenova.. Fighting them both will not be easy..": {
-    "translation": "[克劳德] 大家小心!如果 杰内西斯 真的在这里,那他可能就是杰诺瓦...同时对付他们两个不容易..."
+    "translation": "[克劳德] 大家小心!如果 杰内西斯 真的在这里,那他可能就是杰诺瓦...同时对付他们两个不容易...",
+    "blocked": true
   },
   "**The gates will open in 15 seconds**": {
     "translation": "大门将在15秒后打开",
@@ -168,37 +172,37 @@
     "translation": "奖励在吉族洞穴等你"
   },
   "**FIND ALL THE GOLDEN CHESTS TO GET A SPECIAL ITEM THAT WILL HELP YOU ON GI NATTAK**": {
-    "translation": "找到所有金色宝箱,获得一个能帮助你对付 吉纳塔克 的特殊道具"
+    "translation": "找齐金宝箱可获克制吉纳塔克道具"
   },
   "**CHEST SIDEQUEST STARTED**": {
     "translation": "宝箱支线已开始"
   },
   "**1/9 CHESTS FOUND**": {
-    "translation": "已找到 1/9 个宝箱"
+    "translation": "已找到一个宝箱,共九个"
   },
   "**2/9 CHESTS FOUND**": {
-    "translation": "已找到 2/9 个宝箱"
+    "translation": "已找到两个宝箱,共九个"
   },
   "**3/9 CHESTS FOUND**": {
-    "translation": "已找到 3/9 个宝箱"
+    "translation": "已找到三个宝箱,共九个"
   },
   "**4/9 CHESTS FOUND**": {
-    "translation": "已找到 4/9 个宝箱"
+    "translation": "已找到四个宝箱,共九个"
   },
   "**5/9 CHESTS FOUND**": {
-    "translation": "已找到 5/9 个宝箱"
+    "translation": "已找到五个宝箱,共九个"
   },
   "**6/9 CHESTS FOUND**": {
-    "translation": "已找到 6/9 个宝箱"
+    "translation": "已找到六个宝箱,共九个"
   },
   "**7/9 CHESTS FOUND**": {
-    "translation": "已找到 7/9 个宝箱"
+    "translation": "已找到七个宝箱,共九个"
   },
   "**9/9 CHESTS FOUND**": {
-    "translation": "已找到 9/9 个宝箱"
+    "translation": "已找到九个宝箱,共九个"
   },
   "**8/9 CHESTS FOUND**": {
-    "translation": "已找到 8/9 个宝箱"
+    "translation": "已找到八个宝箱,共九个"
   },
   "** Nades do more damage. **": {
     "translation": "手雷造成更多伤害"
@@ -207,13 +211,14 @@
     "translation": "困难模式已通关,挑战极限模式!"
   },
   "** EXTREME mode is beaten. Get ready for your last challenge...**": {
-    "translation": "极限模式已通关,准备最后的挑战..."
+    "translation": "极限模式已通关,准备最后的挑战"
   },
   "**ZE_TOTALLY_NEW_COSMO**": {
-    "translation": "最终幻想7: 全新宇宙峡谷"
+    "translation": "最终幻想VII: 全新宇宙峡谷"
   },
   "**Map by Headshooter.SC & HaRyDe**": {
-    "translation": "地图作者 Headshooter.SC & HaRyDe"
+    "translation": "地图作者 Headshooter.SC & HaRyDe",
+    "blocked": true
   },
   "**Ifrit is defeated!**": {
     "translation": "伊弗利特已被击败!"
@@ -228,7 +233,8 @@
     "translation": "你们通关宇宙峡谷!!恭喜!!"
   },
   "[Cloud] Nice job! I hope that we are done with them for once and for all. The next stop is Cosmo Canyon..": {
-    "translation": "[克劳德] 干得漂亮!希望我们终于能彻底摆脱他们.下一站是宇宙峡谷..."
+    "translation": "[克劳德] 干得漂亮!希望我们终于能彻底摆脱他们.下一站是宇宙峡谷...",
+    "blocked": true
   },
   "**YOU MUST TO KILL ALL THE ZOMBIES TO WIN**": {
     "translation": "必须击杀所有僵尸才能获胜"
@@ -240,64 +246,71 @@
     "translation": "普通模式"
   },
   "[Cloud] Hmm.. Seems like the engines are broken.. We are stuck in the middle of this desert!": {
-    "translation": "[克劳德] 嗯...引擎似乎坏了...我们被困在沙漠中央了!"
+    "translation": "[克劳德] 引擎坏了,困在沙漠!"
   },
   "[Red-XIII] Do not worry. I know this place.. I was born in here..": {
-    "translation": "[赤红十三] 别担心,我知道这里...我出生在这里..."
+    "translation": "[赤红十三] 别担心,这是我故乡"
   },
   "[Cloud] Well.. That means.. That we can find some staff to make our ship working again.. Right": {
-    "translation": "[克劳德] 那就说明...我们能找到些东西让飞空艇重新运作...对吧"
+    "translation": "[克劳德] 能找零件修飞空艇吧?"
   },
   "[Red-XIII] Of course. But I need to do something first.. I will see you in the Gi Cave.": {
-    "translation": "[赤红十三] 当然,但我得先做点事...吉族洞穴见."
+    "translation": "[赤红十三] 我有事,吉族洞穴见"
   },
   "[Red-XIII] There I will give you all the stuff you need.": {
-    "translation": "[赤红十三] 我会把你们需要的东西都给你们."
+    "translation": "[赤红十三] 到那再把东西给你们"
   },
   "[Cloud] No problem. I will wait for you in there..": {
-    "translation": "[克劳德] 没问题,我会在里面等你..."
+    "translation": "[克劳德] 没问题,在里面等你."
   },
   "[Cloud] Ay.. There you are!": {
     "translation": "[克劳德] 哎...你来了!"
   },
   "[Red-XIII] Yes. They helped me a lot. Did you ask for that? This is for you..": {
-    "translation": "[赤红十三] 是的,他们帮了我很多.你要的东西在这里,给你..."
+    "translation": "[赤红十三] 是的,他们帮了我很多.你要的东西在这里,给你...",
+    "blocked": true
   },
   "[Cloud] Thanks. But one question.. What did we forget here?": {
-    "translation": "[克劳德] 谢谢.不过有个问题...我们来这里是忘了什么?"
+    "translation": "[克劳德] 谢谢.不过有个问题...我们来这里是忘了什么?",
+    "blocked": true
   },
   "[Red-XIII] This is the ancient cave of spirits.. Far ago my father was fighting with Gi Nattak..": {
-    "translation": "[赤红十三] 这里是古老的亡灵洞窟...很久以前,我父亲曾在这里与 吉纳塔克 战斗..."
+    "translation": "[赤红十三] 这里是古老的亡灵洞窟...很久以前,我父亲曾在这里与 吉纳塔克 战斗...",
+    "blocked": true
   },
   "[Red-XIII] And he sacrificed himself in order to save the Cosmo Canyon..": {
-    "translation": "[赤红十三] 为了拯救宇宙峡谷,他牺牲了自己..."
+    "translation": "[赤红十三] 我父亲为救峡谷牺牲"
   },
   "[Cloud] Oh what a pity..": {
     "translation": "[克劳德] 真遗憾..."
   },
   "[Red-XIII] Do not bring this close to your heart.. He died like a hero and I hope that you guys can defeat him..": {
-    "translation": "[赤红十三] 别太放在心上...他像英雄一样死去,我希望你们能击败 吉纳塔克..."
+    "translation": "[赤红十三] 别太放在心上...他像英雄一样死去,我希望你们能击败 吉纳塔克...",
+    "blocked": true
   },
   "[Cloud] Yea I wish you good luck. When you end with him I go repair our airship..": {
-    "translation": "[克劳德] 祝你们好运.你们解决他以后,我就去修飞空艇..."
+    "translation": "[克劳德] 祝你们好运.你们解决他以后,我就去修飞空艇...",
+    "blocked": true
   },
   "**HARD MODE**": {
     "translation": "困难模式"
   },
   "[Red-XIII] Hope he will not escape this time. I'm afraid that we could attract extra attention..": {
-    "translation": "[赤红十三] 希望他这次别再逃走了.我担心我们会引来更多麻烦..."
+    "translation": "[赤红十三] 希望他这次别再逃走了.我担心我们会引来更多麻烦...",
+    "blocked": true
   },
   "[Cloud] Just in case.. I will bring the ship to the end of the canyon and will take you away..": {
-    "translation": "[克劳德] 以防万一...我会把飞空艇开到峡谷尽头,随时带你们撤离..."
+    "translation": "[克劳德] 以防万一...我会把飞空艇开到峡谷尽头,随时带你们撤离...",
+    "blocked": true
   },
   "[Cloud] Oh sh#t. Theres a stranger right near our airship. Be careful..": {
-    "translation": "[克劳德] 该死.飞空艇旁边有个陌生人,小心..."
+    "translation": "[克劳德] 飞船旁有陌生人,小心"
   },
   "[Genesis] Due to you I found what I need.. Face your death here..": {
-    "translation": "[杰内西斯] 因为你们,我找到了我需要的东西...在这里迎接死亡吧..."
+    "translation": "[杰内西斯] 在这里迎接死亡吧!"
   },
   "[Cloud] Hurry! Get on the airship! I can not stay for long here!": {
-    "translation": "[克劳德] 快!上飞船!我不能在这里停留太久!"
+    "translation": "[克劳德] 快上飞船,不能久留!"
   },
   "**EXTREME MODE**": {
     "translation": "极限模式"
@@ -306,31 +319,38 @@
     "translation": "伊弗利特已被击败!快上飞船"
   },
   "[Red-XIII] Cloud do you know that guy?": {
-    "translation": "[赤红十三] 克劳德,你认识那个人吗?"
+    "translation": "[赤红十三] 克劳德,你认识那个人吗?",
+    "blocked": true
   },
   "[Cloud] This was 1st Class SOLDIER Genesis.. But what did he forget here?": {
-    "translation": "[克劳德] 他是神罗第一战士 杰内西斯...但他来这里做什么?"
+    "translation": "[克劳德] 他是神罗第一战士 杰内西斯...但他来这里做什么?",
+    "blocked": true
   },
   "[Red-XIII] Possibly he needs the Gi Nattak soul.. Because it contains huge amount of power.": {
-    "translation": "[赤红十三] 他可能想要 吉纳塔克 的灵魂...因为其中蕴含巨大的力量."
+    "translation": "[赤红十三] 他可能想要 吉纳塔克 的灵魂...因为其中蕴含巨大的力量.",
+    "blocked": true
   },
   "[Cloud] This is so bad.. Theres one of the Shinra bases nearby. I guess here we will find him.": {
-    "translation": "[克劳德] 太糟了...附近有一座神罗基地,我猜我们能在那里找到他."
+    "translation": "[克劳德] 太糟了...附近有一座神罗基地,我猜我们能在那里找到他.",
+    "blocked": true
   },
   "[Red-XIII] That guy could summon Bahamut.. Where did he take that powerf": {
-    "translation": "[赤红十三] 那家伙竟然能召唤巴哈姆特...他从哪得到那股力量"
+    "translation": "[赤红十三] 那家伙竟然能召唤巴哈姆特...他从哪得到那股力量",
+    "blocked": true
   },
   "[Red-XIII] Anyways we need to defeat Gi Nattak for once and for all..": {
-    "translation": "[赤红十三] 总之我们必须彻底击败 吉纳塔克..."
+    "translation": "[赤红十三] 总之得击败吉纳塔克"
   },
   "[Genesis] Huh.. Did not think that you will survive..": {
-    "translation": "[杰内西斯] 哼...没想到你们还能活下来..."
+    "translation": "[杰内西斯] 哼,居然活下来了."
   },
   "[Genesis] Anyways Gi Nattak soul is mine now and I can realize my plan.. Farewell!": {
-    "translation": "[杰内西斯] 不管怎样,吉纳塔克 的灵魂已经归我了,我的计划也能实现了...再见!"
+    "translation": "[杰内西斯] 不管怎样,吉纳塔克 的灵魂已经归我了,我的计划也能实现了...再见!",
+    "blocked": true
   },
   "[Cloud] Sh#t! He ran away.. I guess Shinra will notice Bahamut above Cosmo Canyon and we will have more destructions then..": {
-    "translation": "[克劳德] 该死!他逃走了...我猜神罗会注意到宇宙峡谷上空的巴哈姆特,到时候麻烦更大..."
+    "translation": "[克劳德] 该死!他逃走了...我猜神罗会注意到宇宙峡谷上空的巴哈姆特,到时候麻烦更大...",
+    "blocked": true
   },
   "**RAGE MODE**": {
     "translation": "狂怒模式"
@@ -339,10 +359,10 @@
     "translation": "ZM 模式"
   },
   "**2 MINUTES LEFT!**": {
-    "translation": "还剩2分钟!"
+    "translation": "还剩两分钟!"
   },
   "**1 MINUTES LEFT!**": {
-    "translation": "还剩1分钟!"
+    "translation": "还剩一分钟!"
   },
   "**30 SECONDS LEFT!**": {
     "translation": "还剩30秒!"
@@ -364,25 +384,30 @@
     "translation": "胜者将选择下一关"
   },
   "[Red-XIII] Cosmo Canyon is almost back to normal. The observatory still needs to be repaired.": {
-    "translation": "[赤红十三] 宇宙峡谷几乎恢复正常了.天文台仍需要修复."
+    "translation": "[赤红十三] 宇宙峡谷几乎恢复正常了.天文台仍需要修复.",
+    "blocked": true
   },
   "[Cloud] These guys could defeat Genesis and Jenova. I think that is one problem solved for us.": {
-    "translation": "[克劳德] 这些人击败了 杰内西斯 和杰诺瓦.我想我们解决了一个大麻烦."
+    "translation": "[克劳德] 这些人击败了 杰内西斯 和杰诺瓦.我想我们解决了一个大麻烦.",
+    "blocked": true
   },
   "[Red-XIII] I cannot find enough words to thank them for all... they did a really good job.": {
-    "translation": "[赤红十三] 我找不到足够的词来感谢他们...他们真的做得很好."
+    "translation": "[赤红十三] 我找不到足够的词来感谢他们...他们真的做得很好.",
+    "blocked": true
   },
   "[Red-XIII] I guess we can rest for a bit here and keep going then.. What do you think": {
-    "translation": "[赤红十三] 我想我们可以在这里休息一会儿再继续...你觉得呢"
+    "translation": "[赤红十三] 我想我们可以在这里休息一会儿再继续...你觉得呢",
+    "blocked": true
   },
   "[Cloud] Sounds good.. we need to keep moving. We still have to stop Sephiroth.. So we still have a lot to do.": {
-    "translation": "[克劳德] 听起来不错...我们得继续前进.我们还要阻止萨菲罗斯...还有很多事要做."
+    "translation": "[克劳德] 听起来不错...我们得继续前进.我们还要阻止萨菲罗斯...还有很多事要做.",
+    "blocked": true
   },
   "**Map has been beaten. Find a place to defend yourself on and keep the zombies away from it**": {
-    "translation": "地图已通关,找个位置防守并把僵尸挡在外面"
+    "translation": "地图已通关,找个地方守住僵尸"
   },
   "[Cloud] So lets start from the Temple of the Ancients..": {
-    "translation": "[克劳德] 那就从古代种神殿开始吧..."
+    "translation": "[克劳德] 先去古代种神殿吧."
   },
   "**GI NATTAK USES LAVA SUPERATTACK**": {
     "translation": "吉纳塔克 使用熔岩超级攻击"
@@ -431,10 +456,10 @@
     "translation": "飞空艇就在这里..."
   },
   "[Cloud] Hold on! I will take you on the airship.. And then we will go to Shinra base.": {
-    "translation": "[克劳德] 坚持住!我会带你们上飞空艇...然后我们去神罗基地."
+    "translation": "[克劳德] 撑住!坐飞船去神罗."
   },
   "[Cloud] Red-XIII will stay here and will help to reestablish the Village.": {
-    "translation": "[克劳德] 赤红十三 会留在这里,帮助重建村庄."
+    "translation": "[克劳德] 赤红十三留下重建村庄"
   },
   "**The power is lost. Defend until the emergency generators are on**": {
     "translation": "电力中断,防守直到应急发电机启动"
@@ -447,7 +472,7 @@
     "translation": "杰内西斯 已被击败,回到电梯里"
   },
   "[Cloud] Really do not think that he could lose that easy.. Anyways the base will explode soon.": {
-    "translation": "[克劳德] 真没想到他会输得这么轻松...不管怎样,基地很快就要爆炸了."
+    "translation": "[克劳德] 基地快要爆炸了!"
   },
   "[Cloud] See you on the top evacuation point.": {
     "translation": "[克劳德] 顶层撤离点见."
