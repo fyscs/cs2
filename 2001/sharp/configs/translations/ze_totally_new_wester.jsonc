@@ -11,7 +11,7 @@
 
 {
   "** Defend here so the guards will open the gates to the city ! **": {
-    "translation": "守住这里!守卫会打开通往城市的道路!"
+    "translation": "守住这里!守卫会打开城市大门!"
   },
   "** Go to the end of the road ! **": {
     "translation": "到路的尽头那去!"
@@ -50,10 +50,12 @@
     "translation": "僵尸成功逃离"
   },
   "** MAP BY SLAYERDRAGON & NOCTALI **": {
-    "translation": "地图制作:SlayerDragon,Noctali 文本翻译:Lia"
+    "translation": "地图制作:SlayerDragon,Noctali 文本翻译:Lia",
+    "blocked": true
   },
   "** Be aware of fake donations - groups and profiles ! **": {
-    "translation": "请注意识别假的捐助信息,群组以及资料"
+    "translation": "注意识别虚假捐助,群组及资料",
+    "blocked": true
   },
   "** The arena will open in 20 seconds **": {
     "translation": "竞技场还有20秒开启"
@@ -78,34 +80,34 @@
     "translation": "<< 关卡系统发生错误 <<"
   },
   "** Congratulations - You won [GODMODE - INSANE] **": {
-    "translation": "恭喜! 你通过了 >> God关卡 Insane模式>>"
+    "translation": "恭喜通过God疯人院!"
   },
   "** Congratulations - You won [EPIC - INSANE] **": {
-    "translation": "恭喜! 你通过了 >> Epic关卡 Insane模式>>"
+    "translation": "恭喜通过Epic疯人院!"
   },
   "** Congratulations - You won [EXTREME - INSANE] **": {
-    "translation": "恭喜! 你通过了 >> Extreme关卡 Insane模式>>"
+    "translation": "恭喜通过Extreme疯人院!"
   },
   "** Congratulations - You won [HARD - INSANE] **": {
-    "translation": "恭喜! 你通过了 >> Hard关卡 Insane模式 >>"
+    "translation": "恭喜通过Hard疯人院!"
   },
   "** Congratulations - You won [ZOMBIE MOD] **": {
-    "translation": "恭喜! 你通过了 >> ZM 关卡 >>"
+    "translation": "恭喜通过ZM关卡!"
   },
   "** Congratulations - You won [GODMODE] **": {
-    "translation": "恭喜! 你通过了 >> God 关卡 >>"
+    "translation": "恭喜通过God关卡!"
   },
   "** Congratulations - You won [EPIC] **": {
-    "translation": "恭喜! 你通过了 >> Epic 关卡 >>"
+    "translation": "恭喜通过Epic关卡!"
   },
   "** Congratulations - You won [EXTREME] **": {
-    "translation": "恭喜! 你通过了 >> Extreme 关卡 >>"
+    "translation": "恭喜通过Extreme关卡!"
   },
   "** Congratulations - You won [HARD] **": {
-    "translation": "恭喜! 你通过了 >> Hard 关卡 >>"
+    "translation": "恭喜通过Hard关卡!"
   },
   "** [INSANE DIFFICULTY ADDED] **": {
-    "translation": ">> Insane模组已启用 >>"
+    "translation": ">> 疯人院模式已启用 >>"
   },
   "** [ZM MODE] **": {
     "translation": ">> 关卡 ZM >>"
@@ -148,16 +150,16 @@
     "translation": "轮回王已被击败,快跑!!!"
   },
   "[WINNER] Selected [HARD MODE] for next round.": {
-    "translation": "胜利者为下回合选择了 >> Hard关卡 <<."
+    "translation": "胜利者下回合选了Hard"
   },
   "[WINNER] Selected [EXTREME MODE] for next round.": {
-    "translation": "胜利者为下回合选择了 >> Extreme关卡 <<."
+    "translation": "胜利者下回合选了Extreme"
   },
   "[WINNER] Selected [EPIC MODE] for next round.": {
-    "translation": "胜利者为下回合选择了 >> Epic关卡 <<."
+    "translation": "胜利者下回合选了Epic"
   },
   "[WINNER] Selected [GOD MODE] for next round.": {
-    "translation": "胜利者为下回合选择了 >> God关卡 <<."
+    "translation": "胜利者下回合选了God"
   },
   "** ZOMBIES RELEASED IN 2 SECS **": {
     "translation": "僵尸将在2秒后释放"
@@ -212,7 +214,7 @@
     "blocked": true
   },
   "** We have a Godmode SoloWinner ! **": {
-    "translation": "<< Solo冠军已产生!! <<"
+    "translation": "<< Solo冠军已产生! <<"
   },
   "** You have failed... **": {
     "translation": "你失败了..."
@@ -274,7 +276,7 @@
     "translation": "主门将于5秒后开启"
   },
   "** Belias is immune for fire and nades **": {
-    "translation": "<贝利亚斯> 免疫火魔法与手雷的攻击"
+    "translation": "<贝利亚斯> 免疫火魔法与手雷"
   },
   "** Bomb planted - hold 30 seconds **": {
     "translation": "炸弹已安放,等待30秒"
@@ -287,25 +289,25 @@
     "translation": "感谢各位游玩"
   },
   "[ADMIN] Added [INSANE DIFFICULTY] for next round.": {
-    "translation": "[管理员] 已启用 Insane模组."
+    "translation": "[管理员] 已启用疯人院模式"
   },
   "[ADMIN] Selected [HARD MODE] for next round.": {
-    "translation": "[管理员] 设定关卡至 Hard."
+    "translation": "[管理员] 设定关卡至Hard"
   },
   "[ADMIN] Selected [EXTREME MODE] for next round.": {
-    "translation": "[管理员] 设定关卡至 Extreme."
+    "translation": "[管理员] 设定至Extreme"
   },
   "[ADMIN] Selected [EPIC MODE] for next round.": {
-    "translation": "[管理员] 设定关卡至 Epic."
+    "translation": "[管理员] 设定关卡至Epic"
   },
   "[ADMIN] Selected [GOD MODE] for next round.": {
     "translation": "[管理员] 设定关卡至 God."
   },
   "[ADMIN] Removed [INSANE DIFFICULTY] for next round.": {
-    "translation": "[管理员] 已禁用 Insane模组."
+    "translation": "[管理员] 已禁用疯人院模式"
   },
   "[ADMIN] Has set [EVENT MODE] for this map. Restarting round in 5 seconds.": {
-    "translation": "[管理员] 已设置特殊模式,正在重启回合."
+    "translation": "[管理员] 已设特殊模式并重启"
   },
   "[ADMIN] Restarting round in 5 seconds.": {
     "translation": "[管理员] 正在重启回合."
@@ -352,7 +354,7 @@
     "translation": "守卫已被击败,离开这里!"
   },
   "** The final gate will open in 40 seconds **": {
-    "translation": "最终之门40秒后打开,在倒数第四个台阶等人"
+    "translation": "最终门40秒开,倒数第四阶等人"
   },
   "** The final gate will open in 5 seconds **": {
     "translation": "** The final gate will open in 5 seconds **",
