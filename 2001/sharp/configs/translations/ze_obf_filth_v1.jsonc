@@ -502,17 +502,9 @@
     "translation": "挡板还有5秒破开",
     "countdown": 5
   },
-  "还有15秒传送": {
-    "translation": "还有15秒传送",
-    "countdown": 15
-  },
   "侧门还有15秒打开": {
     "translation": "侧门还有15秒打开",
     "countdown": 15
-  },
-  "还有18秒传送": {
-    "translation": "还有18秒传送",
-    "countdown": 18
   },
   "大门还有20秒打开": {
     "translation": "大门还有20秒打开",
@@ -545,10 +537,6 @@
   "还有20秒传送": {
     "translation": "还有20秒传送",
     "countdown": 20
-  },
-  "水下门还有5秒打开": {
-    "translation": "水下门还有5秒打开",
-    "countdown": 5
   },
   "大门还有15秒关闭": {
     "translation": "大门还有15秒关闭",
@@ -601,10 +589,6 @@
   "电力还有60秒恢复": {
     "translation": "电力还有60秒恢复",
     "countdown": 60
-  },
-  "最后一战还有40秒开始": {
-    "translation": "最后一战还有40秒开始",
-    "countdown": 40
   },
   "列车还有50秒发车": {
     "translation": "列车还有50秒发车",
