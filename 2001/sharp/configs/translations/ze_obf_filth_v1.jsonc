@@ -590,6 +590,10 @@
     "translation": "电力还有60秒恢复",
     "countdown": 60
   },
+  "还有40秒": {
+    "translation": "还有40秒",
+    "countdown": 40
+  },
   "列车还有50秒发车": {
     "translation": "列车还有50秒发车",
     "countdown": 50
