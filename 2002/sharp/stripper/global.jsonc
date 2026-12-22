@@ -63,7 +63,39 @@
         "classname": "game_player_equip"
       },
       "delete": {
-        "weapon*": "weapon_flashbang"
+        "weapon0": "weapon_flashbang",
+        "weapon1": "weapon_flashbang",
+        "weapon2": "weapon_flashbang",
+        "weapon3": "weapon_flashbang",
+        "weapon4": "weapon_flashbang",
+        "weapon5": "weapon_flashbang",
+        "weapon6": "weapon_flashbang",
+        "weapon7": "weapon_flashbang",
+        "weapon8": "weapon_flashbang",
+        "weapon9": "weapon_flashbang",
+        "weapon10": "weapon_flashbang",
+        "weapon11": "weapon_flashbang",
+        "weapon12": "weapon_flashbang",
+        "weapon13": "weapon_flashbang",
+        "weapon14": "weapon_flashbang",
+        "weapon15": "weapon_flashbang",
+        "weapon16": "weapon_flashbang",
+        "weapon17": "weapon_flashbang",
+        "weapon18": "weapon_flashbang",
+        "weapon19": "weapon_flashbang",
+        "weapon20": "weapon_flashbang",
+        "weapon21": "weapon_flashbang",
+        "weapon22": "weapon_flashbang",
+        "weapon23": "weapon_flashbang",
+        "weapon24": "weapon_flashbang",
+        "weapon25": "weapon_flashbang",
+        "weapon26": "weapon_flashbang",
+        "weapon27": "weapon_flashbang",
+        "weapon28": "weapon_flashbang",
+        "weapon29": "weapon_flashbang",
+        "weapon30": "weapon_flashbang",
+        "weapon31": "weapon_flashbang",
+        "weapon32": "weapon_flashbang"
       }
     },
     {
@@ -71,7 +103,39 @@
         "classname": "game_player_equip"
       },
       "delete": {
-        "weapon*": "weapon_smokegrenade"
+        "weapon0": "weapon_smokegrenade",
+        "weapon1": "weapon_smokegrenade",
+        "weapon2": "weapon_smokegrenade",
+        "weapon3": "weapon_smokegrenade",
+        "weapon4": "weapon_smokegrenade",
+        "weapon5": "weapon_smokegrenade",
+        "weapon6": "weapon_smokegrenade",
+        "weapon7": "weapon_smokegrenade",
+        "weapon8": "weapon_smokegrenade",
+        "weapon9": "weapon_smokegrenade",
+        "weapon10": "weapon_smokegrenade",
+        "weapon11": "weapon_smokegrenade",
+        "weapon12": "weapon_smokegrenade",
+        "weapon13": "weapon_smokegrenade",
+        "weapon14": "weapon_smokegrenade",
+        "weapon15": "weapon_smokegrenade",
+        "weapon16": "weapon_smokegrenade",
+        "weapon17": "weapon_smokegrenade",
+        "weapon18": "weapon_smokegrenade",
+        "weapon19": "weapon_smokegrenade",
+        "weapon20": "weapon_smokegrenade",
+        "weapon21": "weapon_smokegrenade",
+        "weapon22": "weapon_smokegrenade",
+        "weapon23": "weapon_smokegrenade",
+        "weapon24": "weapon_smokegrenade",
+        "weapon25": "weapon_smokegrenade",
+        "weapon26": "weapon_smokegrenade",
+        "weapon27": "weapon_smokegrenade",
+        "weapon28": "weapon_smokegrenade",
+        "weapon29": "weapon_smokegrenade",
+        "weapon30": "weapon_smokegrenade",
+        "weapon31": "weapon_smokegrenade",
+        "weapon32": "weapon_smokegrenade"
       }
     },
     {
@@ -79,7 +143,39 @@
         "classname": "game_player_equip"
       },
       "delete": {
-        "weapon*": "weapon_tagrenade"
+        "weapon0": "weapon_tagrenade",
+        "weapon1": "weapon_tagrenade",
+        "weapon2": "weapon_tagrenade",
+        "weapon3": "weapon_tagrenade",
+        "weapon4": "weapon_tagrenade",
+        "weapon5": "weapon_tagrenade",
+        "weapon6": "weapon_tagrenade",
+        "weapon7": "weapon_tagrenade",
+        "weapon8": "weapon_tagrenade",
+        "weapon9": "weapon_tagrenade",
+        "weapon10": "weapon_tagrenade",
+        "weapon11": "weapon_tagrenade",
+        "weapon12": "weapon_tagrenade",
+        "weapon13": "weapon_tagrenade",
+        "weapon14": "weapon_tagrenade",
+        "weapon15": "weapon_tagrenade",
+        "weapon16": "weapon_tagrenade",
+        "weapon17": "weapon_tagrenade",
+        "weapon18": "weapon_tagrenade",
+        "weapon19": "weapon_tagrenade",
+        "weapon20": "weapon_tagrenade",
+        "weapon21": "weapon_tagrenade",
+        "weapon22": "weapon_tagrenade",
+        "weapon23": "weapon_tagrenade",
+        "weapon24": "weapon_tagrenade",
+        "weapon25": "weapon_tagrenade",
+        "weapon26": "weapon_tagrenade",
+        "weapon27": "weapon_tagrenade",
+        "weapon28": "weapon_tagrenade",
+        "weapon29": "weapon_tagrenade",
+        "weapon30": "weapon_tagrenade",
+        "weapon31": "weapon_tagrenade",
+        "weapon32": "weapon_tagrenade"
       }
     },
     {
@@ -87,7 +183,39 @@
         "classname": "game_player_equip"
       },
       "delete": {
-        "weapon*": "weapon_decoy"
+        "weapon0": "weapon_decoy",
+        "weapon1": "weapon_decoy",
+        "weapon2": "weapon_decoy",
+        "weapon3": "weapon_decoy",
+        "weapon4": "weapon_decoy",
+        "weapon5": "weapon_decoy",
+        "weapon6": "weapon_decoy",
+        "weapon7": "weapon_decoy",
+        "weapon8": "weapon_decoy",
+        "weapon9": "weapon_decoy",
+        "weapon10": "weapon_decoy",
+        "weapon11": "weapon_decoy",
+        "weapon12": "weapon_decoy",
+        "weapon13": "weapon_decoy",
+        "weapon14": "weapon_decoy",
+        "weapon15": "weapon_decoy",
+        "weapon16": "weapon_decoy",
+        "weapon17": "weapon_decoy",
+        "weapon18": "weapon_decoy",
+        "weapon19": "weapon_decoy",
+        "weapon20": "weapon_decoy",
+        "weapon21": "weapon_decoy",
+        "weapon22": "weapon_decoy",
+        "weapon23": "weapon_decoy",
+        "weapon24": "weapon_decoy",
+        "weapon25": "weapon_decoy",
+        "weapon26": "weapon_decoy",
+        "weapon27": "weapon_decoy",
+        "weapon28": "weapon_decoy",
+        "weapon29": "weapon_decoy",
+        "weapon30": "weapon_decoy",
+        "weapon31": "weapon_decoy",
+        "weapon32": "weapon_decoy"
       }
     },
     {
@@ -95,7 +223,39 @@
         "classname": "game_player_equip"
       },
       "delete": {
-        "weapon*": "weapon_healthshot"
+        "weapon0": "weapon_healthshot",
+        "weapon1": "weapon_healthshot",
+        "weapon2": "weapon_healthshot",
+        "weapon3": "weapon_healthshot",
+        "weapon4": "weapon_healthshot",
+        "weapon5": "weapon_healthshot",
+        "weapon6": "weapon_healthshot",
+        "weapon7": "weapon_healthshot",
+        "weapon8": "weapon_healthshot",
+        "weapon9": "weapon_healthshot",
+        "weapon10": "weapon_healthshot",
+        "weapon11": "weapon_healthshot",
+        "weapon12": "weapon_healthshot",
+        "weapon13": "weapon_healthshot",
+        "weapon14": "weapon_healthshot",
+        "weapon15": "weapon_healthshot",
+        "weapon16": "weapon_healthshot",
+        "weapon17": "weapon_healthshot",
+        "weapon18": "weapon_healthshot",
+        "weapon19": "weapon_healthshot",
+        "weapon20": "weapon_healthshot",
+        "weapon21": "weapon_healthshot",
+        "weapon22": "weapon_healthshot",
+        "weapon23": "weapon_healthshot",
+        "weapon24": "weapon_healthshot",
+        "weapon25": "weapon_healthshot",
+        "weapon26": "weapon_healthshot",
+        "weapon27": "weapon_healthshot",
+        "weapon28": "weapon_healthshot",
+        "weapon29": "weapon_healthshot",
+        "weapon30": "weapon_healthshot",
+        "weapon31": "weapon_healthshot",
+        "weapon32": "weapon_healthshot"
       }
     },
     {
@@ -103,7 +263,39 @@
         "classname": "game_player_equip"
       },
       "delete": {
-        "weapon*": "weapon_molotov"
+        "weapon0": "weapon_molotov",
+        "weapon1": "weapon_molotov",
+        "weapon2": "weapon_molotov",
+        "weapon3": "weapon_molotov",
+        "weapon4": "weapon_molotov",
+        "weapon5": "weapon_molotov",
+        "weapon6": "weapon_molotov",
+        "weapon7": "weapon_molotov",
+        "weapon8": "weapon_molotov",
+        "weapon9": "weapon_molotov",
+        "weapon10": "weapon_molotov",
+        "weapon11": "weapon_molotov",
+        "weapon12": "weapon_molotov",
+        "weapon13": "weapon_molotov",
+        "weapon14": "weapon_molotov",
+        "weapon15": "weapon_molotov",
+        "weapon16": "weapon_molotov",
+        "weapon17": "weapon_molotov",
+        "weapon18": "weapon_molotov",
+        "weapon19": "weapon_molotov",
+        "weapon20": "weapon_molotov",
+        "weapon21": "weapon_molotov",
+        "weapon22": "weapon_molotov",
+        "weapon23": "weapon_molotov",
+        "weapon24": "weapon_molotov",
+        "weapon25": "weapon_molotov",
+        "weapon26": "weapon_molotov",
+        "weapon27": "weapon_molotov",
+        "weapon28": "weapon_molotov",
+        "weapon29": "weapon_molotov",
+        "weapon30": "weapon_molotov",
+        "weapon31": "weapon_molotov",
+        "weapon32": "weapon_molotov"
       }
     },
     {
@@ -111,7 +303,39 @@
         "classname": "game_player_equip"
       },
       "delete": {
-        "weapon*": "weapon_incgrenade"
+        "weapon0": "weapon_incgrenade",
+        "weapon1": "weapon_incgrenade",
+        "weapon2": "weapon_incgrenade",
+        "weapon3": "weapon_incgrenade",
+        "weapon4": "weapon_incgrenade",
+        "weapon5": "weapon_incgrenade",
+        "weapon6": "weapon_incgrenade",
+        "weapon7": "weapon_incgrenade",
+        "weapon8": "weapon_incgrenade",
+        "weapon9": "weapon_incgrenade",
+        "weapon10": "weapon_incgrenade",
+        "weapon11": "weapon_incgrenade",
+        "weapon12": "weapon_incgrenade",
+        "weapon13": "weapon_incgrenade",
+        "weapon14": "weapon_incgrenade",
+        "weapon15": "weapon_incgrenade",
+        "weapon16": "weapon_incgrenade",
+        "weapon17": "weapon_incgrenade",
+        "weapon18": "weapon_incgrenade",
+        "weapon19": "weapon_incgrenade",
+        "weapon20": "weapon_incgrenade",
+        "weapon21": "weapon_incgrenade",
+        "weapon22": "weapon_incgrenade",
+        "weapon23": "weapon_incgrenade",
+        "weapon24": "weapon_incgrenade",
+        "weapon25": "weapon_incgrenade",
+        "weapon26": "weapon_incgrenade",
+        "weapon27": "weapon_incgrenade",
+        "weapon28": "weapon_incgrenade",
+        "weapon29": "weapon_incgrenade",
+        "weapon30": "weapon_incgrenade",
+        "weapon31": "weapon_incgrenade",
+        "weapon32": "weapon_incgrenade"
       }
     },
     {
@@ -152,6 +376,24 @@
         "weapon30": "item_*",
         "weapon31": "item_*",
         "weapon32": "item_*"
+      }
+    },
+    {
+      "match": {
+        "connections": [
+          {
+            "input": "TriggerForActivatedPlayer",
+            "param": "weapon_healthshot"
+          }
+        ]
+      },
+      "delete": {
+        "connections": [
+          {
+            "input": "TriggerForActivatedPlayer",
+            "param": "weapon_healthshot"
+          }
+        ]
       }
     },
     {
