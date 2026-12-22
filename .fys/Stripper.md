@@ -39,9 +39,9 @@
   - 例如 ``ze_shroomforest2_i`` 中有 ``item_shroom_template2_50.vents_c``
   - 那么应该创建配置文件 ``sharp/stripper/maps/ze_shroomforest2_i/item_shroom_template2_50.jsonc``
   - ``default_ents.vents_c`` 应使用 ``sharp/stripper/maps/ze_shroomforest2_i/default_ents.jsonc``
-- 文件放在**子目录**下 → ``world``取**子目录名**, 用于prefab / skybox等子世界
-  - 例如 ``ze_hr_dead_center`` 里的 ``c1m3_mall`` 子世界
-  - 那么应该创建配置文件 ``sharp/stripper/maps/ze_hr_dead_center/c1m3_mall/default_ents.jsonc``
+- 文件放在**子目录**下 → ``world``取**完整的子目录路径**, 与地图包里``maps/``下的路径一致, 用于prefab / skybox等子世界
+  - 例如 ``ze_hr_dead_center`` 里的 ``stages/c1m3_mall`` 子世界
+  - 那么应该创建配置文件 ``sharp/stripper/maps/ze_hr_dead_center/stages/c1m3_mall/default_ents.jsonc``
 
 > [!IMPORTANT]
 > ``Lump``/``SpawnGroup``的匹配**不区分**大小写字母.  
