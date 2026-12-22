@@ -13,11 +13,11 @@
 
 {
   "1": {
-    "rankPasses": 10,
-    "rankDamage": 18000,
+    "rankPasses": 12,
+    "rankDamage": 20000,
     "rankIntern": 0.4,
-    "econPasses": 8,
+    "econPasses": 10,
     "econDamage": 24000,
-    "econIntern": 0.2
+    "econIntern": 0.32
   }
 }
