@@ -68,10 +68,9 @@
       "hitbox": "ending_boss2_laser_break",
       "display": "加布拉斯 (2/2)"
     },
-    // Ending_boss1_laser_template未设spawnflags=2, 运行时实例名带&0000后缀.
     {
       "iterator": "Ending_boss1_laser_counter",
-      "hitbox": "Ending_boss1_laser_Physbox&0000",
+      "hitbox": "Ending_boss1_laser_Physbox",
       "display": "扎尔伽巴斯"
     },
     {
