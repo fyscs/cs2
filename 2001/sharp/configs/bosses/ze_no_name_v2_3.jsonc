@@ -23,7 +23,9 @@
 {
   "Counters": [
     {
-      "iterator": "st1_boss_counter_main",
+      "iterator": "st1_boss_counter_hp",
+      "counter": "st1_boss_counter_main",
+      "mass": 100,
       "hitbox": "st1_boss_hitbox",
       "display": "无名"
     },
