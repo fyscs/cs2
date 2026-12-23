@@ -24,32 +24,30 @@
   "Counters": [
     {
       "iterator": "radiation_hpcounter",
-      "mass": 41,
-      "counter": "radiation_hpmasscounter",
-      "reverse": true,
       "hitbox": "radiation_target",
+      "stages": 10,
       "display": "Deadcore"
     }
   ],
   "Monsters": [
     {
-      "identity": "2147",
+      "identity": "2413",
       "display": "NPC"
     },
     {
-      "identity": "1987",
+      "identity": "2341",
       "display": "NPC"
     },
     {
-      "identity": "1893",
+      "identity": "2288",
       "display": "NPC"
     },
     {
-      "identity": "991",
+      "identity": "10849",
       "display": "NPC"
     },
     {
-      "identity": "804",
+      "identity": "1935",
       "display": "Crystal"
     }
   ]
