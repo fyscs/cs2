@@ -28,7 +28,7 @@
       "display": "超大圣诞老人"
     },
     {
-      "target": "BridgeSephirothHitbox",
+      "target": "EX2LaserHitbox",
       "display": "萨菲罗斯"
     },
     {
@@ -50,17 +50,15 @@
       "hitbox": "break_st4_boss_hitbox",
       "counter": "counter_st4_boss_vida_bar",
       "display": "方块st4"
+    },
+    {
+      "iterator": "radiation_hpcounter",
+      "hitbox": "radiation_target",
+      "stages": 10,
+      "display": "Deadcore"
     }
   ],
   "Monsters": [
-    {
-      "display": "圣诞老人",
-      "identity": "3425"
-    },
-    {
-      "display": "长条",
-      "identity": "3399"
-    },
     {
       "identity": "77237",
       "display": "npc"
