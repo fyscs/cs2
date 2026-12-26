@@ -1284,7 +1284,7 @@
     "nomination": true,
     "price": 450,
     "requiredOnline": -1,
-    "requiredPlayers": -1
+    "requiredPlayers": 40
   },
   "ze_death_forest": {
     "admin": false,
