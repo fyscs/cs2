@@ -1,0 +1,88 @@
+// BossHP configuration file generator.
+// Boss Version v23
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // [Boss (Breakables/Counters)]
+  // display    (string)   -> 显示的名称
+  // hitbox     (string)   -> 打击框
+  // stages     (int)      -> 阶段数
+  // target     (string)   -> 目标名称 (Breakable only)
+  // count      (int)      -> 血条格数 (Breakable only)
+  // iterator   (string)   -> 计数器 (MathCounter only)
+  // backup     (string)   -> 后备计数器 (MathCounter only)
+  // mass       (int)      -> 后备算法参数 (MathCounter only)
+  // counter    (string)   -> 血条计数器 (MathCounter only)
+  // increase   (bool)     -> iterator是OnHitMax模式 (MathCounter only)
+  // reverse    (bool)     -> counter是OnHitMax模式 (MathCounter only)
+  // [Npc (Monsters)]
+  // display    (string)   -> 显示的名称
+  // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
+
+{
+  "Counters": [
+    {
+      "iterator": "button_10_counter",
+      "hitbox": "button_10",
+      "increase": true,
+      "display": "button_10_counter"
+    },
+    {
+      "iterator": "button_8_counter",
+      "hitbox": "button_8",
+      "increase": true,
+      "display": "button_8_counter"
+    },
+    {
+      "iterator": "love_New_door_5_conter_breakable_math",
+      "hitbox": "love_New_door_5_conter_breakable",
+      "increase": true,
+      "display": "love_New_door_5_conter_breakable_math"
+    },
+    {
+      "iterator": "st_door_20_breakable_counter",
+      "hitbox": "st_door_20_breakable",
+      "increase": true,
+      "display": "st_door_20_breakable_counter"
+    },
+    {
+      "iterator": "st_door_26_counter",
+      "hitbox": "st_door_26",
+      "increase": true,
+      "display": "st_door_26_counter"
+    },
+    {
+      "iterator": "xzm_math_counter",
+      "hitbox": "xzm_button_2",
+      "increase": true,
+      "display": "xzm_math_counter"
+    }
+  ],
+  "Breakables": [
+    {
+      "target": "banlei_1_hitbox",
+      "display": "banlei_1_hitbox"
+    },
+    {
+      "target": "banlei_2_hitbox",
+      "display": "banlei_2_hitbox"
+    },
+    {
+      "target": "button_15",
+      "display": "button_15"
+    },
+    {
+      "target": "banlei_4_hitbox",
+      "display": "banlei_4_hitbox"
+    },
+    {
+      "target": "banlei_3_hitbox",
+      "display": "banlei_3_hitbox"
+    },
+    {
+      "target": "button_7",
+      "display": "button_7"
+    }
+  ]
+}
