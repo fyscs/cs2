@@ -1,0 +1,84 @@
+// BossHP configuration file generator.
+// Boss Version v23
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // [Boss (Breakables/Counters)]
+  // display    (string)   -> 显示的名称
+  // hitbox     (string)   -> 打击框
+  // stages     (int)      -> 阶段数
+  // target     (string)   -> 目标名称 (Breakable only)
+  // count      (int)      -> 血条格数 (Breakable only)
+  // iterator   (string)   -> 计数器 (MathCounter only)
+  // backup     (string)   -> 后备计数器 (MathCounter only)
+  // mass       (int)      -> 后备算法参数 (MathCounter only)
+  // counter    (string)   -> 血条计数器 (MathCounter only)
+  // increase   (bool)     -> iterator是OnHitMax模式 (MathCounter only)
+  // reverse    (bool)     -> counter是OnHitMax模式 (MathCounter only)
+  // [Npc (Monsters)]
+  // display    (string)   -> 显示的名称
+  // identity   (string)   -> UniqueHammerId (同时支持Counter/Breakable)
+
+{
+  "Counters": [
+    {
+      "display": "大地精灵诺姆",
+      "iterator": "[PR#]st1_bosshpc",
+      "counter": "[PR#]st1_bosshp2",
+      "reverse": true,
+      "mass": 35,
+      "hitbox": "[PR#]st1_bosshitbox"
+    },
+    {
+      "display": "水之精灵温蒂妮",
+      "iterator": "[PR#]st2_bosshpc",
+      "counter": "[PR#]st2_bosshp2",
+      "reverse": true,
+      "mass": 40,
+      "hitbox": "[PR#]st2_bosshitbox"
+    },
+    {
+      "display": "风之精灵希尔芙",
+      "iterator": "[PR#]st3_bosshpc",
+      "counter": "[PR#]st3_bosshp2",
+      "reverse": true,
+      "mass": 45,
+      "hitbox": "[PR#]st3_bosshitbox"
+    },
+    {
+      "display": "火之精灵沙罗曼达",
+      "iterator": "[PR#]st4_bosshpc",
+      "counter": "[PR#]st4_bosshp2",
+      "reverse": true,
+      "mass": 45,
+      "hitbox": "[PR#]st4_bosshitbox"
+    },
+    {
+      "display": "暗之精灵涅伊科斯",
+      "iterator": "[PR#]neikos_boss_hp_math",
+      "counter": "[PR#]neikos_boss_hp_bar",
+      "reverse": true,
+      "mass": 75,
+      "hitbox": "[PR#]neikos_boss_hitbox"
+    }
+  ],
+  "Monsters": [
+    {
+      "display": "大地核心",
+      "identity": "8957"
+    },
+    {
+      "display": "巨岩",
+      "identity": "14993"
+    },
+    {
+      "display": "暗影囚笼",
+      "identity": "760"
+    },
+    {
+      "display": "暗灵",
+      "identity": "303"
+    }
+  ]
+}
