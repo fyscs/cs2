@@ -56,8 +56,8 @@
     "translation": "重新运作还得一会"
   },
   "Defend for 1 minutes": {
-    "translation": "门还有60秒打开",
-    "blocked": true
+    "translation": "门还有62秒打开",
+    "countdown": 62
   },
   "Door opened": {
     "translation": "门开了"
@@ -184,7 +184,7 @@
   },
   "Defend here! Door opening in 30 seconds.": {
     "translation": "实验区机械门还有34秒开启",
-    "blocked": true
+    "countdown": 34
   },
   "Defend yourself!": {
     "translation": "坚守!"
@@ -248,7 +248,7 @@
   },
   "The gate will open in 25 seconds. Defend!": {
     "translation": "隧道小门还有31秒开启",
-    "blocked": true
+    "countdown": 31
   },
   "Its opening! Run!": {
     "translation": "正在打开,快跑"
@@ -264,7 +264,7 @@
   },
   "50 Seconds till the panel gets working. Keep defending the hallways!": {
     "translation": "通往控制室的面板还有57秒解锁",
-    "blocked": true
+    "countdown": 57
   },
   "The System restarted! Open the door and head to the control room!": {
     "translation": "系统完成重启!打开门前往控制室"
@@ -295,7 +295,7 @@
   },
   "20 Seconds Remaining. Stay here and defend.": {
     "translation": "两侧眼部扫描器还有21秒解锁",
-    "blocked": true
+    "countdown": 21
   },
   "The doors are unlocked! Activate the eyescanner and keep moving forward!": {
     "translation": "门已解锁,完成眼部扫描后前进!"
@@ -317,7 +317,7 @@
   },
   "Resist for about 1 minute.": {
     "translation": "应急发电机出口还有90秒开启",
-    "blocked": true
+    "countdown": 90
   },
   "The Generator is working! Get the hell out of here!": {
     "translation": "发电机启动了!快离开这里"
@@ -351,10 +351,6 @@
     "translation": "阀门后的门还有29秒打开",
     "countdown": 29
   },
-  "门还有60秒炸开": {
-    "translation": "门还有60秒打开",
-    "countdown": 60
-  },
   "梯子还有27秒下放": {
     "translation": "梯子还有27秒下放",
     "countdown": 27
@@ -379,10 +375,6 @@
     "translation": "木板清除还有63秒",
     "countdown": 63
   },
-  "两侧眼部扫描器还有21秒解锁": {
-    "translation": "两侧眼部扫描器还有21秒解锁",
-    "countdown": 21
-  },
   "悬崖出口还有28秒打开": {
     "translation": "悬崖出口还有28秒打开",
     "countdown": 28
@@ -399,14 +391,6 @@
     "translation": "实验区里门还有8秒开启",
     "countdown": 8
   },
-  "应急发电机出口还有90秒开启": {
-    "translation": "应急发电机出口还有90秒开启",
-    "countdown": 90
-  },
-  "实验区机械门还有34秒开启": {
-    "translation": "实验区机械门还有34秒开启",
-    "countdown": 34
-  },
   "实验室外闸门还有54秒开启": {
     "translation": "实验室外闸门还有54秒开启",
     "countdown": 54
@@ -418,10 +402,6 @@
   "管道区闸门还有68秒可蹲着通过": {
     "translation": "管道区闸门还有68秒可蹲着通过",
     "countdown": 68
-  },
-  "通往控制室的面板还有57秒解锁": {
-    "translation": "通往控制室的面板还有57秒解锁",
-    "countdown": 57
   },
   "反应堆入口还有47秒解锁": {
     "translation": "反应堆入口还有47秒解锁",
@@ -446,10 +426,6 @@
   "门还有19秒开启": {
     "translation": "门还有19秒开启",
     "countdown": 19
-  },
-  "隧道小门还有31秒开启": {
-    "translation": "隧道小门还有31秒开启",
-    "countdown": 31
   },
   "隧道出口还有47秒开启": {
     "translation": "隧道出口还有47秒开启",
