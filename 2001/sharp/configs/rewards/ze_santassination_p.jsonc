@@ -80,7 +80,7 @@
     "rankPasses": 50,
     "rankDamage": 50000,
     "rankIntern": 0.24,
-    "econPasses": 35,
+    "econPasses": 30,
     "econDamage": 60000,
     "econIntern": 0.2
   }
