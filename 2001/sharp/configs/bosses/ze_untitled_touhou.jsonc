@@ -28,6 +28,7 @@
       "backup": "Staircase_Youmu_HealthInit",
       "counter": "Staircase_Youmu_HealthCount",
       "reverse": true,
+      "stages": 2,
       "display": "魂魄妖梦"
     },
 
@@ -37,6 +38,7 @@
       "backup": "Boss_Yuyuko_HealthInit",
       "counter": "Boss_Yuyuko_HealthCount",
       "reverse": true,
+      "stages": 9,
       "display": "西行寺幽幽子"
     }
   ],
