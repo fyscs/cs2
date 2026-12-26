@@ -6435,10 +6435,10 @@
     "requiredPlayers": 40
   },
   "ze_vholume": {
-    "admin": false,
+    "admin": true,
     "certainTimes": [-1],
     "cooldown": 80,
-    "nomination": false,
+    "nomination": true,
     "price": 400,
     "requiredOnline": -1,
     "requiredPlayers": 25
