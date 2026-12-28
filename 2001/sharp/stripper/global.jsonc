@@ -135,6 +135,24 @@
         "weapon32": "item_*"
       }
     },
+    {
+      "match": {
+        "connections": [
+          {
+            "input": "TriggerForActivatedPlayer",
+            "param": "weapon_healthshot"
+          }
+        ]
+      },
+      "delete": {
+        "connections": [
+          {
+            "input": "TriggerForActivatedPlayer",
+            "param": "weapon_healthshot"
+          }
+        ]
+      }
+    },
     //fix map placed grenade...
     {
       "match": {

@@ -25,11 +25,12 @@
   "Security airlock closing.": {
     "translation": "安全气闸正在关闭"
   },
+  // 地图制作: Xquality, 重制: Santa, 模型: Luffaren, 翻译: Zeyu1&墨鸢
   "Map made by Xquality, remixed by Santa, models from Luffaren": {
-    "translation": "地图由:Xquality,重制:Santa,模型:Luffaren 文本:Zeyu1&墨鸢"
+    "translation": "翻译:Zeyu1&墨鸢"
   },
   "After a long trip to mars you finally land but something strange has happened...": {
-    "translation": "经过漫长的火星之旅终于成功着陆,但奇怪的事情发生了"
+    "translation": "抵达火星,却发生了怪事"
   },
   "IT'S CHRISTMAS!!!!!!!!!!!": {
     "translation": "圣诞节到了"
@@ -38,16 +39,16 @@
     "translation": "老式电车将在4秒后离开"
   },
   "Santa will punish naughty boys and girls who don't save Christmas...": {
-    "translation": "不拯救圣诞节的顽皮孩子将会受到圣诞老人的惩罚"
+    "translation": "不救圣诞节将受圣诞老人惩罚"
   },
   "Big and strong mommy tomboys kill zombies and save christmas on Mars...": {
-    "translation": "高大强壮的战士在火星上消灭僵尸 并拯救圣诞节"
+    "translation": "消灭火星僵尸,拯救圣诞节"
   },
   "Pathetic and weak soyboys will make Santa do the job for them...": {
-    "translation": "软弱无能的人只能让圣诞老人替他们完成任务"
+    "translation": "弱者只能让圣诞老人代劳"
   },
   "Good job, really, good job! Now you've done it! You pissed off the Fat Man!": {
-    "translation": "干得好,现在你们成功惹怒了那个胖子"
+    "translation": "干得好,你们惹怒了胖子"
   },
   "Bunker closing in 5 secs": {
     "translation": "掩体将在5秒后关闭",
@@ -101,7 +102,7 @@
     "translation": "圣诞节被毁了"
   },
   "god smites the unholy demons who follow santa": {
-    "translation": "神明正在惩罚追随圣诞老人的不洁恶魔"
+    "translation": "神明惩罚圣诞老人的邪恶信徒"
   },
   "santa was never really here": {
     "translation": "圣诞老人从未真正出现过"
@@ -116,7 +117,7 @@
     "translation": "巴哈姆特施放了重力技能"
   },
   "** WARNING! SANTAHUT IS CASTING ULTIMA ** GET READY TO USE HEAL ++ **": {
-    "translation": "警告,圣诞巴哈姆特正在施放究极技能,准备使用治疗"
+    "translation": "巴哈姆特释放究极,准备治疗"
   },
   "** ULTIMA CAST WILL SUCCED IN 10 SECONDS **": {
     "translation": "究极技能将在10秒后完成施放"
@@ -185,7 +186,7 @@
     "translation": "不要停止射击,不要让他发动攻击"
   },
   "** TIP: GRENADES MAKE A LOT OF DAMAGE ** USE IT **": {
-    "translation": "提示,手雷可以造成大量伤害,请合理使用"
+    "translation": "手雷伤害高,请合理使用"
   },
   "** The monster is going to attack ! **": {
     "translation": "怪物即将发动攻击"
@@ -244,7 +245,7 @@
     "translation": "130秒后将发生爆炸"
   },
   "** BAHAMUT IS GOING TO EXTERMINATE ALL US ! DONT STOP SHOOTING **": {
-    "translation": "巴哈姆特即将消灭所有人,不要停止射击"
+    "translation": "巴哈姆特即将灭团,持续射击"
   },
   "** YOU ARE THE MASTERS OF MAKO REACTOR! **": {
     "translation": "你们已经掌控了魔晄反应炉"
@@ -253,10 +254,10 @@
     "translation": "你们成功了,完成了极限难度"
   },
   "** You did it ! You won at the HARDEST difficult ** Time to EXTREME mode ** Good luck ! **": {
-    "translation": "你们通关了最高难度,即将进入极限模式,祝你们好运"
+    "translation": "最高难度通关,进入极限模式"
   },
   "**Congratulations ! You beat NORMAL mode ! The challenge begins at HARD mode ! **": {
-    "translation": "恭喜你们通关普通模式,挑战将从困难模式开始"
+    "translation": "普通模式通关,挑战困难模式"
   },
   "** ZOMBIES HAVE INFECTED THE BUNKER **": {
     "translation": "僵尸已经占领掩体"
@@ -268,13 +269,13 @@
     "translation": "巴哈姆特即将施放百万核爆,快射击"
   },
   "** Bahamut is in attack position ** Keep firing !! **": {
-    "translation": "巴哈姆特已进入攻击状态,持续火力输出"
+    "translation": "巴哈姆特开始攻击,持续射击"
   },
   "**CURRENT DIFFICULTY ** >> EXTREME II << **": {
     "translation": "当前难度为EXTREME II"
   },
   "REBUYS ARE DISABLED! UNLIMITED AMMO DISABLED! FALL DAMAGE IS ENABLED!": {
-    "translation": "重新购买已禁用,无限弹药已禁用,跌落伤害已启用"
+    "translation": "禁重购和无限弹药,启用摔伤"
   },
   "** ALL COWBELLS HAVE BEEN BROKEN **": {
     "translation": "所有牛铃都已被破坏"
@@ -298,10 +299,11 @@
     "translation": "快帮帮我,我被卡住了"
   },
   "The Temple Door will open in 67 seconds!": {
-    "translation": "神庙大门将在67秒后开启"
+    "translation": "神庙大门将在30秒后开启"
   },
   "Nevermind! It was only 30 seconds LOL": {
-    "translation": "没关系,其实只剩30秒了"
+    "translation": "其实只等30秒,门已开",
+    "blocked": true
   },
   "*** Uhh, i hear zombies in the back... Someone go check on that... ***": {
     "translation": "我听到后面有僵尸,谁去查看一下"
@@ -337,13 +339,13 @@
     "translation": "圣诞巴哈姆特已经死亡,继续撤离"
   },
   "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier:": {
-    "translation": "圣诞快乐,这是火星逃生地图,欢乐但也十分疯狂,地图修正"
+    "translation": "圣诞快乐!地图模式:"
   },
   "*** MATERIAS AT LVL 3 ***": {
     "translation": "魔石等级为3"
   },
   "*** Toggle item aiming with !aim (default is disabled) ***": {
-    "translation": "使用命令aim切换物品瞄准,默认关闭"
+    "translation": "!aim切换神器瞄准(默认关)"
   },
   "HO HO HO - naughty boys can only defend themselves with their knives...": {
     "translation": "呵呵呵,顽皮的人只能用刀进行防御"
@@ -367,7 +369,7 @@
     "translation": "关卡:Rebirth"
   },
   "Error! Not enough players for buddy system, falling back to Classic Mode.": {
-    "translation": "错误,玩家数量不足以启用搭档系统,已切换为经典模式"
+    "translation": "人数不足,搭档切换经典模式"
   },
   "The Boy Scout Leader is assigning buddies!": {
     "translation": "领队正在分配搭档"
@@ -391,13 +393,13 @@
     "translation": "警告,lenny已超载"
   },
   "We saved Christmas! Time to reap our beautiful gifts from Santard!": {
-    "translation": "我们拯救了圣诞节,是时候领取奖励了"
+    "translation": "圣诞节获救,领取奖励吧"
   },
   "You have 120.67 seconds to complete the Rebirth!": {
     "translation": "你有120秒完成重生"
   },
   "Epstein is angry - you need at least 4 humans to proceed!": {
-    "translation": "系统判定人数不足,需要至少4名人类玩家才能继续"
+    "translation": "至少需要4名人类才能继续"
   },
   "The Book of Crimson Ceremony has been offered.": {
     "translation": "猩红仪式之书已被献上"
@@ -418,7 +420,7 @@
     "translation": "VIP状态异常"
   },
   "The VIP has disconnected! Selecting a new VIP!": {
-    "translation": "VIP已断开连接,正在选择新的VIP"
+    "translation": "VIP掉线,重新选择VIP"
   },
   "The VIP has died - FUCK!!!!": {
     "translation": "VIP已经死亡"
@@ -429,5 +431,238 @@
   },
   "Locking heal while I fix the elevator...": {
     "translation": "维护电梯期间限制治疗"
+  },
+  "**  120 SECONDS LEFT **": {
+    "translation": "剩余120秒",
+    "blocked": true
+  },
+  "** 10 SECONDS LEFT **": {
+    "translation": "剩余10秒",
+    "blocked": true
+  },
+  "** 20 SECONDS LEFT **": {
+    "translation": "剩余20秒",
+    "blocked": true
+  },
+  "** 30 SECONDS LEFT **": {
+    "translation": "剩余30秒",
+    "blocked": true
+  },
+  "*** - TRUE SANTA - ***": {
+    "translation": "真正的圣诞老人"
+  },
+  "*** D INSANE MODE ENABLED ***": {
+    "translation": "已开启 Insane D 模式"
+  },
+  "*** EVERY PRESENT HAS SOMETHING IN IT. GOOD LUCK ***": {
+    "translation": "每个礼盒都有东西,祝你好运!"
+  },
+  "***MAP MADE BY - LUFFAREN***": {
+    "translation": "地图作者 Luffaren"
+  },
+  "***MUFASA IS PRAYING FOR THE TRUTH***": {
+    "translation": "木法沙正在祈求真相"
+  },
+  "***PLAYER PICKED UP ITEM - BEAM CANNON***": {
+    "translation": "有玩家拾取了激光"
+  },
+  "***PLAYER PICKED UP ITEM - HEALING SHITBOX***": {
+    "translation": "有玩家拾取了治疗"
+  },
+  "***PLAYER PICKED UP ITEM - HERDER***": {
+    "translation": "有玩家拾取了驱逐"
+  },
+  "***PLAYER PICKED UP ITEM - MINI CANNON***": {
+    "translation": "有玩家拾取了迷你机炮"
+  },
+  "***PLAYER PICKED UP ITEM - ROCKET CANNON***": {
+    "translation": "有玩家拾取了火箭炮"
+  },
+  "***PLAYER PICKED UP ITEM - SPEEDER***": {
+    "translation": "有玩家拾取了加速"
+  },
+  "***SIMBA IS PRAYING FOR THE TRUTH***": {
+    "translation": "辛巴正在祈求真相"
+  },
+  "***SOCRATES CANNOT KEEP***": {
+    "translation": "苏格拉底留不住这一切"
+  },
+  "***SOCRATES CARES FOR NO MAN***": {
+    "translation": "苏格拉底不在乎任何人"
+  },
+  "***SOCRATES CRAVES***": {
+    "translation": "苏格拉底渴求着"
+  },
+  "***SOCRATES DOES NOT EXIST***": {
+    "translation": "苏格拉底并不存在"
+  },
+  "***SOCRATES FEEDS***": {
+    "translation": "苏格拉底正在进食"
+  },
+  "***SOCRATES FEELS YOU***": {
+    "translation": "苏格拉底感知到了你"
+  },
+  "***SOCRATES IS ALL***": {
+    "translation": "苏格拉底就是一切"
+  },
+  "***SOCRATES IS AWAKENED***": {
+    "translation": "苏格拉底已苏醒"
+  },
+  "***SOCRATES IS NEAR***": {
+    "translation": "苏格拉底就在附近"
+  },
+  "***SOCRATES IS NOTHING AT ALL***": {
+    "translation": "苏格拉底什么都不是"
+  },
+  "***SOCRATES IS NOTHING***": {
+    "translation": "苏格拉底即是虚无"
+  },
+  "***SOCRATES IS SANTA***": {
+    "translation": "苏格拉底就是圣诞老人"
+  },
+  "***SOCRATES IS***": {
+    "translation": "苏格拉底是......"
+  },
+  "***SOCRATES NEEDS BENDER***": {
+    "translation": "苏格拉底需要班德"
+  },
+  "***SOCRATES PLAYS NINTENDO 64***": {
+    "translation": "苏格拉底在玩任天堂六十四"
+  },
+  "***SOCRATES REGRETS YOUR DEEDS***": {
+    "translation": "苏格拉底为你的所作所为感到惋惜"
+  },
+  "***SOCRATES RUMBLES YOUR WILL***": {
+    "translation": "苏格拉底正在动摇你的意志"
+  },
+  "***SOCRATES SELLS GASOLINE***": {
+    "translation": "苏格拉底卖汽油"
+  },
+  "***SOCRATES WELCOMES YOU***": {
+    "translation": "苏格拉底欢迎你"
+  },
+  "***SOCRATES WILL ARRIVE***": {
+    "translation": "苏格拉底即将降临"
+  },
+  "***SOCRATES WILL CLEANSE***": {
+    "translation": "苏格拉底将净化一切"
+  },
+  "***SOCRATES WILL DESTROY***": {
+    "translation": "苏格拉底将毁灭一切"
+  },
+  "***SOCRATES WISHES SILENTLY***": {
+    "translation": "苏格拉底默默许下心愿"
+  },
+  "***SPEEDER ITEMS ACTIVATED***": {
+    "translation": "加速神器已可使用"
+  },
+  "***THANK YOU FOR PLAYING***": {
+    "translation": "感谢游玩"
+  },
+  "***THE CURSE OF ETERNAL TRUTH HAS BEEN LIFTED***": {
+    "translation": "永恒真理的诅咒已解除"
+  },
+  "***THE END***": {
+    "translation": "全剧终"
+  },
+  "***THE TRUE PATH IS CLEAR NOW***": {
+    "translation": "通往真相的道路已经打通"
+  },
+  "***YOU ARE THE ETERNAL LEGENDS***": {
+    "translation": "你们将成为永恒的传奇"
+  },
+  "***YOU DO NOT WANT TO DO THIS ANYMORE...***": {
+    "translation": "你已经不想再继续了......"
+  },
+  "***YOU FEEL LIKE THE WORLD IS GOING TO BREAK APART SOON...***": {
+    "translation": "你感觉世界即将崩塌"
+  },
+  "***YOU HAVE DEFEATED SOCRATES - THE TRUE SANTA!***": {
+    "translation": "你们击败了真圣诞老人苏格拉底!"
+  },
+  "***YOU HAVE DONE IT!***": {
+    "translation": "你们做到了!"
+  },
+  "***YOU HAVE SUCCESSFULLY TRAVERSED YE OLE ABYSS...***": {
+    "translation": "你们成功穿越古老深渊"
+  },
+  "***YOU SUDDENLY FEEL UNEASY ABOUT FACING SANTA...***": {
+    "translation": "面对圣诞老人,你感到不安"
+  },
+  "***YOU WANT TO STOP...***": {
+    "translation": "你想停下来......"
+  },
+  "***YOU WILL BE REMEMBERED AS CHAMPIONS***": {
+    "translation": "人们会永远铭记你们的壮举"
+  },
+  "***ZAZU IS PRAYING FOR THE TRUTH***": {
+    "translation": "沙祖正在祈求真相"
+  },
+  "It's wearer, like Artorias himself, can traverse the Abyss.": {
+    "translation": "戴上戒指即可行走深渊"
+  },
+  "Level: Insane D": {
+    "translation": "关卡:Insane D"
+  },
+  "The Otherworld Door will close eventually": {
+    "translation": "异界之门将在15秒后关闭"
+  },
+  "The Otherworld Door will open in over 9000!": {
+    "translation": "异界之门将在30秒后开启"
+  },
+  "This ring symbolizes Knight Artorias's covenant with the beasts of the Abyss.": {
+    "translation": "戒指象征亚尔特留斯与深渊之约"
+  },
+  "Zombie Teleport in 10  where u came (LOL) from": {
+    "translation": "僵尸将在10秒后传送回出发点"
+  },
+  "[DDR] nobody played": {
+    "translation": "[DDR] 无人参与"
+  },
+  "*** !xmas plays a sound (5 sec cooldown) || !xmastoggle to spam sounds on reload LMAO || !genderswap/!modelmenu to select a player model ***": {
+    "translation": "音效与玩家模型命令提示",
+    "blocked": true
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Classic": {
+    "translation": "本局模式:经典"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Materia Madness": {
+    "translation": "本局模式:魔石狂欢"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Knife Party": {
+    "translation": "本局模式:刀战派对"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Truth": {
+    "translation": "本局模式:真相"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Laser Slop": {
+    "translation": "本局模式:激光乱舞"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Last Martian Standing": {
+    "translation": "本局模式:最后的火星人"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Boomsticks": {
+    "translation": "本局模式:霰弹枪"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: All I Want for Christmas is Trolltima": {
+    "translation": "本局模式:圣诞整蛊究极"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Wet Anus": {
+    "translation": "本局模式:湿屁股"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: VIP": {
+    "translation": "本局模式:VIP护卫"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Snowball Fight": {
+    "translation": "本局模式:打雪仗"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Pizzatime": {
+    "translation": "本局模式:披萨时间"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: DDR": {
+    "translation": "本局模式:跳舞机"
+  },
+  "Merry Xmas! This is mars escape, jolly, but also on meth. Map modifier: Supreme Aids": {
+    "translation": "本局模式:超级折磨"
   }
 }

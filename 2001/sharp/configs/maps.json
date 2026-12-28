@@ -945,7 +945,7 @@
     "requiredPlayers": 30
   },
   "ze_christmas_town": {
-    "admin": true,
+    "admin": false,
     "certainTimes": [-1],
     "cooldown": 80,
     "nomination": true,
@@ -1458,7 +1458,7 @@
     "requiredPlayers": 40
   },
   "ze_doorhug_and_solo_n": {
-    "admin": true,
+    "admin": false,
     "certainTimes": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
     "cooldown": 80,
     "nomination": true,
@@ -1593,7 +1593,7 @@
     "requiredPlayers": -1
   },
   "ze_endemic": {
-    "admin": true,
+    "admin": false,
     "certainTimes": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
     "cooldown": 30,
     "nomination": true,
@@ -1717,6 +1717,15 @@
     "price": 300,
     "requiredOnline": -1,
     "requiredPlayers": -1
+  },
+  "ze_exit_this_earths_atomosphere": {
+    "admin": true,
+    "certainTimes": [-1],
+    "cooldown": 30,
+    "nomination": true,
+    "price": 600,
+    "requiredOnline": -1,
+    "requiredPlayers": 30
   },
   "ze_exit_this_earths_atomosphere_p": {
     "admin": true,
@@ -2223,7 +2232,7 @@
     "requiredPlayers": 45
   },
   "ze_fracture": {
-    "admin": true,
+    "admin": false,
     "certainTimes": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
     "cooldown": 100,
     "nomination": true,
@@ -2565,7 +2574,7 @@
     "requiredPlayers": 40
   },
   "ze_hr_dead_center": {
-    "admin": true,
+    "admin": false,
     "certainTimes": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
     "cooldown": 80,
     "nomination": true,
@@ -5022,13 +5031,13 @@
     "requiredPlayers": 40
   },
   "ze_skibidi_racers_n": {
-    "admin": true,
-    "certainTimes": [-1],
+    "admin": false,
+    "certainTimes": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
     "cooldown": 100,
     "nomination": true,
-    "price": 500,
+    "price": 400,
     "requiredOnline": -1,
-    "requiredPlayers": -1
+    "requiredPlayers": 30
   },
   "ze_simpsons_escape_extreme": {
     "admin": true,
@@ -6119,6 +6128,15 @@
     "requiredOnline": -1,
     "requiredPlayers": 40
   },
+  "ze_totally_new_cosmo": {
+    "admin": true,
+    "certainTimes": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
+    "cooldown": 100,
+    "nomination": true,
+    "price": 700,
+    "requiredOnline": -1,
+    "requiredPlayers": 35
+  },
   "ze_totally_new_rabanastre": {
     "admin": true,
     "certainTimes": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
@@ -6424,6 +6442,15 @@
     "price": 400,
     "requiredOnline": -1,
     "requiredPlayers": 40
+  },
+  "ze_vholume": {
+    "admin": true,
+    "certainTimes": [-1],
+    "cooldown": 80,
+    "nomination": true,
+    "price": 400,
+    "requiredOnline": -1,
+    "requiredPlayers": 25
   },
   "ze_vietnam_p": {
     "admin": false,

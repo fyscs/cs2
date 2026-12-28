@@ -64,5 +64,11 @@
       "reverse": true,
       "display": "维吉尔"
     }
+  ],
+  "Monsters": [
+    {
+      "identity": "20854",
+      "display": "女皇护盾"
+    }
   ]
 }
