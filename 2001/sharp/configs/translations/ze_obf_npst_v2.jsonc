@@ -47,7 +47,7 @@
     "translation": ">> 去往电梯的门打开了 >>"
   },
   "Map by Trazix": {
-    "translation": "地图制作:Trazix 文本翻译:Lia"
+    "translation": "地图制作:Trazix 翻译:Lia & kk"
   },
   "CS2 by Nino": {
     "translation": "CS2部分由Nino呈现"
@@ -266,7 +266,7 @@
   },
   "下道门还有9秒打开": {
     "translation": "下道门还有9秒打开",
-    "countdown": 9
+    "blocked": true
   },
   "卷帘门还有55秒打开": {
     "translation": "卷帘门还有55秒打开",
@@ -302,7 +302,7 @@
   },
   "双门还有8秒打开": {
     "translation": "双门还有8秒打开",
-    "countdown": 8
+    "blocked": true
   },
   "大电梯还有90秒开门": {
     "translation": "大电梯还有90秒开门",
@@ -386,7 +386,7 @@
   },
   "墙体还有20秒炸开": {
     "translation": "墙体还有20秒炸开",
-    "countdown": 20
+    "blocked": true
   },
   "下道门还有35秒打开": {
     "translation": "下道门还有35秒打开",

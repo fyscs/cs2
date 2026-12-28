@@ -27,6 +27,10 @@
       "display": "Chaos"
     },
     {
+      "target": "Mode_9_Sephiroth_Box",
+      "display": "Sephiroth"
+    },
+    {
       "target": "Mode_12_Sephiroth_Box",
       "display": "Sephiroth"
     },

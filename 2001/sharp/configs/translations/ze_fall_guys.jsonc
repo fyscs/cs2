@@ -11,36 +11,53 @@
 
 {
   "**Zombie on elevator**": {
-    "translation": "**僵尸传送**"
+    "translation": "僵尸上电梯了!"
   },
   "**Map By R1cko27**": {
-    "translation": "**地图作者: R1cko27  汉化:Zeyu1**"
-  },
-  "**Moving Walls**": {
-    "translation": "**移动墙壁**"
-  },
-  "**Revolving Platforms**": {
-    "translation": "**旋转平台**"
-  },
-  "**Crazy Rock**": {
-    "translation": "**疯狂摇滚**"
-  },
-  "**King of the Mountain**": {
-    "translation": "**勇爬高峰**"
-  },
-  "**Fruit Race**": {
-    "translation": "**水果竞速*"
-  },
-  "**Skipping Rope**": {
-    "translation": "**跳绳**"
-  },
-  "**KZ**": {
-    "translation": "**KZ**"
-  },
-  "**Fragile floor**": {
-    "translation": "**碎裂的地板**"
+    "translation": "地图作者: R1cko27  汉化:Zeyu1"
   },
   "**UP**": {
-    "translation": "**看上面!**"
+    "translation": "注意上方!"
+  },
+  "**Survive for 300 minutes**": {
+    "translation": "生存300秒!"
+  },
+  "**Defend the house**": {
+    "translation": "守住房子!"
+  },
+  "**Hold the defense for 180  seconds**": {
+    "translation": "坚守180秒!"
+  },
+  "**Open the bunker!**": {
+    "translation": "打开地堡大门!"
+  },
+  "**Hold the defense for 360 seconds**": {
+    "translation": "坚守360秒!"
+  },
+  "**Open the gate!**": {
+    "translation": "打开大门!"
+  },
+  "**Hold 20 seconds**": {
+    "translation": "坚守20秒!",
+    "countdown": 20
+  },
+  "**Hold 15 seconds**": {
+    "translation": "坚守15秒!",
+    "countdown": 15
+  },
+  "**Dante is dead**": {
+    "translation": "但丁已被击败!"
+  },
+  "**Level 1**": {
+    "translation": "第1关"
+  },
+  "**Level 2**": {
+    "translation": "第2关"
+  },
+  "**Level 3**": {
+    "translation": "第3关"
+  },
+  "**Level 4**": {
+    "translation": "第4关"
   }
 }

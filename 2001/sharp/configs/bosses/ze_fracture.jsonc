@@ -25,11 +25,13 @@
     {
       "iterator": "st1_boss_counter",
       "hitbox": "st1_boss_hitbox",
+      "stages": 6,
       "display": "Fracture"
     },
     {
       "iterator": "st2_boss_counter",
       "hitbox": "st2_boss_hitbox",
+      "stages": 7,
       "display": "Fracture"
     }
   ],
