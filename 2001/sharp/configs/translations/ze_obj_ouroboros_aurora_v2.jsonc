@@ -53,5 +53,297 @@
   },
   "“此处会在后续添加片尾动画以及感谢，恭喜通关,80秒后核爆”": {
     "translation": "80秒后核爆"
+  },
+  "起点大门30秒后打开": {
+    "translation": "起点大门30秒后打开",
+    "countdown": 30
+  },
+  "前方大门45秒后打开": {
+    "translation": "前方大门45秒后打开",
+    "countdown": 45
+  },
+  "通道门38秒后打开": {
+    "translation": "通道门38秒后打开",
+    "countdown": 38
+  },
+  "实验路入口20秒后开": {
+    "translation": "实验路入口20秒后开",
+    "countdown": 20
+  },
+  "实验路二门30秒后开": {
+    "translation": "实验路二门30秒后开",
+    "countdown": 30
+  },
+  "实验路侧门30秒后开": {
+    "translation": "实验路侧门30秒后开",
+    "countdown": 30
+  },
+  "实验路上层门40秒后开": {
+    "translation": "实验路上层门40秒后开",
+    "countdown": 40
+  },
+  "实验路通道门20秒后开": {
+    "translation": "实验路通道门20秒后开",
+    "countdown": 20
+  },
+  "实验路电梯门10秒后开": {
+    "translation": "实验路电梯门10秒后开",
+    "countdown": 10
+  },
+  "实验路大门30秒后开": {
+    "translation": "实验路大门30秒后开",
+    "countdown": 30
+  },
+  "实验路前门还有30秒开": {
+    "translation": "实验路前门还有30秒开",
+    "countdown": 30
+  },
+  "实验路后门还有20秒开": {
+    "translation": "实验路后门还有20秒开",
+    "countdown": 20
+  },
+  "实验路激光30秒后关闭": {
+    "translation": "实验路激光30秒后关闭",
+    "countdown": 30
+  },
+  "实验路风口20秒后破开": {
+    "translation": "实验路风口20秒后破开",
+    "countdown": 20
+  },
+  "实验路风道35秒后打通": {
+    "translation": "实验路风道35秒后打通",
+    "countdown": 35
+  },
+  "实验路木板25秒后破开": {
+    "translation": "实验路木板25秒后破开",
+    "countdown": 25
+  },
+  "实验路出口25秒后破开": {
+    "translation": "实验路出口25秒后破开",
+    "countdown": 25
+  },
+  "实验路侧门25秒后打开": {
+    "translation": "实验路侧门25秒后打开",
+    "countdown": 25
+  },
+  "实验路玻璃35秒后破碎": {
+    "translation": "实验路玻璃35秒后破碎",
+    "countdown": 35
+  },
+  "实验路出口20秒后开启": {
+    "translation": "实验路出口20秒后开启",
+    "countdown": 20
+  },
+  "火车路障碍20秒后炸开": {
+    "translation": "火车路障碍20秒后炸开",
+    "countdown": 20
+  },
+  "火车路轨道30秒后打通": {
+    "translation": "火车路轨道30秒后打通",
+    "countdown": 30
+  },
+  "火车路叉车15秒后移开": {
+    "translation": "火车路叉车15秒后移开",
+    "countdown": 15
+  },
+  "火车路铁门20秒后打开": {
+    "translation": "火车路铁门20秒后打开",
+    "countdown": 20
+  },
+  "火车路围栏20秒后炸开": {
+    "translation": "火车路围栏20秒后炸开",
+    "countdown": 20
+  },
+  "火车路护栏30秒后移除": {
+    "translation": "火车路护栏30秒后移除",
+    "countdown": 30
+  },
+  "火车路前门30秒后打开": {
+    "translation": "火车路前门30秒后打开",
+    "countdown": 30
+  },
+  "火车路后门25秒后打开": {
+    "translation": "火车路后门25秒后打开",
+    "countdown": 25
+  },
+  "火车路通道门15秒后开": {
+    "translation": "火车路通道门15秒后开",
+    "countdown": 15
+  },
+  "火车路风道门25秒后开": {
+    "translation": "火车路风道门25秒后开",
+    "countdown": 25
+  },
+  "火车路僵尸侧门15秒开": {
+    "translation": "火车路僵尸侧门15秒开",
+    "countdown": 15
+  },
+  "火车路出口15秒后开放": {
+    "translation": "火车路出口15秒后开放",
+    "countdown": 15
+  },
+  "汇合处大门20秒后打开": {
+    "translation": "汇合处大门20秒后打开",
+    "countdown": 20
+  },
+  "第二道门25秒后打开": {
+    "translation": "第二道门25秒后打开",
+    "countdown": 25
+  },
+  "通道25秒后放行": {
+    "translation": "通道25秒后放行",
+    "countdown": 25
+  },
+  "前方障碍20秒后破开": {
+    "translation": "前方障碍20秒后破开",
+    "countdown": 20
+  },
+  "前方大门24秒后打开": {
+    "translation": "前方大门24秒后打开",
+    "countdown": 24
+  },
+  "通道门25秒后打开": {
+    "translation": "通道门25秒后打开",
+    "countdown": 25
+  },
+  "下层入口20秒后开放": {
+    "translation": "下层入口20秒后开放",
+    "countdown": 20
+  },
+  "下层通道30秒后放行": {
+    "translation": "下层通道30秒后放行",
+    "countdown": 30
+  },
+  "双门30秒后打开": {
+    "translation": "双门30秒后打开",
+    "countdown": 30
+  },
+  "风道入口20秒后打开": {
+    "translation": "风道入口20秒后打开",
+    "countdown": 20
+  },
+  "风道出口35秒后开放": {
+    "translation": "风道出口35秒后开放",
+    "countdown": 35
+  },
+  "前方大门40秒后打开": {
+    "translation": "前方大门40秒后打开",
+    "countdown": 40
+  },
+  "第二道门40秒后打开": {
+    "translation": "第二道门40秒后打开",
+    "countdown": 40
+  },
+  "电梯门40秒后打开": {
+    "translation": "电梯门40秒后打开",
+    "countdown": 40
+  },
+  "电梯15秒后启动": {
+    "translation": "电梯15秒后启动",
+    "countdown": 15
+  },
+  "控制区出口40秒后开放": {
+    "translation": "控制区出口40秒后开放",
+    "countdown": 40
+  },
+  "第二道门30秒后打开": {
+    "translation": "第二道门30秒后打开",
+    "countdown": 30
+  },
+  "通道60秒后放行": {
+    "translation": "通道60秒后放行",
+    "countdown": 60
+  },
+  "前方障碍40秒后破开": {
+    "translation": "前方障碍40秒后破开",
+    "countdown": 40
+  },
+  "通道出口20秒后破开": {
+    "translation": "通道出口20秒后破开",
+    "countdown": 20
+  },
+  "水面40秒后断电": {
+    "translation": "水面40秒后断电",
+    "countdown": 40
+  },
+  "前方障碍30秒后破开": {
+    "translation": "前方障碍30秒后破开",
+    "countdown": 30
+  },
+  "大门25秒后打开": {
+    "translation": "大门25秒后打开",
+    "countdown": 25
+  },
+  "出口10秒后打开": {
+    "translation": "出口10秒后打开",
+    "countdown": 10
+  },
+  "通道门30秒后打开": {
+    "translation": "通道门30秒后打开",
+    "countdown": 30
+  },
+  "控制室大门50秒后打开": {
+    "translation": "控制室大门50秒后打开",
+    "countdown": 50
+  },
+  "发射按钮55秒后启用": {
+    "translation": "发射按钮55秒后启用",
+    "countdown": 55
+  },
+  "控制室出口25秒后打开": {
+    "translation": "控制室出口25秒后打开",
+    "countdown": 25
+  },
+  "撤离通道19秒后打开": {
+    "translation": "撤离通道19秒后打开",
+    "countdown": 19
+  },
+  "第二道门33秒后打开": {
+    "translation": "第二道门33秒后打开",
+    "countdown": 33
+  },
+  "前方大门44秒后打开": {
+    "translation": "前方大门44秒后打开",
+    "countdown": 44
+  },
+  "通道门22秒后打开": {
+    "translation": "通道门22秒后打开",
+    "countdown": 22
+  },
+  "前方障碍22秒后破开": {
+    "translation": "前方障碍22秒后破开",
+    "countdown": 22
+  },
+  "炸药22秒后引爆": {
+    "translation": "炸药22秒后引爆",
+    "countdown": 22
+  },
+  "前方大门60秒后打开": {
+    "translation": "前方大门60秒后打开",
+    "countdown": 60
+  },
+  "通道门40秒后打开": {
+    "translation": "通道门40秒后打开",
+    "countdown": 40
+  },
+  "电梯门50秒后打开": {
+    "translation": "电梯门50秒后打开",
+    "countdown": 50
+  },
+  "护栏52秒后移开": {
+    "translation": "护栏52秒后移开",
+    "countdown": 52
+  },
+  "前方大门33秒后打开": {
+    "translation": "前方大门33秒后打开",
+    "countdown": 33
+  },
+  "撤离大门38秒后打开": {
+    "translation": "撤离大门38秒后打开",
+    "countdown": 38
+  },
+  "停机坪大门19秒后打开": {
+    "translation": "停机坪大门19秒后打开",
+    "countdown": 19
   }
 }
