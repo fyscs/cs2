@@ -160,7 +160,8 @@
     "translation": "**电梯门开了!快进去!**"
   },
   "The elevator will open  in 10 seconds": {
-    "translation": "**电梯门还有10秒开**"
+    "translation": "电梯门10秒后开",
+    "countdown": 10
   },
   "We are blocked by those eletric wires.": {
     "translation": "**我们被那些电线挡住了!**"
@@ -233,5 +234,119 @@
   },
   "<Unknown Radio>Attacker,Blow that damn place now.": {
     "translation": "**<...>各单位注意,现在炸掉那个该死的出口!**"
+  },
+  "stripper: 2026.12.27 补充倒计时提示和添加触发提示 by Kong": {
+    "translation": "Kong补充计时提示"
+  },
+  "准备撤退,5秒后第一道门开启": {
+    "translation": "准备撤退,5秒后开门",
+    "countdown": 5
+  },
+  "下一道门将在30秒后开启": {
+    "translation": "下道门30秒后开",
+    "countdown": 30
+  },
+  "蒸汽将在25秒后停止": {
+    "translation": "蒸汽25秒后停",
+    "countdown": 25
+  },
+  "门将在40秒后开启": {
+    "translation": "门40秒后开",
+    "countdown": 40
+  },
+  "666,有人钻管道了,侧路还有8秒开启": {
+    "translation": "有人钻管,侧路8秒开",
+    "countdown": 8
+  },
+  "电梯门还有15秒开启": {
+    "translation": "电梯门15秒后开",
+    "countdown": 15
+  },
+  "铁板还有15秒破碎": {
+    "translation": "铁板15秒后破",
+    "countdown": 15
+  },
+  "双门将在55秒后开启": {
+    "translation": "双门55秒后开",
+    "countdown": 55
+  },
+  "60秒后撤退": {
+    "translation": "60秒后撤退",
+    "countdown": 60
+  },
+  "准备开枪,5秒": {
+    "translation": "准备开枪,还有5秒",
+    "countdown": 5
+  },
+  "僵尸侧路门将在18秒后开启": {
+    "translation": "僵尸侧门18秒后开",
+    "countdown": 18
+  },
+  "撤退门将在40秒后开启": {
+    "translation": "撤退门40秒后开",
+    "countdown": 40
+  },
+  "僵尸侧路将在10秒后开启": {
+    "translation": "僵尸侧路10秒后开",
+    "countdown": 10
+  },
+  "僵尸侧路将在15秒后开启": {
+    "translation": "僵尸侧路15秒后开",
+    "countdown": 15
+  },
+  "电力将在40秒后关闭": {
+    "translation": "电力40秒后关闭",
+    "countdown": 40
+  },
+  "门将在10秒后开启": {
+    "translation": "门10秒后开",
+    "countdown": 10
+  },
+  "撤离大门将在20秒后开启": {
+    "translation": "撤离大门20秒后开",
+    "countdown": 20
+  },
+  "板子将在35秒后破碎": {
+    "translation": "板子35秒后破",
+    "countdown": 35
+  },
+  "准备撤退,10秒": {
+    "translation": "准备撤退,还有10秒",
+    "countdown": 10
+  },
+  "电梯井的门将在60秒后开启": {
+    "translation": "电梯井门60秒后开",
+    "countdown": 60
+  },
+  "门将在60秒后开启": {
+    "translation": "门60秒后开",
+    "countdown": 60
+  },
+  "地板将在40秒后破碎": {
+    "translation": "地板40秒后破",
+    "countdown": 40
+  },
+  "升降门将在40秒后缓慢开启": {
+    "translation": "升降门40秒后缓开",
+    "countdown": 40
+  },
+  "卷帘门将在20秒后开启": {
+    "translation": "卷帘门20秒后开",
+    "countdown": 20
+  },
+  "箱子将在30秒后破碎": {
+    "translation": "箱子30秒后破",
+    "countdown": 30
+  },
+  "撤退卷帘门将在10秒后开启": {
+    "translation": "撤退卷帘门10秒后开",
+    "countdown": 10
+  },
+  "门将在35秒后开启": {
+    "translation": "门35秒后开",
+    "countdown": 35
+  },
+  ">人类卡传送处死已启用.<": {
+    "translation": "人类卡传送将被处死"
   }
 }
