@@ -25,16 +25,12 @@
     {
       "iterator": "eye_door_counter",
       "hitbox": "eye_door_break",
-      "display": "Eye Door",
-      "counter": "eye_door_counter",
-      "backup": ""
+      "display": "Eye Door"
     },
     {
       "iterator": "boss_per",
       "hitbox": "Boss_break",
-      "display": "Eye",
-      "counter": "boss_per",
-      "backup": ""
+      "display": "Eye"
     }
   ]
 }
