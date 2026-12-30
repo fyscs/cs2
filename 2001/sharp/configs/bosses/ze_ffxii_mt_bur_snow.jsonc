@@ -40,14 +40,14 @@
     {
       "iterator": "BehemothRed_Boss_Attack_HP1",
       "counter": "BehemothRed_Boss_Attack_HP2",
-      "mass": 224,
+      "mass": 104,
       "hitbox": "BehemothRed_Boss_Attack_Body",
       "display": "铁巨人"
     },
     {
       "iterator": "shadowkeeper_boss_attack_hp1",
       "counter": "shadowkeeper_boss_attack_hp2",
-      "mass": 225,
+      "mass": 128,
       "hitbox": "shadowkeeper_boss_func_physbox",
       "display": "暗影守卫 (1/2)"
     },
@@ -59,7 +59,7 @@
     {
       "iterator": "Gabranth_boss2_attack_HP1",
       "counter": "Gabranth_boss2_attack_HP2",
-      "mass": 179,
+      "mass": 95,
       "hitbox": "Gabranth_boss2_Hitbox",
       "display": "加布拉斯 (1/2)"
     },
