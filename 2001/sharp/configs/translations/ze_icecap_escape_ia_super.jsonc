@@ -110,7 +110,7 @@
     "translation": "***最后的船将在30秒后离开***"
   },
   "***Final Boat leaving in 5secs.***": {
-    "translation": "***最后的船5秒后离开***"
+    "translation": "最后的船5秒后离开"
   },
   "***WashTub leaving in 65secs.***": {
     "translation": "***洗衣盆将在65秒后离开***"
@@ -233,118 +233,118 @@
     "translation": "<< 御坂美琴的电磁炮将会在拾取其他神器后失效 >>"
   },
   "*** First teleport opening in 5secs": {
-    "translation": "***第一传送5秒后开启***"
+    "translation": "第一传送5秒后开启"
   },
   "*** Second teleport opening in 5secs": {
-    "translation": "***第二传送5秒后开启***"
+    "translation": "第二传送5秒后开启"
   },
   "++最终岛屿冰地板10s后破碎++": {
-    "translation": "++最终岛冰地板10秒后破碎++"
+    "translation": "最终岛屿冰地板10秒后破碎"
   },
   "<<有人已经接触了终点，其他人失败了>>": {
-    "translation": "<<有人抵达终点,其余人失败>>"
+    "translation": "有人已抵达终点,其他人失败"
   },
   ">第一个到达终点的人将会胜出!<": {
-    "translation": ">第一个到达终点的人将会胜出!<"
+    "translation": "第一个到达终点的人将会胜出"
   },
   "<<< 3s后开门 >>>": {
-    "translation": "<<< 3秒后开门 >>>"
+    "translation": "3秒后开门"
   },
   ">米那斯提力斯模式...<": {
-    "translation": ">米那斯提力斯模式...<"
+    "translation": "米那斯提力斯模式"
   },
   ">大门已开 前往米那斯提力斯山顶 存活85秒<": {
-    "translation": ">门已开,前往山顶存活85秒<"
+    "translation": "大门已开,前往山顶存活85秒"
   },
   ">背水一战！<": {
-    "translation": ">背水一战!<"
+    "translation": "背水一战"
   },
   ">这是最后的时刻 如此激烈的战斗此生未见！<": {
-    "translation": ">最后时刻,前所未有的激战!<"
+    "translation": "这是最后时刻,前所未有的激战"
   },
   ">底层的所有人都会在15秒后被兽人大军淹没<": {
-    "translation": ">底层15秒后被兽人淹没<"
+    "translation": "底层所有人15秒后被兽人淹没"
   },
   ">我们被困住了！为了你的生命而战<": {
-    "translation": ">我们被困住了!为生命而战<"
+    "translation": "我们被困住了,为了生命而战"
   },
   ">你成功征服了这个模式，恭喜！<": {
-    "translation": ">你征服了这个模式,恭喜!<"
+    "translation": "你成功征服了这个模式,恭喜"
   },
   ">上古卷轴模式...<": {
-    "translation": ">上古卷轴模式...<"
+    "translation": "上古卷轴模式"
   },
   ">奥杜因出现在雪漫城外<": {
-    "translation": ">奥杜因出现在雪漫城外<"
+    "translation": "奥杜因出现在雪漫城外"
   },
   ">我们需要告知雪漫城主关于龙的消息!<": {
-    "translation": ">需告知雪漫城主龙的消息!<"
+    "translation": "我们需要告知雪漫城主龙的消息"
   },
   ">传送魔法准备好了 快进传送门！<": {
-    "translation": ">传送魔法就绪,快进传送门!<"
+    "translation": "传送魔法准备好了,快进传送门"
   },
   ">你击败了奥杜因<": {
-    "translation": ">你击败了奥杜因<"
+    "translation": "你击败了奥杜因"
   },
   ">快跑到米德大厅！<": {
-    "translation": ">快跑到米德大厅!<"
+    "translation": "快跑到米德大厅"
   },
   ">我们没有退路了 等待二乃的传送魔法！<": {
-    "translation": ">无路可退,等待二乃传送!<"
+    "translation": "无路可退,等待二乃的传送魔法"
   },
   ">竞技模式...<": {
-    "translation": ">竞技模式...<"
+    "translation": "竞技模式"
   },
   ">Boss战模式...<": {
-    "translation": ">Boss战模式...<"
+    "translation": "Boss战模式"
   },
   "++Admin choose Competitive mode++": {
-    "translation": "[管理员] 选择 竞技模式"
+    "translation": "管理员选择竞技模式"
   },
   "++管理员为下回合选择了龙门山模式++": {
-    "translation": "[管理员] 选择 龙门山模式"
+    "translation": "管理员选择龙门山模式"
   },
   "++Admin choose ZM mode++": {
-    "translation": "[管理员] 选择 超级大逃亡"
+    "translation": "管理员选择超级大逃亡"
   },
   "++Admin choose Hero mode++": {
-    "translation": "[管理员] 选择 英雄模式"
+    "translation": "管理员选择英雄模式"
   },
   "++Admin choose Minas mode++": {
-    "translation": "[管理员] 选择 米那斯模式"
+    "translation": "管理员选择米那斯模式"
   },
   "++Admin choose TESV mode++": {
-    "translation": "[管理员] 选择 上古卷轴模式"
+    "translation": "管理员选择上古卷轴模式"
   },
   ">超级大逃亡...<": {
-    "translation": ">超级大逃亡...<"
+    "translation": "超级大逃亡"
   },
   ">皮肤们分散在地图各处<": {
-    "translation": ">皮肤们分散在地图各处<"
+    "translation": "皮肤们分散在地图各处"
   },
   ">找到他们并且存活300s吧<": {
-    "translation": ">找到他们并存活300秒<"
+    "translation": "找到他们并且存活300秒"
   },
   ">核爆还剩下180s<": {
-    "translation": ">核爆还剩180秒<"
+    "translation": "核爆还剩180秒"
   },
   ">核爆还剩下90s<": {
-    "translation": ">核爆还剩90秒<"
+    "translation": "核爆还剩90秒"
   },
   ">核爆还剩下50s<": {
-    "translation": ">核爆还剩50秒<"
+    "translation": "核爆还剩50秒"
   },
   ">核爆...<": {
-    "translation": ">核爆...<"
+    "translation": "核爆"
   },
   "++管理员选择了真随机模式++": {
-    "translation": "[管理员] 选择 真随机模式"
+    "translation": "管理员选择真随机模式"
   },
   ">真随机皮肤...<": {
-    "translation": ">真随机皮肤...<"
+    "translation": "真随机皮肤"
   },
   ">模式仍在测试，如有bug请立即重启回合<": {
-    "translation": ">测试中,有bug请重启回合<"
+    "translation": "模式测试中,有bug请重启回合"
   },
   "大蛇选择当虐市区": {
     "translation": "大蛇选择当虐市区"
@@ -359,16 +359,16 @@
     "translation": "六六六虐市区这能输?"
   },
   "++管理员选择了终极克隆++": {
-    "translation": "[管理员] 选择 终极克隆模式"
+    "translation": "管理员选择终极克隆模式"
   },
   ">走得快的有奖励,走的慢的有惩罚<": {
-    "translation": ">跑得快有奖励,慢的有惩罚<"
+    "translation": "走得快有奖励,走得慢有惩罚"
   },
   "<<< 8s后开门 >>>": {
-    "translation": "<<< 8秒后开门 >>>"
+    "translation": "8秒后开门"
   },
   "<<< 10s后僵尸开门 >>>": {
-    "translation": "<<< 10秒后僵尸开门 >>>"
+    "translation": "10秒后僵尸开门"
   },
   "【刀色提示】红刀扣血，蓝刀回血。": {
     "translation": "刀色:红刀扣血,蓝刀回血"
@@ -377,6 +377,6 @@
     "translation": "刀色:绿减速两成,紫定身三秒"
   },
   ">终极克隆...<": {
-    "translation": ">终极克隆...<"
+    "translation": "终极克隆"
   }
 }
