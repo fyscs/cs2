@@ -6191,6 +6191,15 @@
     "requiredOnline": -1,
     "requiredPlayers": 40
   },
+  "ze_toyworld_remix_cs2": {
+    "admin": false,
+    "certainTimes": [-1],
+    "cooldown": 80,
+    "nomination": true,
+    "price": 450,
+    "requiredOnline": -1,
+    "requiredPlayers": 35
+  },
   "ze_traak_p": {
     "admin": false,
     "certainTimes": [-1],
