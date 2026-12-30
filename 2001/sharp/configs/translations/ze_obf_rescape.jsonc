@@ -11,7 +11,7 @@
 
 {
   "<<< A wild Noniking came out!!! >>>": {
-    "translation": "**太美丽了年糕王,诶呀这不nino吗? **"
+    "translation": "野生的Noniking出现了!"
   },
   "Last Fight <<< 10 >>>": {
     "translation": "**最后一舞,坚持10秒!**",
@@ -22,7 +22,7 @@
     "blocked": true
   },
   "Zombie Advance": {
-    "translation": "**僵尸:嘟嘟嘟嘟嘟嘟嘟嘟~~~**"
+    "translation": "僵尸发起进攻!"
   },
   "DOOR OPEN  <<< 20 >>>": {
     "translation": "**门开还有20秒**",
@@ -79,7 +79,7 @@
     "translation": "**电梯门正在打开..**"
   },
   "Zombies advance!": {
-    "translation": "**僵尸:嘟嘟嘟嘟嘟嘟嘟嘟~~~**"
+    "translation": "僵尸发起进攻!"
   },
   "RUN": {
     "translation": "**快跑!**"
@@ -88,7 +88,7 @@
     "translation": "**电梯门开了...**"
   },
   "The elevator door will reopen in 30 seconds": {
-    "translation": "**电梯门将在30秒后再次打开**",
+    "translation": "电梯门30秒后重新打开",
     "countdown": 30
   },
   "Defend 40 seconds  !": {
@@ -101,32 +101,20 @@
   "Good Luck !": {
     "translation": "**祝你好运!**"
   },
-  "<Unkown Radio> Leave this place, Find me on the edge of the world": {
-    "translation": "**<...>想办法离开这里,开始我们的旅程吧**"
-  },
-  "<Unkown Radio> It's time to wake up, soldiers with a burning heart": {
-    "translation": "**<...>是时候振作起来了,怀有炽热之心的士兵们啊**"
-  },
-  "<Unkown Radio> The world is in chaos": {
-    "translation": "**<...>世界已处于水深火热之中...**"
-  },
-  "<Unkown Radio> ... ...": {
-    "translation": "**<...> ... ...**"
-  },
   "Special thank for ClouNine & Trazix for Updated helps": {
-    "translation": "**十分感谢 ClouNine & Trazix 对于更新的帮助**"
+    "translation": "谢ClouNine&Trazix"
   },
   "CSGO Port & Update by Nino": {
-    "translation": "**csgo移植 & 更新 by Nino**"
+    "translation": "CSGO移植和更新:Nino"
   },
   "Map by Trazix & How Super Terrible": {
-    "translation": "**地图制作: Trazix & How Super Terrible**"
+    "translation": "地图作者:Trazix和HST"
   },
   "Welcome on Objective Fire Rescape": {
     "translation": "**行动代号:浴火重生**"
   },
   "CS2 Port by @Seth": {
-    "translation": "**CS2版本移植:@Seth**"
+    "translation": "CS2移植:@Seth"
   },
   "shoot the wall!": {
     "translation": "**快把墙打碎!**"
@@ -213,27 +201,6 @@
   },
   "The glass is going to break!": {
     "translation": "**玻璃就要碎了...**"
-  },
-  "<Unknown Radio>Yes,that it!Keep running!": {
-    "translation": "**<...>对,就是这样!保持移动!**"
-  },
-  "<Unknown Radio>Once you get outside,all will be safe!": {
-    "translation": "**<...>一旦你出去了,一切都会安全的!**"
-  },
-  "<Unknown Radio>We gonna to rescue other squad first,Come on!": {
-    "translation": "**<...>我们要先营救别的小队,来吧!**"
-  },
-  "<Unknown Radio>It's call Objective Filth,Sounds familiar huh?": {
-    "translation": "**<...>他们称之为filth小队,听起来很熟悉吧?**"
-  },
-  "<Unknown Radio>..Vertigo?...": {
-    "translation": "**<...>..Vertigo小队?...**"
-  },
-  "<Unknown Radio>Trust me,You won't want to hear about it.": {
-    "translation": "**<...>信我,你不想听到这个消息的.**"
-  },
-  "<Unknown Radio>Attacker,Blow that damn place now.": {
-    "translation": "**<...>各单位注意,现在炸掉那个该死的出口!**"
   },
   "stripper: 2026.12.27 补充倒计时提示和添加触发提示 by Kong": {
     "translation": "Kong补充计时提示"
