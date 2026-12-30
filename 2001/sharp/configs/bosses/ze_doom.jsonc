@@ -27,6 +27,7 @@
       "hitbox": "Bosshitbox",
       "counter": "boss_hp_iterations",
       "backup": "boss_health_init",
+      "reverse": true,
       "display": "Boss"
     }
   ]
