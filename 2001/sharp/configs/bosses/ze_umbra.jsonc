@@ -60,25 +60,20 @@
     {
       "iterator": "andre_health_count",
       "hitbox": "andre_Hitbox",
-      "mass": 130,
       "display": "Andre"
     },
     {
       "iterator": "phase2_sk_health",
       "hitbox": "phase_2_sk_phyxbox",
-      "mass": 22,
+      "mass": 27,
       "counter": "phase2_sk_segment",
       "display": "phase_2_sk"
     }
   ],
   "Monsters": [
     {
-      "identity": "15201",
+      "identity": "15192",
       "display": "宝箱怪"
-    },
-    {
-      "identity": "15261",
-      "display": "蛇人"
     },
     {
       "identity": "15142",
@@ -115,10 +110,6 @@
     {
       "identity": "15251",
       "display": "异形"
-    },
-    {
-      "identity": "12767",
-      "display": "蠕虫"
     }
   ]
 }
