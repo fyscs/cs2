@@ -65,16 +65,8 @@
   ],
   "Monsters": [
     {
-      "identity": "143386",
-      "display": "黑骑士"
-    },
-    {
       "identity": "145197",
       "display": "软泥怪"
-    },
-    {
-      "identity": "143384",
-      "display": "黑骑士"
     },
     {
       "display": "野猪",
