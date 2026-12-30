@@ -1,0 +1,215 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "*** flame element***": {
+    "translation": "火元素"
+  },
+  "*** wait for 20 sec***": {
+    "translation": "等待20秒",
+    "countdown": 20
+  },
+  "*** wait for 30 sec***": {
+    "translation": "等待30秒",
+    "countdown": 30
+  },
+  "***Abyssal ring***": {
+    "translation": "深渊之环"
+  },
+  "***Blaze Slam***": {
+    "translation": "烈焰重击"
+  },
+  "***Curse of Darkness***": {
+    "translation": "黑暗诅咒"
+  },
+  "***Dark Restraint***": {
+    "translation": "黑暗束缚"
+  },
+  "***Dark Spirits***": {
+    "translation": "暗灵"
+  },
+  "***Flame Grate***": {
+    "translation": "火焰格栅"
+  },
+  "***Flame Ring Prelude***": {
+    "translation": "火环前奏"
+  },
+  "***Frozen Prison***": {
+    "translation": "冰牢"
+  },
+  "***Gnomes's blessing***": {
+    "translation": "诺姆的祝福"
+  },
+  "***Magic Forzen***": {
+    "translation": "魔法冰封"
+  },
+  "***Meteor Fall II***": {
+    "translation": "陨石坠落 二式"
+  },
+  "***Meteor Fall***": {
+    "translation": "陨石坠落"
+  },
+  "***Molten Barrage***": {
+    "translation": "熔岩弹幕"
+  },
+  "***Shadow Abduciton***": {
+    "translation": "暗影掳掠"
+  },
+  "***Shadow Barrier***": {
+    "translation": "暗影屏障"
+  },
+  "***Shadow Flame***": {
+    "translation": "暗影烈焰"
+  },
+  "***Shadow Summon***": {
+    "translation": "暗影召唤"
+  },
+  "***Shield of Darkness***": {
+    "translation": "黑暗之盾"
+  },
+  "***Undine's blessing***": {
+    "translation": "温蒂妮的祝福"
+  },
+  "***Veil of Darkness***": {
+    "translation": "黑暗帷幕"
+  },
+  "***Wildfire***": {
+    "translation": "野火"
+  },
+  "***aeolain erosion****": {
+    "translation": "风蚀"
+  },
+  "***collapse***": {
+    "translation": "崩塌"
+  },
+  "***dustknock***": {
+    "translation": "沙尘击退"
+  },
+  "***earth orb***": {
+    "translation": "大地之球"
+  },
+  "***earth shock***": {
+    "translation": "大地冲击"
+  },
+  "***earthdust***": {
+    "translation": "尘土飞扬"
+  },
+  "***earthquake***": {
+    "translation": "地震"
+  },
+  "***firesea***": {
+    "translation": "火海"
+  },
+  "***flamestamp***": {
+    "translation": "烈焰践踏"
+  },
+  "***gale cataclysm***": {
+    "translation": "风暴浩劫"
+  },
+  "***icefall***": {
+    "translation": "落冰"
+  },
+  "***poisonwater***": {
+    "translation": "毒水"
+  },
+  "***ruinflame***": {
+    "translation": "毁灭之焰"
+  },
+  "***salamander is awakening...*": {
+    "translation": "沙罗曼达正在苏醒..."
+  },
+  "***snowstorm***": {
+    "translation": "暴风雪"
+  },
+  "***surge***": {
+    "translation": "巨浪"
+  },
+  "***tempest ring***": {
+    "translation": "风暴之环"
+  },
+  "***thunder generate***": {
+    "translation": "落雷"
+  },
+  "***ultflame***": {
+    "translation": "终极烈焰"
+  },
+  "***wait for 10 sec***": {
+    "translation": "等待10秒",
+    "countdown": 10
+  },
+  "***wait for 12 sec***": {
+    "translation": "等待12秒",
+    "countdown": 12
+  },
+  "***wait for 15 sec***": {
+    "translation": "等待15秒",
+    "countdown": 15
+  },
+  "***wait for 20 sec***": {
+    "translation": "等待20秒",
+    "countdown": 20
+  },
+  "***wait for 25 sec***": {
+    "translation": "等待25秒",
+    "countdown": 25
+  },
+  "***wait for 30 sec***": {
+    "translation": "等待30秒",
+    "countdown": 30
+  },
+  "***wait for 35 sec***": {
+    "translation": "等待35秒",
+    "countdown": 35
+  },
+  "***wait for 50 sec***": {
+    "translation": "等待50秒",
+    "countdown": 50
+  },
+  "***waterpush***": {
+    "translation": "水流击退"
+  },
+  "***windcycle***": {
+    "translation": "旋风"
+  },
+  "***windpull***": {
+    "translation": "强风吸附"
+  },
+  "***windrage***": {
+    "translation": "狂风怒号"
+  },
+  "stage1": {
+    "translation": "第一关"
+  },
+  "stage2": {
+    "translation": "第二关"
+  },
+  "stage3": {
+    "translation": "第三关"
+  },
+  "stage4": {
+    "translation": "第四关"
+  },
+  "stage5": {
+    "translation": "第五关"
+  },
+  "提示:指挥可输入@指挥/@leader查看神器hud": {
+    "translation": "输入 @指挥 或 @leader 查看神器面板"
+  },
+  "提示:指挥可输入@辞职/@resign退出神器hud": {
+    "translation": "输入 @辞职 或 @resign 退出神器面板"
+  },
+  "提示:玩家可输入skill查看神器效果": {
+    "translation": "输入 skill 查看神器效果"
+  },
+  "有一名玩家抵达终点，关闭自动连跳，并传送所有玩家": {
+    "translation": "已有玩家抵达终点, 关闭自动连跳并传送所有玩家"
+  }
+}
