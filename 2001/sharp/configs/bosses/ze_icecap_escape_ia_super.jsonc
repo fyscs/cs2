@@ -30,8 +30,36 @@
   ],
   "Monsters": [
     {
+      "identity": "4953",
+      "display": "高达"
+    },
+    {
+      "identity": "4964",
+      "display": "龙裔"
+    },
+    {
+      "identity": "4996",
+      "display": "Misaka"
+    },
+    {
+      "identity": "5000",
+      "display": "暗影高达"
+    },
+    {
+      "identity": "5153",
+      "display": "魔神"
+    },
+    {
       "identity": "5222",
       "display": "铠之巨人"
+    },
+    {
+      "identity": "5260",
+      "display": "涅普顿"
+    },
+    {
+      "identity": "5301",
+      "display": "甘道夫"
     },
     {
       "identity": "5325",
@@ -58,12 +86,12 @@
       "display": "小学生"
     },
     {
-      "identity": "5515",
+      "identity": "5525",
       "display": "狼人"
     },
     {
-      "identity": "5525",
-      "display": "狼人2"
+      "identity": "5820",
+      "display": "桐人Pro"
     },
     {
       "identity": "6067",
@@ -78,8 +106,80 @@
       "display": "Xt300"
     },
     {
+      "identity": "6544",
+      "display": "哈桑"
+    },
+    {
+      "identity": "6809",
+      "display": "黑崎一护"
+    },
+    {
+      "identity": "6959",
+      "display": "炭治郎"
+    },
+    {
       "identity": "7312",
       "display": "巴哈姆特"
+    },
+    {
+      "identity": "7390",
+      "display": "羽毛笔"
+    },
+    {
+      "identity": "7437",
+      "display": "克劳德"
+    },
+    {
+      "identity": "7804",
+      "display": "菲琳"
+    },
+    {
+      "identity": "8075",
+      "display": "蒂法"
+    },
+    {
+      "identity": "8437",
+      "display": "卫宫士郎"
+    },
+    {
+      "identity": "9281",
+      "display": "克隆暗影高达1"
+    },
+    {
+      "identity": "9385",
+      "display": "克隆暗影高达2"
+    },
+    {
+      "identity": "9489",
+      "display": "克隆暗影高达3"
+    },
+    {
+      "identity": "9593",
+      "display": "克隆暗影高达4"
+    },
+    {
+      "identity": "9697",
+      "display": "克隆暗影高达5"
+    },
+    {
+      "identity": "9801",
+      "display": "克隆暗影高达6"
+    },
+    {
+      "identity": "9905",
+      "display": "克隆暗影高达7"
+    },
+    {
+      "identity": "10009",
+      "display": "克隆暗影高达8"
+    },
+    {
+      "identity": "10113",
+      "display": "克隆暗影高达9"
+    },
+    {
+      "identity": "10217",
+      "display": "克隆暗影高达10"
     }
   ]
 }
