@@ -24,14 +24,14 @@
   "Counters": [
     {
       "iterator": "lv1_boss_counter_small",
-      "mass": 70,
+      "mass": 40,
       "counter": "lv1_boss_counter_big",
       "hitbox": "lv1_boss_hitbox",
       "display": "Level1"
     },
     {
       "iterator": "lv4_boss_counter_small",
-      "mass": 77,
+      "mass": 60,
       "counter": "lv4_boss_counter_big",
       "hitbox": "lv4_boss_hitbox",
       "display": "阳光彩虹小白马"
