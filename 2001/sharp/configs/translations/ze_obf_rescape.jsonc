@@ -253,6 +253,10 @@
     "translation": "撤退门40秒后开",
     "countdown": 40
   },
+  "僵尸侧路将在5秒后开启": {
+    "translation": "僵尸侧路5秒后开",
+    "countdown": 5
+  },
   "僵尸侧路将在10秒后开启": {
     "translation": "僵尸侧路10秒后开",
     "countdown": 10
@@ -297,8 +301,8 @@
     "translation": "升降门40秒后缓开",
     "countdown": 40
   },
-  "卷帘门将在20秒后开启": {
-    "translation": "卷帘门20秒后开",
+  "撤退卷帘门将在20秒后开启": {
+    "translation": "撤退卷帘门20秒后开",
     "countdown": 20
   },
   "箱子将在30秒后破碎": {
