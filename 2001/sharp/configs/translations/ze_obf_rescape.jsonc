@@ -11,7 +11,7 @@
 
 {
   "<<< A wild Noniking came out!!! >>>": {
-    "translation": "**太美丽了年糕王,诶呀这不nino吗? **"
+    "translation": "野生的Noniking出现了!"
   },
   "Last Fight <<< 10 >>>": {
     "translation": "**最后一舞,坚持10秒!**",
@@ -22,7 +22,7 @@
     "blocked": true
   },
   "Zombie Advance": {
-    "translation": "**僵尸:嘟嘟嘟嘟嘟嘟嘟嘟~~~**"
+    "translation": "僵尸发起进攻!"
   },
   "DOOR OPEN  <<< 20 >>>": {
     "translation": "**门开还有20秒**",
@@ -79,7 +79,7 @@
     "translation": "**电梯门正在打开..**"
   },
   "Zombies advance!": {
-    "translation": "**僵尸:嘟嘟嘟嘟嘟嘟嘟嘟~~~**"
+    "translation": "僵尸发起进攻!"
   },
   "RUN": {
     "translation": "**快跑!**"
@@ -88,7 +88,7 @@
     "translation": "**电梯门开了...**"
   },
   "The elevator door will reopen in 30 seconds": {
-    "translation": "**电梯门将在30秒后再次打开**",
+    "translation": "电梯门30秒后重新打开",
     "countdown": 30
   },
   "Defend 40 seconds  !": {
@@ -101,32 +101,20 @@
   "Good Luck !": {
     "translation": "**祝你好运!**"
   },
-  "<Unkown Radio> Leave this place, Find me on the edge of the world": {
-    "translation": "**<...>想办法离开这里,开始我们的旅程吧**"
-  },
-  "<Unkown Radio> It's time to wake up, soldiers with a burning heart": {
-    "translation": "**<...>是时候振作起来了,怀有炽热之心的士兵们啊**"
-  },
-  "<Unkown Radio> The world is in chaos": {
-    "translation": "**<...>世界已处于水深火热之中...**"
-  },
-  "<Unkown Radio> ... ...": {
-    "translation": "**<...> ... ...**"
-  },
   "Special thank for ClouNine & Trazix for Updated helps": {
-    "translation": "**十分感谢 ClouNine & Trazix 对于更新的帮助**"
+    "translation": "谢ClouNine&Trazix"
   },
   "CSGO Port & Update by Nino": {
-    "translation": "**csgo移植 & 更新 by Nino**"
+    "translation": "CSGO移植和更新:Nino"
   },
   "Map by Trazix & How Super Terrible": {
-    "translation": "**地图制作: Trazix & How Super Terrible**"
+    "translation": "地图作者:Trazix和HST"
   },
   "Welcome on Objective Fire Rescape": {
     "translation": "**行动代号:浴火重生**"
   },
   "CS2 Port by @Seth": {
-    "translation": "**CS2版本移植:@Seth**"
+    "translation": "CS2移植:@Seth"
   },
   "shoot the wall!": {
     "translation": "**快把墙打碎!**"
@@ -160,7 +148,8 @@
     "translation": "**电梯门开了!快进去!**"
   },
   "The elevator will open  in 10 seconds": {
-    "translation": "**电梯门还有10秒开**"
+    "translation": "电梯门10秒后开",
+    "countdown": 10
   },
   "We are blocked by those eletric wires.": {
     "translation": "**我们被那些电线挡住了!**"
@@ -213,25 +202,122 @@
   "The glass is going to break!": {
     "translation": "**玻璃就要碎了...**"
   },
-  "<Unknown Radio>Yes,that it!Keep running!": {
-    "translation": "**<...>对,就是这样!保持移动!**"
+  "stripper: 2026.12.27 补充倒计时提示和添加触发提示 by Kong": {
+    "translation": "Kong补充计时提示"
   },
-  "<Unknown Radio>Once you get outside,all will be safe!": {
-    "translation": "**<...>一旦你出去了,一切都会安全的!**"
+  "准备撤退,5秒后第一道门开启": {
+    "translation": "准备撤退,5秒后开门",
+    "countdown": 5
   },
-  "<Unknown Radio>We gonna to rescue other squad first,Come on!": {
-    "translation": "**<...>我们要先营救别的小队,来吧!**"
+  "下一道门将在30秒后开启": {
+    "translation": "下道门30秒后开",
+    "countdown": 30
   },
-  "<Unknown Radio>It's call Objective Filth,Sounds familiar huh?": {
-    "translation": "**<...>他们称之为filth小队,听起来很熟悉吧?**"
+  "蒸汽将在25秒后停止": {
+    "translation": "蒸汽25秒后停",
+    "countdown": 25
   },
-  "<Unknown Radio>..Vertigo?...": {
-    "translation": "**<...>..Vertigo小队?...**"
+  "门将在40秒后开启": {
+    "translation": "门40秒后开",
+    "countdown": 40
   },
-  "<Unknown Radio>Trust me,You won't want to hear about it.": {
-    "translation": "**<...>信我,你不想听到这个消息的.**"
+  "666,有人钻管道了,侧路还有8秒开启": {
+    "translation": "有人钻管,侧路8秒开",
+    "countdown": 8
   },
-  "<Unknown Radio>Attacker,Blow that damn place now.": {
-    "translation": "**<...>各单位注意,现在炸掉那个该死的出口!**"
+  "电梯门还有15秒开启": {
+    "translation": "电梯门15秒后开",
+    "countdown": 15
+  },
+  "铁板还有15秒破碎": {
+    "translation": "铁板15秒后破",
+    "countdown": 15
+  },
+  "双门将在55秒后开启": {
+    "translation": "双门55秒后开",
+    "countdown": 55
+  },
+  "60秒后撤退": {
+    "translation": "60秒后撤退",
+    "countdown": 60
+  },
+  "准备开枪,5秒": {
+    "translation": "准备开枪,还有5秒",
+    "countdown": 5
+  },
+  "僵尸侧路门将在18秒后开启": {
+    "translation": "僵尸侧门18秒后开",
+    "countdown": 18
+  },
+  "撤退门将在40秒后开启": {
+    "translation": "撤退门40秒后开",
+    "countdown": 40
+  },
+  "僵尸侧路将在5秒后开启": {
+    "translation": "僵尸侧路5秒后开",
+    "countdown": 5
+  },
+  "僵尸侧路将在10秒后开启": {
+    "translation": "僵尸侧路10秒后开",
+    "countdown": 10
+  },
+  "僵尸侧路将在15秒后开启": {
+    "translation": "僵尸侧路15秒后开",
+    "countdown": 15
+  },
+  "电力将在40秒后关闭": {
+    "translation": "电力40秒后关闭",
+    "countdown": 40
+  },
+  "门将在10秒后开启": {
+    "translation": "门10秒后开",
+    "countdown": 10
+  },
+  "撤离大门将在20秒后开启": {
+    "translation": "撤离大门20秒后开",
+    "countdown": 20
+  },
+  "板子将在35秒后破碎": {
+    "translation": "板子35秒后破",
+    "countdown": 35
+  },
+  "准备撤退,10秒": {
+    "translation": "准备撤退,还有10秒",
+    "countdown": 10
+  },
+  "电梯井的门将在60秒后开启": {
+    "translation": "电梯井门60秒后开",
+    "countdown": 60
+  },
+  "门将在60秒后开启": {
+    "translation": "门60秒后开",
+    "countdown": 60
+  },
+  "地板将在40秒后破碎": {
+    "translation": "地板40秒后破",
+    "countdown": 40
+  },
+  "升降门将在40秒后缓慢开启": {
+    "translation": "升降门40秒后缓开",
+    "countdown": 40
+  },
+  "撤退卷帘门将在20秒后开启": {
+    "translation": "撤退卷帘门20秒后开",
+    "countdown": 20
+  },
+  "箱子将在30秒后破碎": {
+    "translation": "箱子30秒后破",
+    "countdown": 30
+  },
+  "撤退卷帘门将在10秒后开启": {
+    "translation": "撤退卷帘门10秒后开",
+    "countdown": 10
+  },
+  "门将在35秒后开启": {
+    "translation": "门35秒后开",
+    "countdown": 35
+  },
+  ">人类卡传送处死已启用.<": {
+    "translation": "人类卡传送将被处死"
   }
 }
