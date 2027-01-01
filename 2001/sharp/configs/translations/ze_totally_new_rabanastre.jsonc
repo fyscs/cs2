@@ -1,0 +1,234 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  "< Boss fight starts in 10 seconds... >": {
+    "translation": "Boss战还有10秒开始..."
+  },
+  "< You must to kill all the zombies to win >": {
+    "translation": "必须清理剩余的僵尸..."
+  },
+  "< Congratulations! You have beaten Trial mode! >": {
+    "translation": "恭喜通过试炼模式!"
+  },
+  "< Defend until the final gate opens! >": {
+    "translation": "最后的门即将打开"
+  },
+  "< 5 seconds >": {
+    "translation": "还有5秒",
+    "blocked": true
+  },
+  "< A random gate will open in 30 seconds >": {
+    "translation": "随机路径30秒后打开"
+  },
+  "< The gate will open in 35 seconds >": {
+    "translation": "大门还有35秒打开"
+  },
+  "< The gate will open in 30 seconds >": {
+    "translation": "大门还有30秒打开"
+  },
+  "< Nades deal extra damage >": {
+    "translation": "使用[手雷]造成更多伤害"
+  },
+  "< ZM Mode >": {
+    "translation": "<< ZM模式 <<"
+  },
+  "< Trial Mode >": {
+    "translation": "<< 试炼模式 <<"
+  },
+  "< Hard Mode >": {
+    "translation": "<< 困难模式 <<"
+  },
+  "< Extreme Mode >": {
+    "translation": "<< 极限模式 <<"
+  },
+  "< SandMonster has been defeated! Get back to Rabanastre >": {
+    "translation": "亡灵已被击败,快回到拉巴纳斯塔去"
+  },
+  "< Normal Mode >": {
+    "translation": "<< 普通模式 <<"
+  },
+  "< The path will clear in 30 seconds >": {
+    "translation": "道路30秒后开放"
+  },
+  "< The path will clear in 20 seconds >": {
+    "translation": "道路20秒后开放"
+  },
+  "< The fight with Zeromus will begin in 10 seconds >": {
+    "translation": "与[泽罗姆斯]的战斗10秒后开始"
+  },
+  "< Zeromus has been defeated... let's get out of Lowtown >": {
+    "translation": "[泽罗姆斯]已被击败,离开下城"
+  },
+  "< ZE_RABANASTRE_ROYAL >": {
+    "translation": "失落之都:拉巴纳斯塔"
+  },
+  "< Map by Tianli >": {
+    "translation": "地图制作:Tianli"
+  },
+  "< Special thanks to Lishang and Koyomaple >": {
+    "translation": "特别感谢:Lishang,Koyomaple",
+    "blocked": true
+  },
+  "< Moogling is closed now,kupo~ >": {
+    "translation": "现在处于关闭状态,Kupo~"
+  },
+  "<<< ADMIN HAS SET NORMAL MODE >>>": {
+    "translation": "管理员已设置普通模式"
+  },
+  "<<< ADMIN HAS SET EXTREME MODE >>>": {
+    "translation": "管理员已设置极限模式"
+  },
+  "<<< ADMIN HAS SET TRIAL MODE >>>": {
+    "translation": "管理员已设置试炼模式"
+  },
+  "<<< ADMIN HAS SET ZM MODE >>>": {
+    "translation": "管理员已设置ZM模式"
+  },
+  "< A player has acquired Thunder Magick >": {
+    "translation": "玩家获得了 <雷电魔法>"
+  },
+  "< A player has acquired Oil Magick >": {
+    "translation": "玩家获得了 <粘油魔法>"
+  },
+  "< Moogling will teleport humans in 8 seconds >": {
+    "translation": "传送将于8秒后启动"
+  },
+  "< Welcome to the Moogling,kupo~ >": {
+    "translation": "欢迎来到这里,Kupo~"
+  },
+  "< ZM Crystall teleport will enable in 5 seconds >": {
+    "translation": "僵尸传送还有5秒开启"
+  },
+  "< Zeromus casted Aero >": {
+    "translation": "[泽罗姆斯]风暴:按W"
+  },
+  "< Zeromus is preparing to cast Bleed! You have 15 seconds to kill it >": {
+    "translation": "[泽罗姆斯]流血!剩15秒"
+  },
+  "< Zeromus casted Dark Power! Go to the sunlight in the middle of the arena >": {
+    "translation": "[泽罗姆斯]黑暗:去中间"
+  },
+  "< Zeromus casted Fire >": {
+    "translation": "[泽罗姆斯]火焰:远离脚下"
+  },
+  "< Zeromus casted Gravity >": {
+    "translation": "[泽罗姆斯]黑洞:按S"
+  },
+  "< Zeromus casted Holy >": {
+    "translation": "[泽罗姆斯]神圣:按Ctrl"
+  },
+  "< Zeromus casted Ice >": {
+    "translation": "[泽罗姆斯]寒冰:减速"
+  },
+  "< Zeromus casted Posion Rain >": {
+    "translation": "[泽罗姆斯]毒雨:AOE"
+  },
+  "< Zeromus casted Shield >": {
+    "translation": "[泽罗姆斯]吸收:停止射击"
+  },
+  "< Zeromus casted Reverse >": {
+    "translation": "[泽罗姆斯]使用了 <效果反转>"
+  },
+  "< Zeromus casted Shock >": {
+    "translation": "[泽罗姆斯]使用了 <冲击波>"
+  },
+  "< Zeromus casted Thunder >": {
+    "translation": "[泽罗姆斯]雷电:远离脚下"
+  },
+  "< A player has acquired Wind Magick >": {
+    "translation": "玩家获得了 <风暴魔法>"
+  },
+  "< A player has acquired Aqua Magick >": {
+    "translation": "玩家获得了 <水魔法>"
+  },
+  "< A zombie has acquired Bleed Magick >": {
+    "translation": "僵尸拾起了 <流血魔法>"
+  },
+  "< The Aerodrome metal gate will open in 25 seconds >": {
+    "translation": "门还有25秒打开"
+  },
+  "< The Airship will leave in 10 seconds >": {
+    "translation": "飞船10秒后离开"
+  },
+  "< The Lowtown gate will open in 15 seconds >": {
+    "translation": "下城的门15秒后打开"
+  },
+  "< The arena will open in 40 seconds >": {
+    "translation": "竞技场40秒后开启"
+  },
+  "< Defend! We can leave Lowtown soon! >": {
+    "translation": "坚持住,我们就要离开下城了"
+  },
+  "< The Aerodrome last gate will open in 40 seconds >": {
+    "translation": "最后的门将在40秒后打开"
+  },
+  "< The Airship will leave in 10 seconds. Hurry up! >": {
+    "translation": "飞船还有10秒离开,快点!"
+  },
+  "< Congratulations! You have beaten Hard mode! >": {
+    "translation": "恭喜通过困难模式!"
+  },
+  "< Wait... who is that? >": {
+    "translation": "那...那是谁?"
+  },
+  "< Congratulations! You have beaten Extreme mode! >": {
+    "translation": "恭喜通过极限模式!"
+  },
+  "< A zombie has acquired Doom Magick >": {
+    "translation": "僵尸拾起了 <毁灭魔法>"
+  },
+  "< Zombie Chocobo has been picked up >": {
+    "translation": "僵尸拾起了 <陆行鸟>"
+  },
+  "< You are too late... >": {
+    "translation": ">> 太迟了... >>"
+  },
+  "< SandMonster casted Gravity >": {
+    "translation": "[亡灵]使用了 <黑洞>"
+  },
+  "< SandMonster casted Heal >": {
+    "translation": "[亡灵]使用了 <治疗>"
+  },
+  "< SandMoster has casted Quicksand >": {
+    "translation": "[亡灵]使用了 <流沙>"
+  },
+  "< SandMonster casted Sandstorm >": {
+    "translation": "[亡灵]使用了 <沙暴>"
+  },
+  "< SandMonster casted Shock >": {
+    "translation": "[亡灵]使用了 <震荡>"
+  },
+  "< SandMonster casted Wind >": {
+    "translation": "[亡灵]使用了 <风暴>"
+  },
+  "< The fight with SandMonster will begin in 10 seconds >": {
+    "translation": "与[沙漠亡灵]的战斗10秒后开始"
+  },
+  "< The Aerodrome metal gate will open in 20 seconds >": {
+    "translation": "门还有20秒打开"
+  },
+  "< The gate will open in 20 seconds >": {
+    "translation": "大门还有20秒打开"
+  },
+  "< This is the last defense! Hold! >": {
+    "translation": ">> 最后的守点 <<"
+  },
+  "< Congratulations! You have beaten Normal mode! >": {
+    "translation": "恭喜通过普通模式!"
+  },
+  "< A player has acquired Cure Magick >": {
+    "translation": "玩家获得了 <治疗魔法>"
+  },
+  "< A player has acquired Scathe Magick >": {
+    "translation": "玩家获得了 <终极魔法>"
+  }
+}
