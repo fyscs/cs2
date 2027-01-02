@@ -32,42 +32,6 @@
   ],
   "Monsters": [
     {
-      "identity": "3111",
-      "display": "npc"
-    },
-    {
-      "identity": "3112",
-      "display": "npc"
-    },
-    {
-      "identity": "3113",
-      "display": "npc"
-    },
-    {
-      "identity": "3105",
-      "display": "npc"
-    },
-    {
-      "identity": "3109",
-      "display": "npc"
-    },
-    {
-      "identity": "3110",
-      "display": "npc"
-    },
-    {
-      "identity": "3106",
-      "display": "npc"
-    },
-    {
-      "identity": "3107",
-      "display": "npc"
-    },
-    {
-      "identity": "3108",
-      "display": "npc"
-    },
-    {
       "identity": "631",
       "display": "npc"
     }
