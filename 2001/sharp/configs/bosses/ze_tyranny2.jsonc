@@ -26,11 +26,9 @@
       "iterator": "bosshp1",
       "backup": "bosshp2",
       "counter": "bosshp3",
-      "stages": 5,
       "display": "BOSS"
     },
     {
-      "identity": "7477",
       "iterator": "Boss_Health_snake",
       "backup": "Boss_HealthBackup_snake",
       "counter": "Boss_HealthCount_snake",
@@ -38,7 +36,6 @@
       "display": "无敌蟒蛇大王"
     },
     {
-      "identity": "4748",
       "iterator": "s2_snake_counter",
       "hitbox": "s2_snake_shade_unlock",
       "display": "水蛇"
@@ -64,14 +61,6 @@
     {
       "identity": "8341",
       "display": "下层木板"
-    },
-    {
-      "identity": "9567",
-      "display": "门神龙(hitbox)"
-    },
-    {
-      "identity": "9399",
-      "display": "暗黑破坏神(hitbox)"
     }
   ]
 }
