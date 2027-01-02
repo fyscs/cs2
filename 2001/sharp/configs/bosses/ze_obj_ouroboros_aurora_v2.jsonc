@@ -35,7 +35,7 @@
       "mass": 1000,
       "counter": "boss_health_backup",
       "hitbox": "boss_hitbox",
-      "display": "Bxoss"
+      "display": "Gornach"
     }
   ],
   "Breakables": [
@@ -74,12 +74,8 @@
   ],
   "Monsters": [
     {
-      "display": "Barnacle",
-      "identity": "54020"
-    },
-    {
-      "display": "Npc",
-      "identity": "53928"
+      "identity": "54428",
+      "display": "猎头蟹"
     }
   ]
 }
