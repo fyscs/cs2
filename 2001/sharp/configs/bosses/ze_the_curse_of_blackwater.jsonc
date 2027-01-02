@@ -28,27 +28,33 @@
       "hitbox": "Physbox_Sofya"
     },
     {
-      "iterator": "pincher_hp_counter",
+      "iterator": "pincher_boss_hp",
+      "counter": "pincher_boss_hp_stage",
+      "backup": "pincher_boss_hp_keep",
+      "reverse": true,
       "display": "pincher",
-      "hitbox": "pincher_hitbox_body"
+      "hitbox": "pincher_boss_hitbox_body"
     },
     {
-      "iterator": "decayed_target_counter",
+      "iterator": "decayed_boss_hp",
+      "counter": "decayed_boss_hp_stage",
+      "backup": "decayed_boss_hp_keep",
+      "reverse": true,
       "display": "decayed",
-      "hitbox": "decayed_hitbox_body"
+      "hitbox": "decayed_boss_hitbox_body"
     }
   ],
   "Monsters": [
     {
-      "identity": "18246",
+      "identity": "18949",
       "display": "sofya"
     },
     {
-      "identity": "18442",
+      "identity": "18926",
       "display": "pincher"
     },
     {
-      "identity": "18310",
+      "identity": "18976",
       "display": "decayed"
     }
   ]
