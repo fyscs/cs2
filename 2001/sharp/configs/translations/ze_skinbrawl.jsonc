@@ -1,0 +1,144 @@
+// Console SayText i18n file generator.
+// i18n Version v21
+// Copyright 2026 Kyle 'Kxnrl' Frankiss.
+// https://github.com/Kxnrl
+
+  // 可用字段:
+  // blocked    (bool) -> 屏蔽本句输出
+  // clearText  (bool) -> 清除所有HUD文本
+  // clearTimer (bool) -> 清除所有倒计时
+  // countdown  (int)  -> 添加特殊的独立的倒计时
+
+{
+  ">>>电车将于10s后启动<<<": {
+    "translation": "电车将在10秒后启动",
+    "countdown": 10
+  },
+  ">>>小船将于5s后出发<<<": {
+    "translation": "小船将在5秒后出发",
+    "countdown": 5
+  },
+  ">>>传送门已启用<<<": {
+    "translation": "终点传送门已开启"
+  },
+  ">>>小船将于10s后出发<<<": {
+    "translation": "小船将在10秒后出发",
+    "countdown": 10
+  },
+  ">>>电车将于60s后出发<<<": {
+    "translation": "电车将在60秒后出发",
+    "countdown": 60
+  },
+  ">>>电车将于10s后出发<<<": {
+    "translation": "电车将在10秒后出发",
+    "countdown": 10
+  },
+  ">>>小船将于40s后出发<<<": {
+    "translation": "小船将在40秒后出发",
+    "countdown": 40
+  },
+  ">>>25s后核爆<<<": {
+    "translation": "25秒后核爆",
+    "countdown": 25
+  },
+  ">>>5s后核爆<<<": {
+    "translation": "5秒后核爆",
+    "countdown": 5
+  },
+  ">>>屏障将于40s后破碎<<<": {
+    "translation": "屏障将在40秒后破碎",
+    "countdown": 40
+  },
+  ">>>35s后核爆<<<": {
+    "translation": "35秒后核爆",
+    "countdown": 35
+  },
+  ">>>map by @Lunar<<<": {
+    "translation": "地图作者 @Lunar"
+  },
+  "君王形态": {
+    "translation": "君王形态"
+  },
+  "普通形态": {
+    "translation": "普通形态"
+  },
+  "1": {
+    "blocked": true,
+    "translation": "1"
+  },
+  "传奇恶魔猎人 <但丁> 加入游戏": {
+    "translation": "传奇恶魔猎人但丁加入游戏"
+  },
+  "但丁已倒下": {
+    "translation": "但丁已倒下"
+  },
+  ">>>第一条近路将于20s后开启<<<": {
+    "translation": "第一条近路将在20秒后开启",
+    "countdown": 20
+  },
+  ">>>传送点将于45s后启用<<<": {
+    "translation": "传送点将在45秒后启用",
+    "countdown": 45
+  },
+  ">>>Running the map requires installing the fix plugin<<<": {
+    "translation": "本图需要CS2Fixes插件"
+  },
+  ">>>The map needs to keep old push turned on<<<": {
+    "translation": "请开启旧版推力"
+  },
+  ">>>防刷push已启用<<<": {
+    "translation": "防刷推力已开启"
+  },
+  "尼禄已倒下": {
+    "translation": "尼禄已倒下"
+  },
+  ">>>正在抽取模式<<<": {
+    "translation": "正在抽取游戏模式"
+  },
+  ">>>皮肤乱斗模式<<<": {
+    "translation": "皮肤乱斗模式"
+  },
+  ">>>幸运盒子模式<<<": {
+    "translation": "幸运盒子模式"
+  },
+  ">>>防守30s后触发房门开<<<": {
+    "translation": "防守30秒后开门",
+    "countdown": 30
+  },
+  ">>>终点传送门将在30秒后开启<<<": {
+    "translation": "终点传送门将在30秒后开启",
+    "countdown": 30
+  },
+  ">>>萨菲罗斯将在10秒后登场<<<": {
+    "translation": "萨菲罗斯将在10秒后登场",
+    "countdown": 10
+  },
+  ">>>大桥将在30秒后断裂<<<": {
+    "translation": "大桥将在30秒后断裂",
+    "countdown": 30
+  },
+  ">>>电车将在5秒后继续行驶<<<": {
+    "translation": "电车将在5秒后继续行驶",
+    "countdown": 5
+  },
+  ">>>电车将在5秒后出发<<<": {
+    "translation": "电车将在5秒后出发",
+    "countdown": 5
+  },
+  ">>>传送通道的屏障将在30秒后解除<<<": {
+    "translation": "传送通道的屏障将在30秒后解除",
+    "countdown": 30
+  },
+  ">>>起点屏障将在5秒后解除<<<": {
+    "translation": "起点屏障将在5秒后解除",
+    "countdown": 5
+  },
+  ">>>防刷推力将在10秒后开启<<<": {
+    "translation": "防刷推力将在10秒后开启",
+    "countdown": 10
+  },
+  ">>>矿车将在5秒后出发<<<": {
+    "translation": "矿车将在5秒后出发",
+    "countdown": 5
+  }
+}
