@@ -24,14 +24,17 @@
   "Counters": [
     {
       "iterator": "parking_nemesis_hp_iterations",
-      "display": "追迹者"
+      "hitbox": "Random_Parking_Nemesis_Phys",
+      "display": "停车场追迹者"
     },
     {
       "iterator": "house_nemesis_hp_iterations",
-      "display": "追迹者"
+      "hitbox": "Random_House_Nemesis_Phys",
+      "display": "房屋追迹者"
     },
     {
       "iterator": "random_crocodile_hp_iterations",
+      "hitbox": "crocodile_phys",
       "display": "鳄鱼"
     },
     {
@@ -48,6 +51,10 @@
     {
       "identity": "80594",
       "display": "舔舐者"
+    },
+    {
+      "identity": "60638",
+      "display": "舔舐者的舌头"
     }
   ]
 }
