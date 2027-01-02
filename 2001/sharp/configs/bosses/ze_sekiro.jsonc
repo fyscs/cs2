@@ -26,31 +26,34 @@
       "iterator": "Genichiro_A_Hp",
       "hitbox": "Genichiro_A_Box",
       "counter": "Genichiro_A_Hp_Counter",
-      "mass": 100,
+      "backup": "Genichiro_A_Hp_Get",
+      "reverse": true,
       "display": "苇名弦一郎"
     },
     {
       "iterator": "Genichiro_B_Hp",
       "hitbox": "Genichiro_b_Box",
       "counter": "Genichiro_B_Hp_Counter",
-      "mass": 100,
+      "backup": "Genichiro_B_Hp_Get",
+      "reverse": true,
       "display": "苇名弦一郎-终"
     },
     {
       "iterator": "Always_T_Hp",
       "hitbox": "Always_T_Box",
       "counter": "Always_T_Hp_Counter",
-      "mass": 100,
+      "backup": "Always_T_Hp_Get",
+      "reverse": true,
       "display": "永真"
     }
   ],
   "Monsters": [
     {
-      "identity": "7223",
+      "identity": "7296",
       "display": "火牛"
     },
     {
-      "identity": "7335",
+      "identity": "7365",
       "display": "居合哥"
     }
   ]
